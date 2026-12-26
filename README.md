@@ -40,6 +40,42 @@ Businesses collect sales records but often cannot quickly answer: How much did w
 - Compatible with LibreOffice Calc (verified by recalculation and PDF rendering)
 - Python with openpyxl for reproducible workbook generation (`scripts/build_workbook.py`)
 
+## Download the workbook
+
+**[Download excel-sales-dashboard.xlsx](https://github.com/ahmedsaeedofficial01/excel-sales-dashboard/raw/main/excel-sales-dashboard.xlsx)** — open it in Microsoft Excel or LibreOffice Calc and start with the README sheet inside the workbook. The sample dataset is also available as [`data/sample-sales-data.csv`](data/sample-sales-data.csv).
+
+## Key formulas
+
+Every headline number is a live formula over the structured `SalesData` table — nothing is hard-coded:
+
+| Measure | How it is calculated |
+| --- | --- |
+| Revenue (per order) | `Units Sold × Unit Price` |
+| Profit (per order) | `Revenue − (Units Sold × Unit Cost)` |
+| Total revenue / profit / units | `SUM` over the matching `SalesData` column |
+| Orders | `COUNTA` of order IDs in `SalesData` |
+| Average order value | `Total Revenue ÷ Orders` |
+| Profit margin | `Total Profit ÷ Total Revenue` |
+| Region / category / product / channel summaries | `SUMIFS` and `COUNTIFS` filtered on the selected dimension |
+| Monthly growth % | `(This Month Revenue − Last Month Revenue) ÷ Last Month Revenue` |
+| Focus Region revenue share | `SUMIFS(Revenue, Region, Focus Region) ÷ Total Revenue` |
+
+Click any KPI or summary cell and read its formula in the formula bar to audit it.
+
+## Interactive region selector
+
+The yellow **Focus Region** dropdown on the Dashboard uses data validation plus live `SUMIFS` formulas. Selecting a region instantly updates its revenue, profit, orders, and share of total revenue. Actual values from the fictional dataset:
+
+| Focus Region | Revenue (PKR) | Profit (PKR) | Orders | Revenue share |
+| --- | ---: | ---: | ---: | ---: |
+| Punjab | 13,241,482 | 5,068,487 | 445 | 34.4% |
+| Sindh | 10,307,620 | 3,966,268 | 345 | 26.8% |
+| Islamabad Capital Territory | 5,763,286 | 2,174,497 | 177 | 15.0% |
+| Khyber Pakhtunkhwa | 5,638,916 | 2,168,280 | 215 | 14.7% |
+| Balochistan | 3,531,950 | 1,396,689 | 134 | 9.2% |
+
+These are synthetic demonstration results, not real business performance.
+
 ## Screenshot
 
 ![Excel Sales Dashboard](assets/dashboard.png)
@@ -74,6 +110,7 @@ This requires Python 3 and `openpyxl`. The fixed seed (`20261226`) reproduces th
 excel-sales-dashboard/
 ├── excel-sales-dashboard.xlsx   # Dashboard workbook (5 sheets)
 ├── README.md
+├── LICENSE
 ├── .gitignore
 ├── assets/
 │   └── dashboard.png            # Dashboard screenshot
