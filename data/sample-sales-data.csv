@@ -1,0 +1,1317 @@
+Order ID,Date,Region,City,Channel,Category,Product,Units Sold,Unit Price (PKR),Unit Cost (PKR),Revenue (PKR),Cost (PKR),Profit (PKR),Profit Margin
+ORD-1003,2026-01-01,Balochistan,Quetta,Retail Store,Lifestyle,Ceramic Mug Set,1,2516,1325,2516,1325,1191,0.4734
+ORD-1044,2026-01-01,Punjab,Faisalabad,Online Store,Office,Laptop Stand,6,4581,2510,27486,15060,12426,0.4521
+ORD-1020,2026-01-02,Punjab,Faisalabad,Online Store,Office,Laptop Stand,8,4459,2511,35672,20088,15584,0.4369
+ORD-1021,2026-01-02,Balochistan,Quetta,Online Store,Office,Notebook Set,8,1339,630,10712,5040,5672,0.5295
+ORD-1037,2026-01-02,Punjab,Multan,Retail Store,Electronics,Wireless Earbuds,4,6659,4133,26636,16532,10104,0.3793
+ORD-1042,2026-01-02,Punjab,Faisalabad,Marketplace,Electronics,Monitor Light Bar,6,7841,4844,47046,29064,17982,0.3822
+ORD-1076,2026-01-03,Sindh,Hyderabad,Online Store,Lifestyle,Travel Backpack,8,7363,4257,58904,34056,24848,0.4218
+ORD-1085,2026-01-03,Punjab,Faisalabad,Marketplace,Office,Laptop Stand,2,4301,2427,8602,4854,3748,0.4357
+ORD-1015,2026-01-04,Khyber Pakhtunkhwa,Mardan,Marketplace,Office,Desk Lamp,5,4096,2088,20480,10440,10040,0.4902
+ORD-1031,2026-01-04,Sindh,Sukkur,Retail Store,Office,Laptop Stand,4,4721,2571,18884,10284,8600,0.4554
+ORD-1051,2026-01-04,Punjab,Faisalabad,Online Store,Lifestyle,Yoga Mat,1,3704,1982,3704,1982,1722,0.4649
+ORD-1057,2026-01-04,Sindh,Sukkur,Retail Store,Office,Notebook Set,2,1245,585,2490,1170,1320,0.5301
+ORD-1082,2026-01-04,Balochistan,Gwadar,Retail Store,Electronics,Wireless Earbuds,1,6689,4243,6689,4243,2446,0.3657
+ORD-1010,2026-01-05,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Desk Lamp,8,3962,2065,31696,16520,15176,0.4788
+ORD-1019,2026-01-05,Punjab,Faisalabad,Marketplace,Lifestyle,Insulated Water Bottle,4,2288,1142,9152,4568,4584,0.5009
+ORD-1050,2026-01-05,Sindh,Hyderabad,Online Store,Office,Ergonomic Office Chair,3,29588,20167,88764,60501,28263,0.3184
+ORD-1068,2026-01-05,Sindh,Sukkur,Corporate,Electronics,Wireless Earbuds,8,6537,4148,52296,33184,19112,0.3655
+ORD-1073,2026-01-05,Sindh,Hyderabad,Online Store,Electronics,Mechanical Keyboard,7,8948,5563,62636,38941,23695,0.3783
+ORD-1084,2026-01-05,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Smart Watch,4,12117,8086,48468,32344,16124,0.3327
+ORD-1001,2026-01-06,Islamabad Capital Territory,Islamabad,Marketplace,Office,Notebook Set,7,1233,578,8631,4046,4585,0.5312
+ORD-1070,2026-01-06,Sindh,Karachi,Corporate,Office,Desk Lamp,12,4016,2090,48192,25080,23112,0.4796
+ORD-1022,2026-01-07,Sindh,Sukkur,Marketplace,Electronics,Wireless Earbuds,1,6154,3729,6154,3729,2425,0.3941
+ORD-1049,2026-01-07,Sindh,Karachi,Retail Store,Electronics,Wireless Earbuds,5,6828,4223,34140,21115,13025,0.3815
+ORD-1012,2026-01-08,Sindh,Karachi,Marketplace,Lifestyle,Insulated Water Bottle,3,2230,1102,6690,3306,3384,0.5058
+ORD-1040,2026-01-08,Balochistan,Gwadar,Online Store,Electronics,Monitor Light Bar,2,7818,4616,15636,9232,6404,0.4096
+ORD-1043,2026-01-08,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,8,6456,4096,51648,32768,18880,0.3656
+ORD-1061,2026-01-08,Sindh,Hyderabad,Retail Store,Lifestyle,Insulated Water Bottle,5,2245,1136,11225,5680,5545,0.494
+ORD-1027,2026-01-09,Punjab,Multan,Online Store,Office,Ergonomic Office Chair,4,28997,19816,115988,79264,36724,0.3166
+ORD-1039,2026-01-09,Sindh,Karachi,Marketplace,Lifestyle,Ceramic Mug Set,2,2430,1305,4860,2610,2250,0.463
+ORD-1083,2026-01-09,Punjab,Faisalabad,Online Store,Office,Laptop Stand,7,4669,2615,32683,18305,14378,0.4399
+ORD-1005,2026-01-10,Punjab,Lahore,Retail Store,Electronics,Smart Watch,2,11486,7463,22972,14926,8046,0.3503
+ORD-1048,2026-01-10,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,5,6223,3849,31115,19245,11870,0.3815
+ORD-1072,2026-01-10,Islamabad Capital Territory,Islamabad,Online Store,Office,Ergonomic Office Chair,1,29022,19999,29022,19999,9023,0.3109
+ORD-1035,2026-01-11,Sindh,Karachi,Online Store,Electronics,Wireless Earbuds,6,6857,4147,41142,24882,16260,0.3952
+ORD-1009,2026-01-12,Punjab,Rawalpindi,Online Store,Lifestyle,Insulated Water Bottle,4,2169,1092,8676,4368,4308,0.4965
+ORD-1078,2026-01-12,Punjab,Rawalpindi,Marketplace,Electronics,Mechanical Keyboard,7,8923,5876,62461,41132,21329,0.3415
+ORD-1029,2026-01-13,Punjab,Multan,Retail Store,Electronics,Mechanical Keyboard,5,9397,6023,46985,30115,16870,0.3591
+ORD-1055,2026-01-13,Balochistan,Gwadar,Marketplace,Electronics,Wireless Earbuds,7,6505,4049,45535,28343,17192,0.3776
+ORD-1065,2026-01-13,Sindh,Sukkur,Online Store,Electronics,Wireless Earbuds,4,6589,4203,26356,16812,9544,0.3621
+ORD-1017,2026-01-14,Punjab,Faisalabad,Online Store,Lifestyle,Insulated Water Bottle,1,2140,1054,2140,1054,1086,0.5075
+ORD-1026,2026-01-14,Balochistan,Gwadar,Online Store,Electronics,Monitor Light Bar,4,7675,4628,30700,18512,12188,0.397
+ORD-1063,2026-01-14,Sindh,Hyderabad,Marketplace,Office,Desk Lamp,8,3852,1954,30816,15632,15184,0.4927
+ORD-1013,2026-01-15,Khyber Pakhtunkhwa,Peshawar,Marketplace,Lifestyle,Insulated Water Bottle,6,2283,1172,13698,7032,6666,0.4866
+ORD-1014,2026-01-15,Sindh,Hyderabad,Retail Store,Electronics,Mechanical Keyboard,2,8470,5477,16940,10954,5986,0.3534
+ORD-1053,2026-01-15,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Yoga Mat,2,3303,1791,6606,3582,3024,0.4578
+ORD-1059,2026-01-15,Khyber Pakhtunkhwa,Mardan,Online Store,Office,Ergonomic Office Chair,5,28882,20793,144410,103965,40445,0.2801
+ORD-1011,2026-01-16,Punjab,Lahore,Corporate,Electronics,Smart Watch,4,12407,8075,49628,32300,17328,0.3492
+ORD-1016,2026-01-16,Sindh,Karachi,Retail Store,Office,Laptop Stand,3,4593,2545,13779,7635,6144,0.4459
+ORD-1071,2026-01-16,Sindh,Karachi,Marketplace,Electronics,Smart Watch,2,12575,8178,25150,16356,8794,0.3497
+ORD-1077,2026-01-16,Sindh,Sukkur,Marketplace,Lifestyle,Ceramic Mug Set,5,2438,1317,12190,6585,5605,0.4598
+ORD-1007,2026-01-17,Punjab,Multan,Marketplace,Lifestyle,Insulated Water Bottle,5,2134,1053,10670,5265,5405,0.5066
+ORD-1030,2026-01-17,Punjab,Rawalpindi,Corporate,Electronics,Smart Watch,9,11842,7988,106578,71892,34686,0.3255
+ORD-1041,2026-01-17,Sindh,Sukkur,Online Store,Office,Laptop Stand,8,4399,2476,35192,19808,15384,0.4371
+ORD-1052,2026-01-17,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Insulated Water Bottle,2,2273,1153,4546,2306,2240,0.4927
+ORD-1069,2026-01-17,Punjab,Rawalpindi,Marketplace,Lifestyle,Ceramic Mug Set,1,2545,1414,2545,1414,1131,0.4444
+ORD-1079,2026-01-17,Punjab,Lahore,Online Store,Office,Laptop Stand,5,4361,2416,21805,12080,9725,0.446
+ORD-1075,2026-01-18,Punjab,Lahore,Retail Store,Office,Ergonomic Office Chair,5,28450,20452,142250,102260,39990,0.2811
+ORD-1024,2026-01-20,Punjab,Lahore,Retail Store,Electronics,Monitor Light Bar,3,7353,4302,22059,12906,9153,0.4149
+ORD-1038,2026-01-20,Balochistan,Quetta,Online Store,Electronics,Wireless Earbuds,6,6787,4307,40722,25842,14880,0.3654
+ORD-1045,2026-01-20,Punjab,Lahore,Retail Store,Electronics,Mechanical Keyboard,3,8938,5875,26814,17625,9189,0.3427
+ORD-1047,2026-01-20,Sindh,Karachi,Retail Store,Lifestyle,Ceramic Mug Set,3,2514,1382,7542,4146,3396,0.4503
+ORD-1064,2026-01-20,Sindh,Sukkur,Online Store,Office,Notebook Set,4,1352,630,5408,2520,2888,0.534
+ORD-1067,2026-01-20,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,1,7224,4161,7224,4161,3063,0.424
+ORD-1074,2026-01-20,Sindh,Sukkur,Retail Store,Office,Laptop Stand,1,4472,2499,4472,2499,1973,0.4412
+ORD-1025,2026-01-21,Punjab,Multan,Online Store,Office,Desk Lamp,3,4119,2097,12357,6291,6066,0.4909
+ORD-1028,2026-01-21,Punjab,Lahore,Marketplace,Lifestyle,Travel Backpack,7,7170,4180,50190,29260,20930,0.417
+ORD-1033,2026-01-21,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Lifestyle,Insulated Water Bottle,3,2092,1030,6276,3090,3186,0.5076
+ORD-1006,2026-01-22,Sindh,Hyderabad,Marketplace,Electronics,Wireless Earbuds,4,6736,4293,26944,17172,9772,0.3627
+ORD-1034,2026-01-22,Punjab,Rawalpindi,Marketplace,Lifestyle,Yoga Mat,6,3376,1782,20256,10692,9564,0.4722
+ORD-1054,2026-01-22,Khyber Pakhtunkhwa,Peshawar,Corporate,Electronics,Mechanical Keyboard,11,9521,6240,104731,68640,36091,0.3446
+ORD-1058,2026-01-23,Punjab,Faisalabad,Corporate,Office,Desk Lamp,6,3861,2057,23166,12342,10824,0.4672
+ORD-1086,2026-01-23,Punjab,Multan,Online Store,Lifestyle,Travel Backpack,8,6616,3798,52928,30384,22544,0.4259
+ORD-1080,2026-01-24,Sindh,Hyderabad,Online Store,Electronics,Smart Watch,8,12062,7971,96496,63768,32728,0.3392
+ORD-1023,2026-01-25,Punjab,Faisalabad,Marketplace,Lifestyle,Travel Backpack,5,7332,4236,36660,21180,15480,0.4223
+ORD-1032,2026-01-25,Punjab,Lahore,Corporate,Electronics,Wireless Earbuds,10,6457,3909,64570,39090,25480,0.3946
+ORD-1060,2026-01-25,Islamabad Capital Territory,Islamabad,Online Store,Office,Desk Lamp,4,3795,1958,15180,7832,7348,0.4841
+ORD-1062,2026-01-25,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Insulated Water Bottle,7,2096,1034,14672,7238,7434,0.5067
+ORD-1066,2026-01-25,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Smart Watch,6,12176,7944,73056,47664,25392,0.3476
+ORD-1046,2026-01-26,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,3,6253,3982,18759,11946,6813,0.3632
+ORD-1056,2026-01-26,Sindh,Sukkur,Online Store,Lifestyle,Ceramic Mug Set,1,2558,1379,2558,1379,1179,0.4609
+ORD-1081,2026-01-26,Punjab,Rawalpindi,Marketplace,Electronics,Smart Watch,7,12601,8391,88207,58737,29470,0.3341
+ORD-1036,2026-01-27,Sindh,Hyderabad,Online Store,Office,Notebook Set,6,1271,606,7626,3636,3990,0.5232
+ORD-1002,2026-01-28,Balochistan,Quetta,Marketplace,Lifestyle,Ceramic Mug Set,7,2620,1432,18340,10024,8316,0.4534
+ORD-1004,2026-01-28,Punjab,Faisalabad,Marketplace,Office,Desk Lamp,4,3833,2029,15332,8116,7216,0.4706
+ORD-1008,2026-01-28,Punjab,Rawalpindi,Marketplace,Lifestyle,Travel Backpack,2,6840,4032,13680,8064,5616,0.4105
+ORD-1018,2026-01-28,Punjab,Lahore,Marketplace,Lifestyle,Ceramic Mug Set,1,2468,1314,2468,1314,1154,0.4676
+ORD-1109,2026-02-01,Punjab,Rawalpindi,Corporate,Office,Laptop Stand,4,4374,2362,17496,9448,8048,0.46
+ORD-1111,2026-02-01,Sindh,Hyderabad,Retail Store,Lifestyle,Travel Backpack,4,6760,3879,27040,15516,11524,0.4262
+ORD-1147,2026-02-01,Sindh,Hyderabad,Retail Store,Electronics,Smart Watch,3,11776,7808,35328,23424,11904,0.337
+ORD-1152,2026-02-01,Punjab,Faisalabad,Retail Store,Office,Notebook Set,2,1293,627,2586,1254,1332,0.5151
+ORD-1166,2026-02-01,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,8,6585,4079,52680,32632,20048,0.3806
+ORD-1169,2026-02-01,Sindh,Sukkur,Online Store,Electronics,Monitor Light Bar,4,7190,4241,28760,16964,11796,0.4102
+ORD-1105,2026-02-02,Sindh,Hyderabad,Corporate,Lifestyle,Insulated Water Bottle,12,2311,1176,27732,14112,13620,0.4911
+ORD-1106,2026-02-02,Punjab,Lahore,Online Store,Office,Ergonomic Office Chair,4,30037,21254,120148,85016,35132,0.2924
+ORD-1128,2026-02-02,Sindh,Karachi,Marketplace,Electronics,Monitor Light Bar,7,7248,4234,50736,29638,21098,0.4158
+ORD-1095,2026-02-03,Balochistan,Gwadar,Marketplace,Lifestyle,Insulated Water Bottle,6,2118,1038,12708,6228,6480,0.5099
+ORD-1096,2026-02-03,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Smart Watch,5,11451,7361,57255,36805,20450,0.3572
+ORD-1164,2026-02-03,Punjab,Faisalabad,Online Store,Lifestyle,Ceramic Mug Set,8,2431,1340,19448,10720,8728,0.4488
+ORD-1174,2026-02-03,Sindh,Karachi,Retail Store,Office,Laptop Stand,3,4451,2451,13353,7353,6000,0.4493
+ORD-1107,2026-02-04,Islamabad Capital Territory,Islamabad,Marketplace,Office,Ergonomic Office Chair,8,29938,21505,239504,172040,67464,0.2817
+ORD-1161,2026-02-04,Punjab,Lahore,Online Store,Lifestyle,Yoga Mat,2,3644,1897,7288,3794,3494,0.4794
+ORD-1114,2026-02-05,Punjab,Lahore,Marketplace,Electronics,Mechanical Keyboard,2,9333,6120,18666,12240,6426,0.3443
+ORD-1148,2026-02-05,Khyber Pakhtunkhwa,Peshawar,Marketplace,Lifestyle,Insulated Water Bottle,2,2160,1050,4320,2100,2220,0.5139
+ORD-1165,2026-02-05,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Monitor Light Bar,4,7710,4641,30840,18564,12276,0.3981
+ORD-1091,2026-02-06,Khyber Pakhtunkhwa,Mardan,Online Store,Lifestyle,Yoga Mat,5,3394,1797,16970,8985,7985,0.4705
+ORD-1125,2026-02-06,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Electronics,Wireless Earbuds,2,6726,4079,13452,8158,5294,0.3935
+ORD-1138,2026-02-06,Khyber Pakhtunkhwa,Peshawar,Corporate,Electronics,Wireless Earbuds,12,6427,3921,77124,47052,30072,0.3899
+ORD-1156,2026-02-06,Sindh,Hyderabad,Online Store,Lifestyle,Travel Backpack,1,6817,4046,6817,4046,2771,0.4065
+ORD-1163,2026-02-06,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Wireless Earbuds,2,6607,3980,13214,7960,5254,0.3976
+ORD-1153,2026-02-07,Punjab,Lahore,Retail Store,Electronics,Smart Watch,4,12405,8064,49620,32256,17364,0.3499
+ORD-1131,2026-02-08,Punjab,Multan,Corporate,Electronics,Wireless Earbuds,8,6751,4307,54008,34456,19552,0.362
+ORD-1140,2026-02-08,Balochistan,Gwadar,Online Store,Office,Laptop Stand,3,4740,2579,14220,7737,6483,0.4559
+ORD-1160,2026-02-08,Khyber Pakhtunkhwa,Mardan,Marketplace,Electronics,Monitor Light Bar,7,7441,4546,52087,31822,20265,0.3891
+ORD-1118,2026-02-09,Punjab,Multan,Corporate,Electronics,Monitor Light Bar,8,7360,4318,58880,34544,24336,0.4133
+ORD-1133,2026-02-09,Punjab,Multan,Marketplace,Electronics,Wireless Earbuds,5,6212,3947,31060,19735,11325,0.3646
+ORD-1171,2026-02-09,Punjab,Multan,Marketplace,Office,Laptop Stand,7,4500,2488,31500,17416,14084,0.4471
+ORD-1088,2026-02-10,Balochistan,Quetta,Online Store,Office,Laptop Stand,3,4622,2564,13866,7692,6174,0.4453
+ORD-1104,2026-02-10,Punjab,Rawalpindi,Retail Store,Electronics,Wireless Earbuds,2,6867,4186,13734,8372,5362,0.3904
+ORD-1116,2026-02-10,Punjab,Multan,Corporate,Office,Desk Lamp,6,3923,2010,23538,12060,11478,0.4876
+ORD-1123,2026-02-10,Balochistan,Quetta,Marketplace,Electronics,Smart Watch,7,12108,7821,84756,54747,30009,0.3541
+ORD-1134,2026-02-10,Punjab,Faisalabad,Online Store,Office,Desk Lamp,1,4198,2203,4198,2203,1995,0.4752
+ORD-1142,2026-02-10,Punjab,Rawalpindi,Corporate,Office,Notebook Set,4,1335,626,5340,2504,2836,0.5311
+ORD-1092,2026-02-11,Sindh,Sukkur,Corporate,Electronics,Mechanical Keyboard,10,8999,5812,89990,58120,31870,0.3542
+ORD-1108,2026-02-11,Punjab,Multan,Online Store,Office,Laptop Stand,7,4739,2682,33173,18774,14399,0.4341
+ORD-1144,2026-02-11,Balochistan,Quetta,Retail Store,Lifestyle,Travel Backpack,1,6695,3788,6695,3788,2907,0.4342
+ORD-1113,2026-02-12,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,5,6631,3998,33155,19990,13165,0.3971
+ORD-1122,2026-02-12,Balochistan,Quetta,Online Store,Lifestyle,Ceramic Mug Set,1,2573,1354,2573,1354,1219,0.4738
+ORD-1175,2026-02-12,Punjab,Multan,Online Store,Lifestyle,Yoga Mat,3,3345,1806,10035,5418,4617,0.4601
+ORD-1103,2026-02-13,Punjab,Rawalpindi,Marketplace,Electronics,Monitor Light Bar,8,7396,4305,59168,34440,24728,0.4179
+ORD-1170,2026-02-13,Balochistan,Gwadar,Marketplace,Electronics,Smart Watch,7,12095,8065,84665,56455,28210,0.3332
+ORD-1145,2026-02-14,Sindh,Sukkur,Corporate,Office,Desk Lamp,4,4110,2098,16440,8392,8048,0.4895
+ORD-1150,2026-02-14,Punjab,Faisalabad,Online Store,Lifestyle,Insulated Water Bottle,5,2105,1079,10525,5395,5130,0.4874
+ORD-1173,2026-02-14,Sindh,Karachi,Corporate,Lifestyle,Insulated Water Bottle,12,2095,1046,25140,12552,12588,0.5007
+ORD-1176,2026-02-14,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Monitor Light Bar,8,7112,4155,56896,33240,23656,0.4158
+ORD-1102,2026-02-15,Khyber Pakhtunkhwa,Mardan,Retail Store,Office,Desk Lamp,1,3776,1927,3776,1927,1849,0.4897
+ORD-1112,2026-02-15,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Travel Backpack,2,7300,4165,14600,8330,6270,0.4295
+ORD-1149,2026-02-15,Sindh,Hyderabad,Online Store,Electronics,Monitor Light Bar,2,7893,4852,15786,9704,6082,0.3853
+ORD-1097,2026-02-16,Sindh,Hyderabad,Marketplace,Office,Ergonomic Office Chair,3,28660,19989,85980,59967,26013,0.3025
+ORD-1100,2026-02-16,Sindh,Hyderabad,Online Store,Office,Notebook Set,7,1228,585,8596,4095,4501,0.5236
+ORD-1115,2026-02-16,Punjab,Rawalpindi,Online Store,Office,Desk Lamp,8,3855,2009,30840,16072,14768,0.4789
+ORD-1121,2026-02-16,Sindh,Sukkur,Online Store,Office,Desk Lamp,1,4089,2082,4089,2082,2007,0.4908
+ORD-1137,2026-02-16,Balochistan,Gwadar,Retail Store,Office,Laptop Stand,4,4421,2500,17684,10000,7684,0.4345
+ORD-1155,2026-02-16,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Insulated Water Bottle,7,2271,1156,15897,8092,7805,0.491
+ORD-1158,2026-02-16,Punjab,Rawalpindi,Online Store,Office,Ergonomic Office Chair,7,28191,19393,197337,135751,61586,0.3121
+ORD-1119,2026-02-17,Balochistan,Gwadar,Online Store,Office,Notebook Set,5,1272,619,6360,3095,3265,0.5134
+ORD-1157,2026-02-17,Sindh,Sukkur,Online Store,Electronics,Wireless Earbuds,4,6634,4058,26536,16232,10304,0.3883
+ORD-1159,2026-02-18,Punjab,Rawalpindi,Corporate,Lifestyle,Insulated Water Bottle,7,2077,1063,14539,7441,7098,0.4882
+ORD-1168,2026-02-18,Sindh,Sukkur,Retail Store,Office,Laptop Stand,1,4702,2548,4702,2548,2154,0.4581
+ORD-1172,2026-02-18,Khyber Pakhtunkhwa,Peshawar,Corporate,Office,Ergonomic Office Chair,10,29466,20866,294660,208660,86000,0.2919
+ORD-1093,2026-02-19,Islamabad Capital Territory,Islamabad,Retail Store,Lifestyle,Ceramic Mug Set,2,2552,1418,5104,2836,2268,0.4444
+ORD-1162,2026-02-19,Islamabad Capital Territory,Islamabad,Corporate,Electronics,Wireless Earbuds,7,6197,3735,43379,26145,17234,0.3973
+ORD-1094,2026-02-20,Balochistan,Quetta,Retail Store,Electronics,Smart Watch,1,12308,8054,12308,8054,4254,0.3456
+ORD-1126,2026-02-20,Punjab,Multan,Online Store,Lifestyle,Ceramic Mug Set,5,2616,1401,13080,7005,6075,0.4644
+ORD-1127,2026-02-20,Islamabad Capital Territory,Islamabad,Marketplace,Electronics,Mechanical Keyboard,3,8502,5348,25506,16044,9462,0.371
+ORD-1087,2026-02-22,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Wireless Earbuds,8,6307,3897,50456,31176,19280,0.3821
+ORD-1132,2026-02-22,Sindh,Sukkur,Online Store,Office,Desk Lamp,6,3898,2004,23388,12024,11364,0.4859
+ORD-1141,2026-02-22,Islamabad Capital Territory,Islamabad,Marketplace,Office,Desk Lamp,2,4106,2147,8212,4294,3918,0.4771
+ORD-1151,2026-02-22,Punjab,Rawalpindi,Marketplace,Lifestyle,Insulated Water Bottle,5,2099,1079,10495,5395,5100,0.4859
+ORD-1099,2026-02-23,Khyber Pakhtunkhwa,Peshawar,Retail Store,Electronics,Mechanical Keyboard,2,8654,5413,17308,10826,6482,0.3745
+ORD-1129,2026-02-23,Sindh,Sukkur,Corporate,Electronics,Wireless Earbuds,10,6848,4133,68480,41330,27150,0.3965
+ORD-1130,2026-02-23,Punjab,Multan,Online Store,Electronics,Monitor Light Bar,2,7265,4356,14530,8712,5818,0.4004
+ORD-1136,2026-02-23,Khyber Pakhtunkhwa,Mardan,Corporate,Electronics,Mechanical Keyboard,8,8926,5613,71408,44904,26504,0.3712
+ORD-1117,2026-02-24,Sindh,Sukkur,Marketplace,Office,Laptop Stand,5,4374,2358,21870,11790,10080,0.4609
+ORD-1154,2026-02-25,Sindh,Hyderabad,Online Store,Office,Laptop Stand,4,4722,2618,18888,10472,8416,0.4456
+ORD-1167,2026-02-25,Sindh,Sukkur,Marketplace,Lifestyle,Yoga Mat,8,3563,1896,28504,15168,13336,0.4679
+ORD-1089,2026-02-26,Punjab,Multan,Corporate,Lifestyle,Yoga Mat,7,3599,1919,25193,13433,11760,0.4668
+ORD-1124,2026-02-26,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Smart Watch,4,11456,7449,45824,29796,16028,0.3498
+ORD-1146,2026-02-26,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Yoga Mat,6,3411,1782,20466,10692,9774,0.4776
+ORD-1090,2026-02-27,Islamabad Capital Territory,Islamabad,Online Store,Office,Notebook Set,8,1354,639,10832,5112,5720,0.5281
+ORD-1101,2026-02-27,Punjab,Multan,Online Store,Office,Ergonomic Office Chair,1,29177,20893,29177,20893,8284,0.2839
+ORD-1120,2026-02-27,Sindh,Sukkur,Online Store,Electronics,Wireless Earbuds,3,6382,3985,19146,11955,7191,0.3756
+ORD-1135,2026-02-27,Punjab,Rawalpindi,Online Store,Electronics,Smart Watch,3,12445,8114,37335,24342,12993,0.348
+ORD-1139,2026-02-27,Punjab,Lahore,Online Store,Electronics,Smart Watch,8,12601,8525,100808,68200,32608,0.3235
+ORD-1098,2026-02-28,Punjab,Lahore,Retail Store,Electronics,Wireless Earbuds,1,6185,3846,6185,3846,2339,0.3782
+ORD-1110,2026-02-28,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Insulated Water Bottle,2,2158,1107,4316,2214,2102,0.487
+ORD-1143,2026-02-28,Islamabad Capital Territory,Islamabad,Online Store,Office,Ergonomic Office Chair,6,30155,21573,180930,129438,51492,0.2846
+ORD-1191,2026-03-01,Sindh,Karachi,Marketplace,Office,Notebook Set,1,1340,647,1340,647,693,0.5172
+ORD-1222,2026-03-01,Islamabad Capital Territory,Islamabad,Marketplace,Office,Laptop Stand,3,4685,2620,14055,7860,6195,0.4408
+ORD-1224,2026-03-01,Punjab,Lahore,Marketplace,Electronics,Smart Watch,6,12666,8291,75996,49746,26250,0.3454
+ORD-1230,2026-03-01,Punjab,Faisalabad,Retail Store,Electronics,Monitor Light Bar,1,7361,4510,7361,4510,2851,0.3873
+ORD-1269,2026-03-01,Punjab,Multan,Online Store,Office,Laptop Stand,5,4333,2339,21665,11695,9970,0.4602
+ORD-1247,2026-03-02,Khyber Pakhtunkhwa,Abbottabad,Retail Store,Electronics,Smart Watch,1,12075,8184,12075,8184,3891,0.3222
+ORD-1273,2026-03-02,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Mechanical Keyboard,1,9410,5963,9410,5963,3447,0.3663
+ORD-1206,2026-03-03,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Yoga Mat,2,3662,1965,7324,3930,3394,0.4634
+ORD-1256,2026-03-03,Khyber Pakhtunkhwa,Peshawar,Online Store,Lifestyle,Insulated Water Bottle,2,2324,1154,4648,2308,2340,0.5034
+ORD-1265,2026-03-03,Balochistan,Quetta,Marketplace,Electronics,Smart Watch,2,12631,8258,25262,16516,8746,0.3462
+ORD-1186,2026-03-04,Sindh,Sukkur,Marketplace,Electronics,Smart Watch,4,12047,7971,48188,31884,16304,0.3383
+ORD-1198,2026-03-04,Punjab,Lahore,Marketplace,Office,Notebook Set,8,1249,587,9992,4696,5296,0.53
+ORD-1204,2026-03-04,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Yoga Mat,4,3436,1826,13744,7304,6440,0.4686
+ORD-1214,2026-03-04,Sindh,Hyderabad,Retail Store,Office,Notebook Set,5,1245,609,6225,3045,3180,0.5108
+ORD-1223,2026-03-04,Balochistan,Quetta,Marketplace,Electronics,Monitor Light Bar,4,7825,4634,31300,18536,12764,0.4078
+ORD-1216,2026-03-05,Islamabad Capital Territory,Islamabad,Retail Store,Lifestyle,Ceramic Mug Set,3,2474,1343,7422,4029,3393,0.4572
+ORD-1231,2026-03-05,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Insulated Water Bottle,7,2225,1130,15575,7910,7665,0.4921
+ORD-1233,2026-03-05,Punjab,Faisalabad,Online Store,Lifestyle,Travel Backpack,7,6666,3885,46662,27195,19467,0.4172
+ORD-1253,2026-03-05,Punjab,Lahore,Online Store,Office,Desk Lamp,7,4143,2213,29001,15491,13510,0.4658
+ORD-1263,2026-03-05,Punjab,Lahore,Online Store,Office,Notebook Set,7,1235,584,8645,4088,4557,0.5271
+ORD-1270,2026-03-05,Sindh,Hyderabad,Retail Store,Office,Laptop Stand,4,4456,2417,17824,9668,8156,0.4576
+ORD-1199,2026-03-06,Punjab,Multan,Marketplace,Office,Notebook Set,2,1348,643,2696,1286,1410,0.523
+ORD-1211,2026-03-06,Punjab,Faisalabad,Retail Store,Lifestyle,Insulated Water Bottle,1,2244,1144,2244,1144,1100,0.4902
+ORD-1226,2026-03-07,Balochistan,Gwadar,Marketplace,Office,Ergonomic Office Chair,6,29130,20769,174780,124614,50166,0.287
+ORD-1236,2026-03-07,Punjab,Multan,Retail Store,Electronics,Wireless Earbuds,2,6481,4060,12962,8120,4842,0.3736
+ORD-1242,2026-03-07,Punjab,Faisalabad,Online Store,Lifestyle,Ceramic Mug Set,3,2628,1396,7884,4188,3696,0.4688
+ORD-1244,2026-03-07,Sindh,Sukkur,Online Store,Lifestyle,Travel Backpack,2,6876,4075,13752,8150,5602,0.4074
+ORD-1249,2026-03-07,Sindh,Karachi,Online Store,Lifestyle,Yoga Mat,2,3414,1807,6828,3614,3214,0.4707
+ORD-1254,2026-03-07,Sindh,Sukkur,Online Store,Electronics,Wireless Earbuds,4,6711,4157,26844,16628,10216,0.3806
+ORD-1217,2026-03-08,Punjab,Lahore,Online Store,Office,Desk Lamp,5,4188,2158,20940,10790,10150,0.4847
+ORD-1260,2026-03-08,Punjab,Faisalabad,Marketplace,Electronics,Mechanical Keyboard,2,9422,5986,18844,11972,6872,0.3647
+ORD-1276,2026-03-08,Punjab,Faisalabad,Online Store,Lifestyle,Insulated Water Bottle,6,2253,1099,13518,6594,6924,0.5122
+ORD-1225,2026-03-09,Punjab,Rawalpindi,Online Store,Electronics,Smart Watch,6,12460,8410,74760,50460,24300,0.325
+ORD-1232,2026-03-09,Punjab,Multan,Online Store,Office,Laptop Stand,6,4637,2546,27822,15276,12546,0.4509
+ORD-1252,2026-03-09,Punjab,Faisalabad,Marketplace,Office,Laptop Stand,8,4632,2496,37056,19968,17088,0.4611
+ORD-1267,2026-03-10,Islamabad Capital Territory,Islamabad,Online Store,Office,Ergonomic Office Chair,6,28153,19586,168918,117516,51402,0.3043
+ORD-1179,2026-03-11,Sindh,Sukkur,Marketplace,Electronics,Smart Watch,4,11367,7475,45468,29900,15568,0.3424
+ORD-1219,2026-03-11,Sindh,Sukkur,Online Store,Electronics,Mechanical Keyboard,1,8678,5653,8678,5653,3025,0.3486
+ORD-1250,2026-03-11,Punjab,Faisalabad,Online Store,Electronics,Smart Watch,1,11748,7831,11748,7831,3917,0.3334
+ORD-1200,2026-03-12,Sindh,Karachi,Retail Store,Office,Desk Lamp,1,4062,2075,4062,2075,1987,0.4892
+ORD-1201,2026-03-12,Punjab,Rawalpindi,Online Store,Electronics,Wireless Earbuds,6,6251,3836,37506,23016,14490,0.3863
+ORD-1205,2026-03-12,Balochistan,Quetta,Online Store,Electronics,Smart Watch,8,11882,7686,95056,61488,33568,0.3531
+ORD-1274,2026-03-12,Sindh,Hyderabad,Online Store,Office,Notebook Set,3,1309,638,3927,1914,2013,0.5126
+ORD-1184,2026-03-13,Punjab,Lahore,Online Store,Office,Desk Lamp,3,3775,1933,11325,5799,5526,0.4879
+ORD-1266,2026-03-13,Punjab,Rawalpindi,Online Store,Lifestyle,Travel Backpack,8,6677,3857,53416,30856,22560,0.4223
+ORD-1272,2026-03-13,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,6,6390,4046,38340,24276,14064,0.3668
+ORD-1188,2026-03-14,Khyber Pakhtunkhwa,Abbottabad,Retail Store,Lifestyle,Yoga Mat,4,3427,1840,13708,7360,6348,0.4631
+ORD-1197,2026-03-14,Sindh,Sukkur,Online Store,Electronics,Wireless Earbuds,3,6205,3790,18615,11370,7245,0.3892
+ORD-1215,2026-03-14,Sindh,Hyderabad,Online Store,Office,Notebook Set,2,1360,661,2720,1322,1398,0.514
+ORD-1178,2026-03-15,Sindh,Karachi,Corporate,Electronics,Smart Watch,8,12015,7705,96120,61640,34480,0.3587
+ORD-1187,2026-03-15,Sindh,Karachi,Marketplace,Office,Laptop Stand,5,4497,2531,22485,12655,9830,0.4372
+ORD-1209,2026-03-15,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Desk Lamp,4,3773,1976,15092,7904,7188,0.4763
+ORD-1228,2026-03-15,Islamabad Capital Territory,Islamabad,Corporate,Electronics,Smart Watch,10,11809,7914,118090,79140,38950,0.3298
+ORD-1251,2026-03-15,Punjab,Faisalabad,Online Store,Electronics,Smart Watch,1,11669,7590,11669,7590,4079,0.3496
+ORD-1259,2026-03-15,Punjab,Rawalpindi,Retail Store,Lifestyle,Travel Backpack,5,7031,3984,35155,19920,15235,0.4334
+ORD-1181,2026-03-16,Punjab,Multan,Online Store,Office,Notebook Set,6,1359,664,8154,3984,4170,0.5114
+ORD-1229,2026-03-16,Balochistan,Gwadar,Marketplace,Lifestyle,Travel Backpack,1,7124,4099,7124,4099,3025,0.4246
+ORD-1257,2026-03-16,Sindh,Sukkur,Online Store,Lifestyle,Travel Backpack,8,7348,4283,58784,34264,24520,0.4171
+ORD-1275,2026-03-16,Balochistan,Gwadar,Marketplace,Lifestyle,Yoga Mat,5,3503,1825,17515,9125,8390,0.479
+ORD-1189,2026-03-17,Punjab,Lahore,Marketplace,Electronics,Wireless Earbuds,1,6117,3742,6117,3742,2375,0.3883
+ORD-1221,2026-03-17,Islamabad Capital Territory,Islamabad,Retail Store,Electronics,Mechanical Keyboard,2,9458,6233,18916,12466,6450,0.341
+ORD-1264,2026-03-17,Punjab,Lahore,Online Store,Office,Desk Lamp,1,3870,1971,3870,1971,1899,0.4907
+ORD-1245,2026-03-18,Punjab,Rawalpindi,Retail Store,Lifestyle,Yoga Mat,3,3635,1951,10905,5853,5052,0.4633
+ORD-1182,2026-03-19,Khyber Pakhtunkhwa,Mardan,Retail Store,Office,Desk Lamp,1,4221,2225,4221,2225,1996,0.4729
+ORD-1183,2026-03-19,Punjab,Lahore,Online Store,Electronics,Smart Watch,3,12234,7947,36702,23841,12861,0.3504
+ORD-1180,2026-03-20,Sindh,Hyderabad,Online Store,Lifestyle,Yoga Mat,1,3620,1955,3620,1955,1665,0.4599
+ORD-1220,2026-03-20,Sindh,Hyderabad,Marketplace,Office,Desk Lamp,8,4152,2159,33216,17272,15944,0.48
+ORD-1239,2026-03-20,Sindh,Sukkur,Online Store,Office,Laptop Stand,2,4695,2659,9390,5318,4072,0.4337
+ORD-1243,2026-03-20,Islamabad Capital Territory,Islamabad,Online Store,Office,Notebook Set,8,1285,606,10280,4848,5432,0.5284
+ORD-1234,2026-03-21,Sindh,Karachi,Online Store,Office,Notebook Set,2,1279,598,2558,1196,1362,0.5324
+ORD-1235,2026-03-21,Sindh,Sukkur,Online Store,Office,Notebook Set,2,1296,636,2592,1272,1320,0.5093
+ORD-1258,2026-03-21,Balochistan,Gwadar,Online Store,Lifestyle,Insulated Water Bottle,3,2262,1153,6786,3459,3327,0.4903
+ORD-1193,2026-03-22,Sindh,Hyderabad,Online Store,Lifestyle,Ceramic Mug Set,6,2380,1276,14280,7656,6624,0.4639
+ORD-1210,2026-03-22,Sindh,Sukkur,Retail Store,Office,Desk Lamp,5,4228,2229,21140,11145,9995,0.4728
+ORD-1218,2026-03-22,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,4,7278,4138,29112,16552,12560,0.4314
+ORD-1246,2026-03-22,Balochistan,Gwadar,Marketplace,Office,Notebook Set,3,1267,625,3801,1875,1926,0.5067
+ORD-1262,2026-03-22,Sindh,Karachi,Online Store,Electronics,Wireless Earbuds,4,6494,4058,25976,16232,9744,0.3751
+ORD-1268,2026-03-22,Punjab,Faisalabad,Retail Store,Office,Desk Lamp,5,4213,2240,21065,11200,9865,0.4683
+ORD-1202,2026-03-23,Sindh,Sukkur,Marketplace,Office,Notebook Set,3,1362,648,4086,1944,2142,0.5242
+ORD-1241,2026-03-23,Islamabad Capital Territory,Islamabad,Online Store,Office,Ergonomic Office Chair,3,30397,21126,91191,63378,27813,0.305
+ORD-1248,2026-03-23,Balochistan,Quetta,Retail Store,Office,Desk Lamp,5,3787,1936,18935,9680,9255,0.4888
+ORD-1255,2026-03-23,Sindh,Hyderabad,Corporate,Office,Ergonomic Office Chair,4,29689,20818,118756,83272,35484,0.2988
+ORD-1185,2026-03-24,Punjab,Rawalpindi,Marketplace,Electronics,Wireless Earbuds,1,6884,4375,6884,4375,2509,0.3645
+ORD-1192,2026-03-24,Punjab,Faisalabad,Corporate,Office,Laptop Stand,8,4509,2424,36072,19392,16680,0.4624
+ORD-1207,2026-03-24,Islamabad Capital Territory,Islamabad,Online Store,Office,Ergonomic Office Chair,6,28367,19488,170202,116928,53274,0.313
+ORD-1237,2026-03-24,Punjab,Faisalabad,Online Store,Office,Desk Lamp,1,4101,2117,4101,2117,1984,0.4838
+ORD-1238,2026-03-24,Sindh,Hyderabad,Retail Store,Office,Notebook Set,4,1232,587,4928,2348,2580,0.5235
+ORD-1177,2026-03-25,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Insulated Water Bottle,8,2328,1167,18624,9336,9288,0.4987
+ORD-1190,2026-03-25,Punjab,Faisalabad,Online Store,Electronics,Mechanical Keyboard,1,9114,5956,9114,5956,3158,0.3465
+ORD-1194,2026-03-25,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Yoga Mat,3,3531,1841,10593,5523,5070,0.4786
+ORD-1196,2026-03-25,Punjab,Multan,Retail Store,Electronics,Wireless Earbuds,2,6683,4176,13366,8352,5014,0.3751
+ORD-1227,2026-03-25,Sindh,Hyderabad,Online Store,Electronics,Mechanical Keyboard,1,8794,5783,8794,5783,3011,0.3424
+ORD-1240,2026-03-25,Sindh,Sukkur,Online Store,Lifestyle,Yoga Mat,4,3301,1784,13204,7136,6068,0.4596
+ORD-1212,2026-03-26,Balochistan,Quetta,Marketplace,Electronics,Mechanical Keyboard,3,9489,5924,28467,17772,10695,0.3757
+ORD-1213,2026-03-26,Sindh,Sukkur,Marketplace,Lifestyle,Yoga Mat,8,3629,1953,29032,15624,13408,0.4618
+ORD-1261,2026-03-26,Sindh,Sukkur,Marketplace,Electronics,Mechanical Keyboard,2,9145,5957,18290,11914,6376,0.3486
+ORD-1271,2026-03-26,Balochistan,Gwadar,Corporate,Lifestyle,Ceramic Mug Set,4,2578,1373,10312,5492,4820,0.4674
+ORD-1203,2026-03-27,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,2,6878,4287,13756,8574,5182,0.3767
+ORD-1208,2026-03-27,Punjab,Rawalpindi,Retail Store,Electronics,Wireless Earbuds,2,6293,3999,12586,7998,4588,0.3645
+ORD-1195,2026-03-28,Balochistan,Quetta,Online Store,Electronics,Monitor Light Bar,7,7630,4635,53410,32445,20965,0.3925
+ORD-1360,2026-04-01,Balochistan,Quetta,Online Store,Electronics,Monitor Light Bar,6,7782,4562,46692,27372,19320,0.4138
+ORD-1279,2026-04-02,Sindh,Hyderabad,Marketplace,Lifestyle,Insulated Water Bottle,8,2159,1080,17272,8640,8632,0.4998
+ORD-1292,2026-04-02,Sindh,Hyderabad,Online Store,Office,Ergonomic Office Chair,8,29859,20429,238872,163432,75440,0.3158
+ORD-1308,2026-04-02,Balochistan,Gwadar,Corporate,Electronics,Mechanical Keyboard,10,8864,5533,88640,55330,33310,0.3758
+ORD-1299,2026-04-03,Punjab,Rawalpindi,Marketplace,Lifestyle,Yoga Mat,1,3562,1929,3562,1929,1633,0.4585
+ORD-1306,2026-04-03,Balochistan,Gwadar,Online Store,Office,Notebook Set,5,1251,589,6255,2945,3310,0.5292
+ORD-1307,2026-04-03,Punjab,Multan,Retail Store,Electronics,Smart Watch,4,11453,7714,45812,30856,14956,0.3265
+ORD-1312,2026-04-03,Islamabad Capital Territory,Islamabad,Marketplace,Office,Notebook Set,8,1222,581,9776,4648,5128,0.5245
+ORD-1313,2026-04-03,Punjab,Rawalpindi,Online Store,Lifestyle,Insulated Water Bottle,2,2199,1112,4398,2224,2174,0.4943
+ORD-1342,2026-04-03,Balochistan,Quetta,Online Store,Lifestyle,Insulated Water Bottle,8,2118,1072,16944,8576,8368,0.4939
+ORD-1349,2026-04-03,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Mechanical Keyboard,7,8784,5498,61488,38486,23002,0.3741
+ORD-1364,2026-04-04,Punjab,Rawalpindi,Marketplace,Office,Desk Lamp,2,3930,2027,7860,4054,3806,0.4842
+ORD-1367,2026-04-04,Punjab,Multan,Online Store,Lifestyle,Travel Backpack,7,7360,4385,51520,30695,20825,0.4042
+ORD-1368,2026-04-04,Punjab,Faisalabad,Corporate,Lifestyle,Yoga Mat,7,3583,1912,25081,13384,11697,0.4664
+ORD-1277,2026-04-05,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Electronics,Monitor Light Bar,2,7503,4436,15006,8872,6134,0.4088
+ORD-1303,2026-04-05,Punjab,Multan,Online Store,Electronics,Smart Watch,2,12512,8163,25024,16326,8698,0.3476
+ORD-1316,2026-04-05,Punjab,Lahore,Marketplace,Electronics,Smart Watch,5,12193,8052,60965,40260,20705,0.3396
+ORD-1318,2026-04-05,Punjab,Faisalabad,Marketplace,Lifestyle,Travel Backpack,2,6890,3984,13780,7968,5812,0.4218
+ORD-1329,2026-04-05,Balochistan,Quetta,Online Store,Lifestyle,Insulated Water Bottle,8,2104,1049,16832,8392,8440,0.5014
+ORD-1278,2026-04-06,Khyber Pakhtunkhwa,Mardan,Online Store,Lifestyle,Travel Backpack,5,7251,4234,36255,21170,15085,0.4161
+ORD-1288,2026-04-06,Punjab,Multan,Marketplace,Electronics,Wireless Earbuds,7,6434,4022,45038,28154,16884,0.3749
+ORD-1315,2026-04-06,Punjab,Rawalpindi,Online Store,Electronics,Mechanical Keyboard,2,8891,5620,17782,11240,6542,0.3679
+ORD-1325,2026-04-06,Sindh,Sukkur,Corporate,Electronics,Monitor Light Bar,10,7239,4431,72390,44310,28080,0.3879
+ORD-1371,2026-04-06,Sindh,Hyderabad,Corporate,Electronics,Smart Watch,9,11576,7694,104184,69246,34938,0.3353
+ORD-1294,2026-04-08,Sindh,Hyderabad,Marketplace,Lifestyle,Yoga Mat,7,3509,1858,24563,13006,11557,0.4705
+ORD-1302,2026-04-08,Balochistan,Gwadar,Corporate,Lifestyle,Travel Backpack,7,6915,4114,48405,28798,19607,0.4051
+ORD-1314,2026-04-08,Punjab,Rawalpindi,Online Store,Lifestyle,Travel Backpack,2,7082,3997,14164,7994,6170,0.4356
+ORD-1334,2026-04-08,Balochistan,Quetta,Marketplace,Lifestyle,Yoga Mat,2,3490,1879,6980,3758,3222,0.4616
+ORD-1344,2026-04-08,Punjab,Rawalpindi,Online Store,Electronics,Smart Watch,8,11395,7421,91160,59368,31792,0.3487
+ORD-1365,2026-04-08,Punjab,Faisalabad,Online Store,Electronics,Wireless Earbuds,7,6844,4139,47908,28973,18935,0.3952
+ORD-1309,2026-04-09,Islamabad Capital Territory,Islamabad,Online Store,Office,Ergonomic Office Chair,7,28607,20037,200249,140259,59990,0.2996
+ORD-1335,2026-04-09,Balochistan,Gwadar,Online Store,Office,Laptop Stand,5,4316,2338,21580,11690,9890,0.4583
+ORD-1363,2026-04-09,Balochistan,Quetta,Online Store,Office,Notebook Set,4,1320,636,5280,2544,2736,0.5182
+ORD-1379,2026-04-09,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Office,Notebook Set,7,1245,600,8715,4200,4515,0.5181
+ORD-1281,2026-04-10,Islamabad Capital Territory,Islamabad,Retail Store,Lifestyle,Ceramic Mug Set,5,2518,1383,12590,6915,5675,0.4508
+ORD-1321,2026-04-10,Balochistan,Gwadar,Marketplace,Office,Notebook Set,2,1309,626,2618,1252,1366,0.5218
+ORD-1326,2026-04-10,Sindh,Karachi,Online Store,Office,Laptop Stand,5,4511,2464,22555,12320,10235,0.4538
+ORD-1327,2026-04-10,Punjab,Lahore,Online Store,Electronics,Mechanical Keyboard,7,9156,6022,64092,42154,21938,0.3423
+ORD-1362,2026-04-10,Islamabad Capital Territory,Islamabad,Corporate,Lifestyle,Travel Backpack,7,6740,3833,47180,26831,20349,0.4313
+ORD-1320,2026-04-11,Sindh,Karachi,Retail Store,Electronics,Wireless Earbuds,1,6371,3833,6371,3833,2538,0.3984
+ORD-1338,2026-04-11,Punjab,Faisalabad,Online Store,Electronics,Smart Watch,7,12264,8145,85848,57015,28833,0.3359
+ORD-1359,2026-04-11,Punjab,Multan,Retail Store,Office,Laptop Stand,1,4692,2560,4692,2560,2132,0.4544
+ORD-1298,2026-04-12,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Laptop Stand,8,4764,2588,38112,20704,17408,0.4568
+ORD-1304,2026-04-12,Sindh,Hyderabad,Retail Store,Lifestyle,Insulated Water Bottle,1,2298,1162,2298,1162,1136,0.4943
+ORD-1328,2026-04-12,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Office,Desk Lamp,4,4107,2180,16428,8720,7708,0.4692
+ORD-1333,2026-04-12,Sindh,Hyderabad,Online Store,Office,Laptop Stand,1,4234,2336,4234,2336,1898,0.4483
+ORD-1370,2026-04-12,Sindh,Hyderabad,Marketplace,Office,Notebook Set,4,1262,599,5048,2396,2652,0.5254
+ORD-1282,2026-04-13,Sindh,Sukkur,Online Store,Electronics,Mechanical Keyboard,1,8962,5847,8962,5847,3115,0.3476
+ORD-1381,2026-04-13,Islamabad Capital Territory,Islamabad,Retail Store,Lifestyle,Insulated Water Bottle,2,2278,1139,4556,2278,2278,0.5
+ORD-1284,2026-04-14,Punjab,Lahore,Marketplace,Electronics,Mechanical Keyboard,5,8642,5416,43210,27080,16130,0.3733
+ORD-1297,2026-04-14,Islamabad Capital Territory,Islamabad,Retail Store,Electronics,Wireless Earbuds,5,6384,3871,31920,19355,12565,0.3936
+ORD-1340,2026-04-14,Punjab,Multan,Marketplace,Lifestyle,Insulated Water Bottle,8,2214,1108,17712,8864,8848,0.4995
+ORD-1366,2026-04-14,Sindh,Hyderabad,Online Store,Office,Laptop Stand,5,4339,2357,21695,11785,9910,0.4568
+ORD-1369,2026-04-14,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Desk Lamp,1,4215,2223,4215,2223,1992,0.4726
+ORD-1305,2026-04-15,Islamabad Capital Territory,Islamabad,Corporate,Office,Notebook Set,6,1283,618,7698,3708,3990,0.5183
+ORD-1336,2026-04-15,Punjab,Rawalpindi,Retail Store,Office,Desk Lamp,2,4209,2230,8418,4460,3958,0.4702
+ORD-1352,2026-04-15,Sindh,Karachi,Corporate,Office,Laptop Stand,7,4699,2544,32893,17808,15085,0.4586
+ORD-1375,2026-04-15,Punjab,Multan,Marketplace,Electronics,Smart Watch,2,11645,7475,23290,14950,8340,0.3581
+ORD-1280,2026-04-16,Khyber Pakhtunkhwa,Abbottabad,Retail Store,Lifestyle,Ceramic Mug Set,4,2636,1420,10544,5680,4864,0.4613
+ORD-1285,2026-04-16,Sindh,Sukkur,Online Store,Electronics,Smart Watch,6,11699,7637,70194,45822,24372,0.3472
+ORD-1291,2026-04-16,Balochistan,Gwadar,Marketplace,Electronics,Smart Watch,2,12177,8161,24354,16322,8032,0.3298
+ORD-1293,2026-04-16,Punjab,Multan,Marketplace,Lifestyle,Insulated Water Bottle,4,2199,1132,8796,4528,4268,0.4852
+ORD-1355,2026-04-16,Sindh,Sukkur,Online Store,Electronics,Smart Watch,8,12600,8071,100800,64568,36232,0.3594
+ORD-1380,2026-04-16,Punjab,Lahore,Marketplace,Lifestyle,Insulated Water Bottle,5,2263,1101,11315,5505,5810,0.5135
+ORD-1343,2026-04-17,Khyber Pakhtunkhwa,Peshawar,Retail Store,Electronics,Smart Watch,3,11385,7545,34155,22635,11520,0.3373
+ORD-1354,2026-04-17,Punjab,Multan,Marketplace,Lifestyle,Yoga Mat,2,3578,1856,7156,3712,3444,0.4813
+ORD-1376,2026-04-17,Punjab,Multan,Online Store,Office,Desk Lamp,7,4138,2136,28966,14952,14014,0.4838
+ORD-1300,2026-04-18,Punjab,Faisalabad,Marketplace,Electronics,Smart Watch,4,11919,8064,47676,32256,15420,0.3234
+ORD-1317,2026-04-18,Punjab,Rawalpindi,Online Store,Office,Notebook Set,5,1287,613,6435,3065,3370,0.5237
+ORD-1322,2026-04-18,Punjab,Rawalpindi,Retail Store,Electronics,Wireless Earbuds,4,6656,4199,26624,16796,9828,0.3691
+ORD-1330,2026-04-19,Punjab,Rawalpindi,Marketplace,Office,Desk Lamp,4,3941,2011,15764,8044,7720,0.4897
+ORD-1283,2026-04-20,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Mechanical Keyboard,4,8581,5500,34324,22000,12324,0.359
+ORD-1301,2026-04-20,Khyber Pakhtunkhwa,Abbottabad,Retail Store,Electronics,Smart Watch,2,11849,7808,23698,15616,8082,0.341
+ORD-1310,2026-04-20,Khyber Pakhtunkhwa,Mardan,Marketplace,Electronics,Wireless Earbuds,2,6685,4243,13370,8486,4884,0.3653
+ORD-1345,2026-04-20,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Wireless Earbuds,1,6226,3866,6226,3866,2360,0.3791
+ORD-1357,2026-04-20,Sindh,Karachi,Online Store,Lifestyle,Insulated Water Bottle,2,2304,1150,4608,2300,2308,0.5009
+ORD-1346,2026-04-21,Punjab,Multan,Online Store,Office,Desk Lamp,8,4180,2150,33440,17200,16240,0.4856
+ORD-1348,2026-04-21,Sindh,Karachi,Online Store,Office,Notebook Set,3,1268,596,3804,1788,2016,0.53
+ORD-1290,2026-04-22,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Smart Watch,3,12701,8403,38103,25209,12894,0.3384
+ORD-1319,2026-04-22,Sindh,Sukkur,Online Store,Lifestyle,Ceramic Mug Set,8,2443,1315,19544,10520,9024,0.4617
+ORD-1361,2026-04-22,Balochistan,Gwadar,Marketplace,Electronics,Mechanical Keyboard,2,9040,5916,18080,11832,6248,0.3456
+ORD-1295,2026-04-23,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Lifestyle,Insulated Water Bottle,5,2076,1023,10380,5115,5265,0.5072
+ORD-1337,2026-04-23,Punjab,Multan,Online Store,Lifestyle,Yoga Mat,3,3309,1775,9927,5325,4602,0.4636
+ORD-1341,2026-04-23,Sindh,Hyderabad,Marketplace,Lifestyle,Yoga Mat,1,3548,1919,3548,1919,1629,0.4591
+ORD-1353,2026-04-23,Balochistan,Quetta,Online Store,Office,Desk Lamp,6,3927,2050,23562,12300,11262,0.478
+ORD-1286,2026-04-24,Sindh,Hyderabad,Online Store,Office,Notebook Set,8,1229,588,9832,4704,5128,0.5216
+ORD-1289,2026-04-24,Sindh,Sukkur,Online Store,Office,Ergonomic Office Chair,5,28012,19662,140060,98310,41750,0.2981
+ORD-1332,2026-04-24,Sindh,Hyderabad,Marketplace,Electronics,Mechanical Keyboard,2,8619,5532,17238,11064,6174,0.3582
+ORD-1372,2026-04-24,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Smart Watch,5,11914,7902,59570,39510,20060,0.3367
+ORD-1378,2026-04-24,Sindh,Karachi,Marketplace,Office,Notebook Set,5,1222,573,6110,2865,3245,0.5311
+ORD-1324,2026-04-25,Sindh,Karachi,Retail Store,Lifestyle,Travel Backpack,2,7234,4263,14468,8526,5942,0.4107
+ORD-1331,2026-04-25,Islamabad Capital Territory,Islamabad,Online Store,Office,Laptop Stand,4,4292,2390,17168,9560,7608,0.4432
+ORD-1339,2026-04-25,Sindh,Sukkur,Marketplace,Electronics,Wireless Earbuds,4,6355,3841,25420,15364,10056,0.3956
+ORD-1347,2026-04-25,Islamabad Capital Territory,Islamabad,Marketplace,Office,Desk Lamp,7,4133,2145,28931,15015,13916,0.481
+ORD-1323,2026-04-26,Punjab,Multan,Marketplace,Lifestyle,Yoga Mat,7,3448,1782,24136,12474,11662,0.4832
+ORD-1356,2026-04-26,Punjab,Faisalabad,Online Store,Office,Notebook Set,8,1282,599,10256,4792,5464,0.5328
+ORD-1358,2026-04-26,Balochistan,Quetta,Online Store,Lifestyle,Ceramic Mug Set,3,2469,1332,7407,3996,3411,0.4605
+ORD-1287,2026-04-27,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Office,Notebook Set,3,1294,614,3882,1842,2040,0.5255
+ORD-1296,2026-04-27,Islamabad Capital Territory,Islamabad,Retail Store,Electronics,Mechanical Keyboard,5,9267,5780,46335,28900,17435,0.3763
+ORD-1351,2026-04-27,Punjab,Lahore,Retail Store,Office,Notebook Set,1,1344,660,1344,660,684,0.5089
+ORD-1373,2026-04-27,Sindh,Hyderabad,Online Store,Electronics,Smart Watch,6,12435,8164,74610,48984,25626,0.3435
+ORD-1374,2026-04-27,Punjab,Faisalabad,Marketplace,Lifestyle,Travel Backpack,8,7363,4378,58904,35024,23880,0.4054
+ORD-1311,2026-04-28,Islamabad Capital Territory,Islamabad,Marketplace,Electronics,Wireless Earbuds,4,6357,4030,25428,16120,9308,0.3661
+ORD-1350,2026-04-28,Punjab,Rawalpindi,Marketplace,Electronics,Mechanical Keyboard,6,9485,6073,56910,36438,20472,0.3597
+ORD-1377,2026-04-28,Punjab,Lahore,Marketplace,Lifestyle,Travel Backpack,2,6634,3962,13268,7924,5344,0.4028
+ORD-1416,2026-05-01,Sindh,Karachi,Corporate,Electronics,Wireless Earbuds,10,6809,4304,68090,43040,25050,0.3679
+ORD-1425,2026-05-01,Islamabad Capital Territory,Islamabad,Marketplace,Office,Desk Lamp,7,4013,2049,28091,14343,13748,0.4894
+ORD-1472,2026-05-01,Punjab,Multan,Marketplace,Office,Laptop Stand,1,4426,2369,4426,2369,2057,0.4648
+ORD-1488,2026-05-01,Balochistan,Gwadar,Corporate,Office,Desk Lamp,12,3887,2069,46644,24828,21816,0.4677
+ORD-1490,2026-05-01,Islamabad Capital Territory,Islamabad,Retail Store,Electronics,Monitor Light Bar,5,7757,4544,38785,22720,16065,0.4142
+ORD-1421,2026-05-02,Balochistan,Gwadar,Online Store,Lifestyle,Ceramic Mug Set,1,2495,1315,2495,1315,1180,0.4729
+ORD-1468,2026-05-02,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Ceramic Mug Set,4,2487,1378,9948,5512,4436,0.4459
+ORD-1476,2026-05-02,Sindh,Sukkur,Corporate,Electronics,Mechanical Keyboard,12,8719,5445,104628,65340,39288,0.3755
+ORD-1383,2026-05-03,Sindh,Hyderabad,Retail Store,Lifestyle,Insulated Water Bottle,2,2223,1101,4446,2202,2244,0.5047
+ORD-1394,2026-05-03,Sindh,Hyderabad,Online Store,Electronics,Mechanical Keyboard,6,8771,5613,52626,33678,18948,0.3601
+ORD-1401,2026-05-03,Punjab,Rawalpindi,Marketplace,Office,Laptop Stand,4,4463,2481,17852,9924,7928,0.4441
+ORD-1448,2026-05-04,Sindh,Sukkur,Corporate,Electronics,Mechanical Keyboard,5,8694,5728,43470,28640,14830,0.3412
+ORD-1478,2026-05-04,Sindh,Sukkur,Online Store,Office,Notebook Set,7,1222,598,8554,4186,4368,0.5106
+ORD-1479,2026-05-04,Islamabad Capital Territory,Islamabad,Retail Store,Electronics,Wireless Earbuds,2,6735,4161,13470,8322,5148,0.3822
+ORD-1403,2026-05-05,Punjab,Faisalabad,Marketplace,Office,Laptop Stand,3,4513,2525,13539,7575,5964,0.4405
+ORD-1419,2026-05-05,Punjab,Faisalabad,Online Store,Electronics,Smart Watch,8,11463,7377,91704,59016,32688,0.3565
+ORD-1449,2026-05-05,Balochistan,Gwadar,Online Store,Lifestyle,Ceramic Mug Set,1,2442,1330,2442,1330,1112,0.4554
+ORD-1388,2026-05-06,Sindh,Karachi,Marketplace,Electronics,Wireless Earbuds,4,6841,4278,27364,17112,10252,0.3747
+ORD-1406,2026-05-06,Punjab,Multan,Marketplace,Office,Notebook Set,6,1347,657,8082,3942,4140,0.5122
+ORD-1444,2026-05-06,Sindh,Hyderabad,Online Store,Office,Ergonomic Office Chair,3,28653,20566,85959,61698,24261,0.2822
+ORD-1459,2026-05-06,Islamabad Capital Territory,Islamabad,Retail Store,Office,Ergonomic Office Chair,3,30344,20783,91032,62349,28683,0.3151
+ORD-1481,2026-05-06,Balochistan,Gwadar,Marketplace,Electronics,Wireless Earbuds,8,6123,3823,48984,30584,18400,0.3756
+ORD-1458,2026-05-07,Balochistan,Gwadar,Retail Store,Electronics,Smart Watch,4,11695,7522,46780,30088,16692,0.3568
+ORD-1445,2026-05-08,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Yoga Mat,2,3416,1762,6832,3524,3308,0.4842
+ORD-1446,2026-05-08,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Yoga Mat,7,3525,1913,24675,13391,11284,0.4573
+ORD-1386,2026-05-09,Punjab,Rawalpindi,Online Store,Electronics,Wireless Earbuds,7,6419,3953,44933,27671,17262,0.3842
+ORD-1423,2026-05-09,Khyber Pakhtunkhwa,Abbottabad,Corporate,Electronics,Wireless Earbuds,10,6399,4006,63990,40060,23930,0.374
+ORD-1442,2026-05-09,Punjab,Lahore,Corporate,Office,Ergonomic Office Chair,10,30052,20729,300520,207290,93230,0.3102
+ORD-1385,2026-05-10,Sindh,Sukkur,Retail Store,Office,Ergonomic Office Chair,5,29898,21140,149490,105700,43790,0.2929
+ORD-1433,2026-05-10,Sindh,Hyderabad,Online Store,Electronics,Monitor Light Bar,8,7411,4336,59288,34688,24600,0.4149
+ORD-1410,2026-05-11,Balochistan,Gwadar,Retail Store,Electronics,Monitor Light Bar,4,7759,4681,31036,18724,12312,0.3967
+ORD-1427,2026-05-11,Punjab,Faisalabad,Online Store,Office,Ergonomic Office Chair,2,28644,20388,57288,40776,16512,0.2882
+ORD-1431,2026-05-11,Sindh,Karachi,Online Store,Office,Ergonomic Office Chair,7,27568,18738,192976,131166,61810,0.3203
+ORD-1428,2026-05-12,Khyber Pakhtunkhwa,Mardan,Marketplace,Office,Notebook Set,5,1266,605,6330,3025,3305,0.5221
+ORD-1484,2026-05-12,Balochistan,Quetta,Corporate,Lifestyle,Ceramic Mug Set,9,2570,1411,23130,12699,10431,0.451
+ORD-1487,2026-05-12,Sindh,Sukkur,Marketplace,Electronics,Smart Watch,7,12645,8164,88515,57148,31367,0.3544
+ORD-1382,2026-05-13,Islamabad Capital Territory,Islamabad,Marketplace,Office,Laptop Stand,3,4516,2411,13548,7233,6315,0.4661
+ORD-1384,2026-05-13,Punjab,Rawalpindi,Online Store,Electronics,Mechanical Keyboard,8,8901,5674,71208,45392,25816,0.3625
+ORD-1389,2026-05-13,Sindh,Hyderabad,Online Store,Office,Laptop Stand,3,4642,2592,13926,7776,6150,0.4416
+ORD-1405,2026-05-13,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,5,6117,3864,30585,19320,11265,0.3683
+ORD-1447,2026-05-13,Sindh,Sukkur,Online Store,Lifestyle,Travel Backpack,8,7146,4075,57168,32600,24568,0.4298
+ORD-1482,2026-05-13,Punjab,Faisalabad,Marketplace,Electronics,Wireless Earbuds,1,6270,3895,6270,3895,2375,0.3788
+ORD-1404,2026-05-14,Sindh,Sukkur,Corporate,Lifestyle,Ceramic Mug Set,7,2433,1349,17031,9443,7588,0.4455
+ORD-1413,2026-05-14,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Desk Lamp,7,4187,2153,29309,15071,14238,0.4858
+ORD-1454,2026-05-14,Punjab,Faisalabad,Corporate,Lifestyle,Travel Backpack,6,7155,4113,42930,24678,18252,0.4252
+ORD-1409,2026-05-15,Punjab,Lahore,Corporate,Electronics,Monitor Light Bar,11,7081,4196,77891,46156,31735,0.4074
+ORD-1429,2026-05-15,Balochistan,Quetta,Online Store,Electronics,Monitor Light Bar,2,7764,4559,15528,9118,6410,0.4128
+ORD-1438,2026-05-15,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Ceramic Mug Set,7,2502,1336,17514,9352,8162,0.466
+ORD-1450,2026-05-15,Punjab,Faisalabad,Online Store,Electronics,Smart Watch,1,11379,7686,11379,7686,3693,0.3245
+ORD-1452,2026-05-15,Punjab,Rawalpindi,Online Store,Electronics,Mechanical Keyboard,2,9086,5748,18172,11496,6676,0.3674
+ORD-1460,2026-05-15,Sindh,Karachi,Online Store,Office,Notebook Set,6,1319,634,7914,3804,4110,0.5193
+ORD-1387,2026-05-16,Sindh,Hyderabad,Marketplace,Office,Notebook Set,2,1339,641,2678,1282,1396,0.5213
+ORD-1391,2026-05-16,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Mechanical Keyboard,3,8963,5744,26889,17232,9657,0.3591
+ORD-1471,2026-05-16,Punjab,Faisalabad,Retail Store,Electronics,Smart Watch,2,11714,7567,23428,15134,8294,0.354
+ORD-1422,2026-05-17,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Ceramic Mug Set,6,2414,1290,14484,7740,6744,0.4656
+ORD-1475,2026-05-17,Punjab,Multan,Online Store,Office,Notebook Set,2,1373,654,2746,1308,1438,0.5237
+ORD-1489,2026-05-17,Sindh,Sukkur,Online Store,Electronics,Smart Watch,1,11957,8112,11957,8112,3845,0.3216
+ORD-1392,2026-05-18,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Yoga Mat,5,3363,1808,16815,9040,7775,0.4624
+ORD-1414,2026-05-18,Punjab,Lahore,Marketplace,Electronics,Mechanical Keyboard,8,9093,5783,72744,46264,26480,0.364
+ORD-1432,2026-05-18,Punjab,Lahore,Corporate,Electronics,Smart Watch,7,12139,8036,84973,56252,28721,0.338
+ORD-1437,2026-05-18,Sindh,Sukkur,Retail Store,Office,Notebook Set,1,1238,595,1238,595,643,0.5194
+ORD-1467,2026-05-18,Balochistan,Gwadar,Online Store,Lifestyle,Insulated Water Bottle,8,2214,1085,17712,8680,9032,0.5099
+ORD-1477,2026-05-18,Sindh,Sukkur,Marketplace,Electronics,Wireless Earbuds,8,6686,4218,53488,33744,19744,0.3691
+ORD-1483,2026-05-18,Punjab,Rawalpindi,Marketplace,Office,Desk Lamp,8,3825,2042,30600,16336,14264,0.4661
+ORD-1390,2026-05-19,Punjab,Rawalpindi,Retail Store,Lifestyle,Ceramic Mug Set,4,2595,1417,10380,5668,4712,0.4539
+ORD-1396,2026-05-19,Sindh,Sukkur,Marketplace,Office,Laptop Stand,4,4538,2490,18152,9960,8192,0.4513
+ORD-1420,2026-05-19,Punjab,Rawalpindi,Online Store,Lifestyle,Travel Backpack,3,7028,3997,21084,11991,9093,0.4313
+ORD-1436,2026-05-19,Sindh,Sukkur,Marketplace,Office,Desk Lamp,4,3945,2005,15780,8020,7760,0.4918
+ORD-1395,2026-05-20,Punjab,Lahore,Retail Store,Lifestyle,Ceramic Mug Set,3,2471,1314,7413,3942,3471,0.4682
+ORD-1408,2026-05-20,Islamabad Capital Territory,Islamabad,Retail Store,Lifestyle,Insulated Water Bottle,4,2204,1134,8816,4536,4280,0.4855
+ORD-1415,2026-05-20,Sindh,Sukkur,Online Store,Electronics,Monitor Light Bar,1,7682,4550,7682,4550,3132,0.4077
+ORD-1399,2026-05-21,Punjab,Lahore,Online Store,Office,Laptop Stand,2,4233,2261,8466,4522,3944,0.4659
+ORD-1412,2026-05-21,Sindh,Hyderabad,Marketplace,Electronics,Mechanical Keyboard,2,8515,5576,17030,11152,5878,0.3452
+ORD-1466,2026-05-21,Punjab,Faisalabad,Online Store,Office,Ergonomic Office Chair,1,30109,21504,30109,21504,8605,0.2858
+ORD-1473,2026-05-21,Punjab,Multan,Marketplace,Office,Ergonomic Office Chair,7,29245,20625,204715,144375,60340,0.2948
+ORD-1474,2026-05-21,Punjab,Rawalpindi,Online Store,Office,Desk Lamp,3,3926,2056,11778,6168,5610,0.4763
+ORD-1424,2026-05-22,Punjab,Faisalabad,Online Store,Electronics,Wireless Earbuds,4,6773,4274,27092,17096,9996,0.369
+ORD-1464,2026-05-22,Punjab,Rawalpindi,Corporate,Office,Ergonomic Office Chair,4,29676,21098,118704,84392,34312,0.2891
+ORD-1470,2026-05-22,Sindh,Hyderabad,Retail Store,Office,Ergonomic Office Chair,1,27824,19663,27824,19663,8161,0.2933
+ORD-1426,2026-05-23,Sindh,Sukkur,Online Store,Lifestyle,Ceramic Mug Set,2,2352,1285,4704,2570,2134,0.4537
+ORD-1443,2026-05-23,Punjab,Lahore,Marketplace,Lifestyle,Yoga Mat,3,3652,1895,10956,5685,5271,0.4811
+ORD-1453,2026-05-23,Sindh,Sukkur,Retail Store,Office,Notebook Set,4,1347,635,5388,2540,2848,0.5286
+ORD-1455,2026-05-23,Sindh,Hyderabad,Online Store,Lifestyle,Insulated Water Bottle,6,2284,1152,13704,6912,6792,0.4956
+ORD-1456,2026-05-23,Punjab,Rawalpindi,Online Store,Office,Notebook Set,1,1297,636,1297,636,661,0.5096
+ORD-1465,2026-05-23,Khyber Pakhtunkhwa,Mardan,Marketplace,Electronics,Mechanical Keyboard,8,9137,5860,73096,46880,26216,0.3587
+ORD-1397,2026-05-24,Islamabad Capital Territory,Islamabad,Marketplace,Office,Notebook Set,5,1334,647,6670,3235,3435,0.515
+ORD-1461,2026-05-24,Sindh,Karachi,Marketplace,Office,Ergonomic Office Chair,2,30163,21671,60326,43342,16984,0.2815
+ORD-1400,2026-05-25,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,2,7030,4030,14060,8060,6000,0.4267
+ORD-1411,2026-05-25,Punjab,Multan,Marketplace,Electronics,Mechanical Keyboard,1,8525,5409,8525,5409,3116,0.3655
+ORD-1430,2026-05-25,Khyber Pakhtunkhwa,Peshawar,Marketplace,Electronics,Wireless Earbuds,5,6772,4280,33860,21400,12460,0.368
+ORD-1480,2026-05-25,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,7,6639,4093,46473,28651,17822,0.3835
+ORD-1398,2026-05-26,Punjab,Rawalpindi,Online Store,Lifestyle,Ceramic Mug Set,3,2482,1360,7446,4080,3366,0.4521
+ORD-1402,2026-05-26,Khyber Pakhtunkhwa,Mardan,Retail Store,Electronics,Monitor Light Bar,3,7178,4246,21534,12738,8796,0.4085
+ORD-1435,2026-05-26,Sindh,Hyderabad,Online Store,Electronics,Mechanical Keyboard,6,9354,6122,56124,36732,19392,0.3455
+ORD-1440,2026-05-26,Khyber Pakhtunkhwa,Peshawar,Retail Store,Office,Notebook Set,5,1268,591,6340,2955,3385,0.5339
+ORD-1451,2026-05-26,Khyber Pakhtunkhwa,Peshawar,Retail Store,Office,Ergonomic Office Chair,1,30032,21350,30032,21350,8682,0.2891
+ORD-1485,2026-05-26,Punjab,Lahore,Marketplace,Office,Desk Lamp,8,4169,2129,33352,17032,16320,0.4893
+ORD-1439,2026-05-27,Punjab,Rawalpindi,Online Store,Office,Desk Lamp,3,3817,1993,11451,5979,5472,0.4779
+ORD-1463,2026-05-27,Punjab,Rawalpindi,Marketplace,Office,Laptop Stand,5,4667,2543,23335,12715,10620,0.4551
+ORD-1469,2026-05-27,Punjab,Lahore,Marketplace,Electronics,Monitor Light Bar,6,7553,4596,45318,27576,17742,0.3915
+ORD-1486,2026-05-27,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Ergonomic Office Chair,4,30612,21633,122448,86532,35916,0.2933
+ORD-1393,2026-05-28,Punjab,Lahore,Online Store,Office,Desk Lamp,2,4229,2244,8458,4488,3970,0.4694
+ORD-1407,2026-05-28,Punjab,Faisalabad,Retail Store,Electronics,Wireless Earbuds,5,6415,3899,32075,19495,12580,0.3922
+ORD-1417,2026-05-28,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Insulated Water Bottle,2,2185,1062,4370,2124,2246,0.514
+ORD-1418,2026-05-28,Islamabad Capital Territory,Islamabad,Online Store,Office,Desk Lamp,8,4043,2072,32344,16576,15768,0.4875
+ORD-1434,2026-05-28,Punjab,Multan,Online Store,Electronics,Smart Watch,7,11567,7439,80969,52073,28896,0.3569
+ORD-1441,2026-05-28,Punjab,Rawalpindi,Retail Store,Lifestyle,Yoga Mat,4,3465,1795,13860,7180,6680,0.482
+ORD-1457,2026-05-28,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Notebook Set,8,1360,651,10880,5208,5672,0.5213
+ORD-1462,2026-05-28,Balochistan,Quetta,Marketplace,Lifestyle,Insulated Water Bottle,7,2277,1136,15939,7952,7987,0.5011
+ORD-1535,2026-06-01,Punjab,Faisalabad,Corporate,Office,Desk Lamp,12,3996,2107,47952,25284,22668,0.4727
+ORD-1502,2026-06-02,Punjab,Rawalpindi,Online Store,Lifestyle,Insulated Water Bottle,7,2295,1124,16065,7868,8197,0.5102
+ORD-1528,2026-06-02,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Yoga Mat,1,3503,1886,3503,1886,1617,0.4616
+ORD-1549,2026-06-02,Punjab,Lahore,Marketplace,Electronics,Wireless Earbuds,3,6861,4328,20583,12984,7599,0.3692
+ORD-1554,2026-06-02,Punjab,Rawalpindi,Retail Store,Electronics,Monitor Light Bar,3,7153,4287,21459,12861,8598,0.4007
+ORD-1588,2026-06-02,Punjab,Multan,Retail Store,Lifestyle,Insulated Water Bottle,4,2100,1072,8400,4288,4112,0.4895
+ORD-1496,2026-06-03,Punjab,Faisalabad,Marketplace,Electronics,Wireless Earbuds,1,6120,3765,6120,3765,2355,0.3848
+ORD-1524,2026-06-03,Punjab,Multan,Online Store,Lifestyle,Travel Backpack,7,7252,4300,50764,30100,20664,0.4071
+ORD-1540,2026-06-04,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Office,Notebook Set,5,1299,615,6495,3075,3420,0.5266
+ORD-1541,2026-06-04,Punjab,Multan,Online Store,Lifestyle,Ceramic Mug Set,7,2496,1367,17472,9569,7903,0.4523
+ORD-1562,2026-06-04,Punjab,Lahore,Retail Store,Office,Desk Lamp,3,3816,2023,11448,6069,5379,0.4699
+ORD-1587,2026-06-04,Sindh,Karachi,Online Store,Office,Notebook Set,1,1271,612,1271,612,659,0.5185
+ORD-1501,2026-06-05,Khyber Pakhtunkhwa,Mardan,Corporate,Office,Desk Lamp,9,4085,2141,36765,19269,17496,0.4759
+ORD-1533,2026-06-05,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Insulated Water Bottle,4,2109,1044,8436,4176,4260,0.505
+ORD-1545,2026-06-05,Punjab,Multan,Online Store,Electronics,Monitor Light Bar,3,7481,4385,22443,13155,9288,0.4138
+ORD-1503,2026-06-06,Khyber Pakhtunkhwa,Peshawar,Marketplace,Lifestyle,Ceramic Mug Set,7,2587,1393,18109,9751,8358,0.4615
+ORD-1510,2026-06-06,Punjab,Multan,Online Store,Electronics,Monitor Light Bar,4,7679,4598,30716,18392,12324,0.4012
+ORD-1572,2026-06-06,Punjab,Multan,Marketplace,Lifestyle,Ceramic Mug Set,7,2537,1387,17759,9709,8050,0.4533
+ORD-1576,2026-06-06,Sindh,Karachi,Marketplace,Electronics,Wireless Earbuds,7,6201,3871,43407,27097,16310,0.3757
+ORD-1580,2026-06-06,Punjab,Lahore,Marketplace,Office,Laptop Stand,4,4391,2478,17564,9912,7652,0.4357
+ORD-1586,2026-06-06,Islamabad Capital Territory,Islamabad,Marketplace,Office,Desk Lamp,8,3875,1989,31000,15912,15088,0.4867
+ORD-1589,2026-06-06,Islamabad Capital Territory,Islamabad,Retail Store,Office,Notebook Set,2,1358,668,2716,1336,1380,0.5081
+ORD-1511,2026-06-07,Punjab,Faisalabad,Online Store,Lifestyle,Insulated Water Bottle,7,2216,1123,15512,7861,7651,0.4932
+ORD-1519,2026-06-07,Punjab,Lahore,Online Store,Electronics,Smart Watch,3,11758,7738,35274,23214,12060,0.3419
+ORD-1544,2026-06-07,Islamabad Capital Territory,Islamabad,Marketplace,Office,Laptop Stand,5,4650,2561,23250,12805,10445,0.4492
+ORD-1551,2026-06-07,Punjab,Lahore,Online Store,Lifestyle,Insulated Water Bottle,2,2319,1194,4638,2388,2250,0.4851
+ORD-1552,2026-06-07,Islamabad Capital Territory,Islamabad,Retail Store,Electronics,Mechanical Keyboard,1,8990,5607,8990,5607,3383,0.3763
+ORD-1563,2026-06-07,Balochistan,Gwadar,Online Store,Lifestyle,Insulated Water Bottle,3,2172,1104,6516,3312,3204,0.4917
+ORD-1564,2026-06-07,Punjab,Faisalabad,Retail Store,Electronics,Smart Watch,2,12320,8072,24640,16144,8496,0.3448
+ORD-1582,2026-06-07,Punjab,Rawalpindi,Corporate,Lifestyle,Insulated Water Bottle,8,2151,1063,17208,8504,8704,0.5058
+ORD-1593,2026-06-07,Islamabad Capital Territory,Islamabad,Online Store,Office,Desk Lamp,3,3914,1984,11742,5952,5790,0.4931
+ORD-1520,2026-06-08,Sindh,Karachi,Online Store,Lifestyle,Yoga Mat,6,3659,1893,21954,11358,10596,0.4826
+ORD-1565,2026-06-08,Sindh,Karachi,Online Store,Electronics,Monitor Light Bar,8,7153,4213,57224,33704,23520,0.411
+ORD-1574,2026-06-08,Punjab,Faisalabad,Marketplace,Lifestyle,Travel Backpack,2,7272,4124,14544,8248,6296,0.4329
+ORD-1495,2026-06-09,Punjab,Rawalpindi,Corporate,Electronics,Wireless Earbuds,5,6198,3738,30990,18690,12300,0.3969
+ORD-1523,2026-06-09,Sindh,Sukkur,Retail Store,Electronics,Monitor Light Bar,4,7780,4693,31120,18772,12348,0.3968
+ORD-1527,2026-06-09,Punjab,Lahore,Marketplace,Lifestyle,Insulated Water Bottle,4,2258,1146,9032,4584,4448,0.4925
+ORD-1558,2026-06-09,Punjab,Rawalpindi,Corporate,Lifestyle,Ceramic Mug Set,6,2496,1364,14976,8184,6792,0.4535
+ORD-1491,2026-06-10,Punjab,Multan,Marketplace,Electronics,Wireless Earbuds,5,6192,3756,30960,18780,12180,0.3934
+ORD-1521,2026-06-10,Punjab,Faisalabad,Retail Store,Electronics,Mechanical Keyboard,1,8629,5555,8629,5555,3074,0.3562
+ORD-1522,2026-06-10,Sindh,Hyderabad,Corporate,Lifestyle,Ceramic Mug Set,4,2585,1363,10340,5452,4888,0.4727
+ORD-1555,2026-06-10,Balochistan,Gwadar,Retail Store,Lifestyle,Travel Backpack,4,6820,4072,27280,16288,10992,0.4029
+ORD-1561,2026-06-11,Sindh,Sukkur,Marketplace,Office,Laptop Stand,7,4433,2449,31031,17143,13888,0.4476
+ORD-1583,2026-06-11,Sindh,Hyderabad,Corporate,Lifestyle,Travel Backpack,4,6716,3997,26864,15988,10876,0.4049
+ORD-1506,2026-06-12,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Mechanical Keyboard,1,9235,5968,9235,5968,3267,0.3538
+ORD-1526,2026-06-12,Balochistan,Gwadar,Marketplace,Electronics,Wireless Earbuds,7,6613,4178,46291,29246,17045,0.3682
+ORD-1539,2026-06-12,Balochistan,Gwadar,Retail Store,Office,Desk Lamp,4,3854,1992,15416,7968,7448,0.4831
+ORD-1590,2026-06-12,Punjab,Lahore,Online Store,Lifestyle,Ceramic Mug Set,7,2500,1369,17500,9583,7917,0.4524
+ORD-1557,2026-06-13,Sindh,Sukkur,Marketplace,Office,Desk Lamp,2,3978,2012,7956,4024,3932,0.4942
+ORD-1559,2026-06-13,Balochistan,Quetta,Retail Store,Lifestyle,Travel Backpack,2,6944,3911,13888,7822,6066,0.4368
+ORD-1570,2026-06-13,Punjab,Lahore,Marketplace,Lifestyle,Ceramic Mug Set,5,2469,1332,12345,6660,5685,0.4605
+ORD-1531,2026-06-14,Punjab,Faisalabad,Online Store,Electronics,Wireless Earbuds,3,6719,4077,20157,12231,7926,0.3932
+ORD-1546,2026-06-14,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Smart Watch,6,12272,7872,73632,47232,26400,0.3585
+ORD-1497,2026-06-15,Khyber Pakhtunkhwa,Abbottabad,Online Store,Office,Laptop Stand,5,4685,2510,23425,12550,10875,0.4642
+ORD-1566,2026-06-15,Sindh,Hyderabad,Online Store,Lifestyle,Insulated Water Bottle,6,2126,1049,12756,6294,6462,0.5066
+ORD-1571,2026-06-15,Punjab,Rawalpindi,Online Store,Office,Laptop Stand,7,4682,2634,32774,18438,14336,0.4374
+ORD-1493,2026-06-16,Balochistan,Quetta,Retail Store,Office,Laptop Stand,5,4415,2475,22075,12375,9700,0.4394
+ORD-1560,2026-06-16,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Mechanical Keyboard,6,8745,5429,52470,32574,19896,0.3792
+ORD-1577,2026-06-16,Punjab,Multan,Marketplace,Office,Laptop Stand,8,4691,2618,37528,20944,16584,0.4419
+ORD-1492,2026-06-17,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Smart Watch,8,12191,7914,97528,63312,34216,0.3508
+ORD-1508,2026-06-17,Punjab,Faisalabad,Marketplace,Office,Desk Lamp,3,4133,2090,12399,6270,6129,0.4943
+ORD-1575,2026-06-17,Sindh,Sukkur,Online Store,Lifestyle,Insulated Water Bottle,6,2251,1133,13506,6798,6708,0.4967
+ORD-1513,2026-06-18,Sindh,Karachi,Retail Store,Electronics,Smart Watch,3,11548,7439,34644,22317,12327,0.3558
+ORD-1547,2026-06-18,Sindh,Sukkur,Corporate,Electronics,Wireless Earbuds,10,6715,4042,67150,40420,26730,0.3981
+ORD-1579,2026-06-19,Balochistan,Quetta,Marketplace,Office,Notebook Set,6,1257,600,7542,3600,3942,0.5227
+ORD-1516,2026-06-20,Punjab,Lahore,Online Store,Office,Desk Lamp,3,3849,2018,11547,6054,5493,0.4757
+ORD-1530,2026-06-20,Punjab,Rawalpindi,Online Store,Electronics,Mechanical Keyboard,8,8483,5519,67864,44152,23712,0.3494
+ORD-1548,2026-06-20,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Travel Backpack,5,7125,4016,35625,20080,15545,0.4364
+ORD-1569,2026-06-20,Islamabad Capital Territory,Islamabad,Corporate,Lifestyle,Travel Backpack,6,7321,4234,43926,25404,18522,0.4217
+ORD-1498,2026-06-21,Balochistan,Quetta,Marketplace,Lifestyle,Travel Backpack,8,6756,3883,54048,31064,22984,0.4253
+ORD-1517,2026-06-21,Sindh,Sukkur,Marketplace,Lifestyle,Insulated Water Bottle,2,2229,1139,4458,2278,2180,0.489
+ORD-1532,2026-06-21,Punjab,Rawalpindi,Online Store,Lifestyle,Travel Backpack,3,6807,4051,20421,12153,8268,0.4049
+ORD-1556,2026-06-21,Sindh,Sukkur,Marketplace,Office,Notebook Set,4,1259,601,5036,2404,2632,0.5226
+ORD-1578,2026-06-21,Punjab,Faisalabad,Marketplace,Office,Notebook Set,2,1363,636,2726,1272,1454,0.5334
+ORD-1591,2026-06-21,Sindh,Sukkur,Corporate,Lifestyle,Yoga Mat,10,3673,1922,36730,19220,17510,0.4767
+ORD-1509,2026-06-22,Islamabad Capital Territory,Islamabad,Retail Store,Electronics,Smart Watch,2,12207,7972,24414,15944,8470,0.3469
+ORD-1525,2026-06-22,Balochistan,Quetta,Online Store,Lifestyle,Insulated Water Bottle,6,2321,1167,13926,7002,6924,0.4972
+ORD-1550,2026-06-22,Sindh,Hyderabad,Online Store,Lifestyle,Travel Backpack,2,7302,4252,14604,8504,6100,0.4177
+ORD-1553,2026-06-22,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Ceramic Mug Set,5,2415,1276,12075,6380,5695,0.4716
+ORD-1584,2026-06-22,Islamabad Capital Territory,Islamabad,Retail Store,Lifestyle,Yoga Mat,3,3506,1861,10518,5583,4935,0.4692
+ORD-1507,2026-06-23,Sindh,Sukkur,Online Store,Electronics,Smart Watch,5,12530,8290,62650,41450,21200,0.3384
+ORD-1543,2026-06-23,Punjab,Faisalabad,Online Store,Office,Notebook Set,4,1263,595,5052,2380,2672,0.5289
+ORD-1536,2026-06-24,Punjab,Rawalpindi,Retail Store,Office,Ergonomic Office Chair,1,28267,20366,28267,20366,7901,0.2795
+ORD-1581,2026-06-24,Khyber Pakhtunkhwa,Mardan,Retail Store,Electronics,Wireless Earbuds,5,6349,3845,31745,19225,12520,0.3944
+ORD-1504,2026-06-25,Balochistan,Quetta,Retail Store,Lifestyle,Travel Backpack,3,6877,4021,20631,12063,8568,0.4153
+ORD-1505,2026-06-25,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,6,6173,3746,37038,22476,14562,0.3932
+ORD-1542,2026-06-25,Islamabad Capital Territory,Islamabad,Marketplace,Electronics,Wireless Earbuds,3,6352,3874,19056,11622,7434,0.3901
+ORD-1585,2026-06-25,Sindh,Sukkur,Marketplace,Electronics,Wireless Earbuds,6,6293,3889,37758,23334,14424,0.382
+ORD-1518,2026-06-26,Sindh,Sukkur,Retail Store,Office,Notebook Set,3,1366,652,4098,1956,2142,0.5227
+ORD-1534,2026-06-26,Sindh,Sukkur,Retail Store,Lifestyle,Travel Backpack,4,6684,3919,26736,15676,11060,0.4137
+ORD-1567,2026-06-26,Punjab,Rawalpindi,Marketplace,Office,Notebook Set,4,1280,602,5120,2408,2712,0.5297
+ORD-1568,2026-06-26,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Wireless Earbuds,3,6595,4120,19785,12360,7425,0.3753
+ORD-1592,2026-06-26,Punjab,Multan,Retail Store,Office,Notebook Set,3,1231,591,3693,1773,1920,0.5199
+ORD-1514,2026-06-27,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Monitor Light Bar,6,7285,4309,43710,25854,17856,0.4085
+ORD-1515,2026-06-27,Sindh,Hyderabad,Retail Store,Office,Ergonomic Office Chair,3,29791,20646,89373,61938,27435,0.307
+ORD-1537,2026-06-27,Sindh,Hyderabad,Marketplace,Office,Notebook Set,5,1359,635,6795,3175,3620,0.5327
+ORD-1538,2026-06-27,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Electronics,Smart Watch,2,12469,8149,24938,16298,8640,0.3465
+ORD-1494,2026-06-28,Sindh,Karachi,Marketplace,Lifestyle,Insulated Water Bottle,7,2327,1130,16289,7910,8379,0.5144
+ORD-1499,2026-06-28,Khyber Pakhtunkhwa,Abbottabad,Corporate,Electronics,Wireless Earbuds,11,6798,4337,74778,47707,27071,0.362
+ORD-1500,2026-06-28,Sindh,Hyderabad,Online Store,Electronics,Mechanical Keyboard,6,8701,5407,52206,32442,19764,0.3786
+ORD-1512,2026-06-28,Sindh,Hyderabad,Online Store,Electronics,Smart Watch,7,12218,7927,85526,55489,30037,0.3512
+ORD-1529,2026-06-28,Balochistan,Gwadar,Online Store,Lifestyle,Yoga Mat,7,3394,1777,23758,12439,11319,0.4764
+ORD-1573,2026-06-28,Khyber Pakhtunkhwa,Peshawar,Marketplace,Electronics,Wireless Earbuds,4,6501,4139,26004,16556,9448,0.3633
+ORD-1600,2026-07-01,Sindh,Karachi,Marketplace,Lifestyle,Ceramic Mug Set,3,2566,1361,7698,4083,3615,0.4696
+ORD-1639,2026-07-01,Sindh,Sukkur,Marketplace,Office,Notebook Set,8,1336,647,10688,5176,5512,0.5157
+ORD-1627,2026-07-02,Islamabad Capital Territory,Islamabad,Retail Store,Office,Notebook Set,1,1343,645,1343,645,698,0.5197
+ORD-1678,2026-07-02,Sindh,Hyderabad,Marketplace,Office,Laptop Stand,3,4245,2286,12735,6858,5877,0.4615
+ORD-1687,2026-07-02,Punjab,Multan,Marketplace,Office,Ergonomic Office Chair,8,30229,20860,241832,166880,74952,0.3099
+ORD-1610,2026-07-03,Sindh,Hyderabad,Marketplace,Electronics,Monitor Light Bar,1,7844,4617,7844,4617,3227,0.4114
+ORD-1614,2026-07-03,Sindh,Sukkur,Corporate,Electronics,Monitor Light Bar,11,7576,4650,83336,51150,32186,0.3862
+ORD-1640,2026-07-03,Punjab,Multan,Online Store,Lifestyle,Insulated Water Bottle,2,2148,1093,4296,2186,2110,0.4912
+ORD-1669,2026-07-03,Islamabad Capital Territory,Islamabad,Retail Store,Electronics,Smart Watch,3,12228,8292,36684,24876,11808,0.3219
+ORD-1670,2026-07-03,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Insulated Water Bottle,2,2312,1153,4624,2306,2318,0.5013
+ORD-1692,2026-07-03,Khyber Pakhtunkhwa,Peshawar,Retail Store,Office,Laptop Stand,4,4237,2300,16948,9200,7748,0.4572
+ORD-1616,2026-07-04,Sindh,Karachi,Online Store,Electronics,Smart Watch,3,12228,8186,36684,24558,12126,0.3306
+ORD-1618,2026-07-04,Punjab,Rawalpindi,Retail Store,Office,Ergonomic Office Chair,3,28678,20580,86034,61740,24294,0.2824
+ORD-1683,2026-07-04,Khyber Pakhtunkhwa,Mardan,Retail Store,Electronics,Mechanical Keyboard,2,8596,5457,17192,10914,6278,0.3652
+ORD-1625,2026-07-05,Khyber Pakhtunkhwa,Abbottabad,Retail Store,Lifestyle,Travel Backpack,4,7036,4054,28144,16216,11928,0.4238
+ORD-1654,2026-07-05,Punjab,Multan,Retail Store,Lifestyle,Ceramic Mug Set,4,2535,1361,10140,5444,4696,0.4631
+ORD-1634,2026-07-06,Balochistan,Gwadar,Online Store,Electronics,Wireless Earbuds,4,6233,3773,24932,15092,9840,0.3947
+ORD-1658,2026-07-06,Punjab,Multan,Retail Store,Office,Notebook Set,2,1318,624,2636,1248,1388,0.5266
+ORD-1665,2026-07-06,Punjab,Rawalpindi,Corporate,Office,Desk Lamp,12,3969,2072,47628,24864,22764,0.478
+ORD-1672,2026-07-06,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Travel Backpack,3,7187,4145,21561,12435,9126,0.4233
+ORD-1596,2026-07-07,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Insulated Water Bottle,1,2157,1066,2157,1066,1091,0.5058
+ORD-1605,2026-07-07,Punjab,Lahore,Retail Store,Electronics,Mechanical Keyboard,3,8629,5685,25887,17055,8832,0.3412
+ORD-1613,2026-07-07,Balochistan,Quetta,Online Store,Electronics,Mechanical Keyboard,4,9434,6072,37736,24288,13448,0.3564
+ORD-1628,2026-07-07,Khyber Pakhtunkhwa,Mardan,Online Store,Lifestyle,Insulated Water Bottle,1,2242,1129,2242,1129,1113,0.4964
+ORD-1635,2026-07-07,Islamabad Capital Territory,Islamabad,Online Store,Office,Notebook Set,4,1331,634,5324,2536,2788,0.5237
+ORD-1644,2026-07-07,Sindh,Karachi,Online Store,Electronics,Wireless Earbuds,8,6368,3897,50944,31176,19768,0.388
+ORD-1657,2026-07-07,Islamabad Capital Territory,Islamabad,Corporate,Office,Desk Lamp,8,3762,1923,30096,15384,14712,0.4888
+ORD-1674,2026-07-07,Sindh,Karachi,Online Store,Lifestyle,Insulated Water Bottle,6,2326,1166,13956,6996,6960,0.4987
+ORD-1681,2026-07-07,Sindh,Hyderabad,Marketplace,Lifestyle,Insulated Water Bottle,2,2118,1070,4236,2140,2096,0.4948
+ORD-1641,2026-07-08,Punjab,Faisalabad,Corporate,Office,Desk Lamp,8,4144,2116,33152,16928,16224,0.4894
+ORD-1633,2026-07-09,Punjab,Lahore,Online Store,Lifestyle,Ceramic Mug Set,7,2640,1439,18480,10073,8407,0.4549
+ORD-1648,2026-07-09,Sindh,Karachi,Marketplace,Electronics,Mechanical Keyboard,5,9280,5792,46400,28960,17440,0.3759
+ORD-1653,2026-07-09,Khyber Pakhtunkhwa,Mardan,Marketplace,Office,Notebook Set,6,1376,650,8256,3900,4356,0.5276
+ORD-1655,2026-07-09,Sindh,Sukkur,Retail Store,Electronics,Wireless Earbuds,3,6387,3871,19161,11613,7548,0.3939
+ORD-1691,2026-07-09,Sindh,Sukkur,Online Store,Office,Notebook Set,6,1253,595,7518,3570,3948,0.5251
+ORD-1636,2026-07-10,Punjab,Multan,Corporate,Office,Notebook Set,7,1358,643,9506,4501,5005,0.5265
+ORD-1652,2026-07-10,Punjab,Rawalpindi,Online Store,Office,Notebook Set,5,1312,634,6560,3170,3390,0.5168
+ORD-1667,2026-07-10,Sindh,Karachi,Marketplace,Office,Desk Lamp,5,3987,2101,19935,10505,9430,0.473
+ORD-1689,2026-07-10,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Insulated Water Bottle,7,2098,1073,14686,7511,7175,0.4886
+ORD-1630,2026-07-11,Punjab,Multan,Online Store,Electronics,Mechanical Keyboard,7,8588,5582,60116,39074,21042,0.35
+ORD-1643,2026-07-11,Punjab,Multan,Marketplace,Office,Desk Lamp,1,4161,2138,4161,2138,2023,0.4862
+ORD-1649,2026-07-11,Islamabad Capital Territory,Islamabad,Marketplace,Office,Notebook Set,8,1259,597,10072,4776,5296,0.5258
+ORD-1666,2026-07-11,Punjab,Rawalpindi,Marketplace,Office,Ergonomic Office Chair,3,28460,19781,85380,59343,26037,0.305
+ORD-1680,2026-07-11,Punjab,Rawalpindi,Online Store,Lifestyle,Travel Backpack,3,6711,3922,20133,11766,8367,0.4156
+ORD-1685,2026-07-11,Balochistan,Quetta,Marketplace,Electronics,Smart Watch,7,11767,7674,82369,53718,28651,0.3478
+ORD-1607,2026-07-12,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Desk Lamp,2,3961,2098,7922,4196,3726,0.4703
+ORD-1609,2026-07-12,Punjab,Faisalabad,Retail Store,Lifestyle,Insulated Water Bottle,3,2196,1100,6588,3300,3288,0.4991
+ORD-1611,2026-07-12,Sindh,Karachi,Corporate,Office,Notebook Set,11,1366,650,15026,7150,7876,0.5242
+ORD-1642,2026-07-12,Punjab,Multan,Marketplace,Office,Notebook Set,7,1303,636,9121,4452,4669,0.5119
+ORD-1671,2026-07-12,Sindh,Sukkur,Retail Store,Electronics,Mechanical Keyboard,4,9220,5840,36880,23360,13520,0.3666
+ORD-1682,2026-07-12,Sindh,Sukkur,Online Store,Lifestyle,Travel Backpack,6,7330,4290,43980,25740,18240,0.4147
+ORD-1594,2026-07-13,Sindh,Sukkur,Marketplace,Office,Laptop Stand,8,4504,2427,36032,19416,16616,0.4611
+ORD-1660,2026-07-13,Balochistan,Gwadar,Marketplace,Electronics,Mechanical Keyboard,2,8875,5713,17750,11426,6324,0.3563
+ORD-1663,2026-07-13,Punjab,Rawalpindi,Corporate,Office,Notebook Set,10,1336,643,13360,6430,6930,0.5187
+ORD-1598,2026-07-14,Sindh,Hyderabad,Online Store,Electronics,Wireless Earbuds,2,6119,3782,12238,7564,4674,0.3819
+ORD-1626,2026-07-14,Punjab,Multan,Retail Store,Lifestyle,Travel Backpack,2,7279,4161,14558,8322,6236,0.4284
+ORD-1629,2026-07-14,Punjab,Lahore,Online Store,Office,Notebook Set,4,1290,623,5160,2492,2668,0.5171
+ORD-1656,2026-07-14,Sindh,Sukkur,Retail Store,Office,Desk Lamp,2,4215,2175,8430,4350,4080,0.484
+ORD-1679,2026-07-14,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Desk Lamp,1,3926,2071,3926,2071,1855,0.4725
+ORD-1621,2026-07-15,Sindh,Karachi,Retail Store,Electronics,Mechanical Keyboard,1,8852,5719,8852,5719,3133,0.3539
+ORD-1668,2026-07-15,Punjab,Multan,Corporate,Office,Desk Lamp,12,3891,2010,46692,24120,22572,0.4834
+ORD-1686,2026-07-15,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,3,6490,4137,19470,12411,7059,0.3626
+ORD-1606,2026-07-16,Balochistan,Quetta,Corporate,Electronics,Monitor Light Bar,5,7708,4601,38540,23005,15535,0.4031
+ORD-1673,2026-07-16,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Insulated Water Bottle,8,2138,1080,17104,8640,8464,0.4949
+ORD-1617,2026-07-17,Sindh,Karachi,Online Store,Lifestyle,Yoga Mat,2,3314,1715,6628,3430,3198,0.4825
+ORD-1645,2026-07-17,Khyber Pakhtunkhwa,Peshawar,Retail Store,Electronics,Wireless Earbuds,4,6527,4139,26108,16556,9552,0.3659
+ORD-1650,2026-07-17,Sindh,Sukkur,Online Store,Electronics,Wireless Earbuds,5,6742,4250,33710,21250,12460,0.3696
+ORD-1664,2026-07-17,Sindh,Karachi,Online Store,Electronics,Mechanical Keyboard,2,8940,5573,17880,11146,6734,0.3766
+ORD-1637,2026-07-18,Punjab,Lahore,Online Store,Lifestyle,Yoga Mat,7,3291,1693,23037,11851,11186,0.4856
+ORD-1646,2026-07-18,Sindh,Sukkur,Online Store,Office,Notebook Set,3,1301,635,3903,1905,1998,0.5119
+ORD-1662,2026-07-18,Punjab,Rawalpindi,Online Store,Office,Laptop Stand,1,4358,2457,4358,2457,1901,0.4362
+ORD-1676,2026-07-18,Sindh,Hyderabad,Retail Store,Lifestyle,Insulated Water Bottle,4,2225,1119,8900,4476,4424,0.4971
+ORD-1601,2026-07-19,Islamabad Capital Territory,Islamabad,Corporate,Electronics,Smart Watch,4,11308,7653,45232,30612,14620,0.3232
+ORD-1602,2026-07-20,Islamabad Capital Territory,Islamabad,Marketplace,Office,Notebook Set,4,1284,600,5136,2400,2736,0.5327
+ORD-1595,2026-07-21,Sindh,Hyderabad,Online Store,Electronics,Smart Watch,2,12337,8382,24674,16764,7910,0.3206
+ORD-1623,2026-07-21,Islamabad Capital Territory,Islamabad,Retail Store,Office,Desk Lamp,2,3871,2036,7742,4072,3670,0.474
+ORD-1631,2026-07-21,Punjab,Rawalpindi,Online Store,Lifestyle,Ceramic Mug Set,3,2393,1289,7179,3867,3312,0.4613
+ORD-1647,2026-07-21,Sindh,Sukkur,Marketplace,Electronics,Wireless Earbuds,7,6327,4019,44289,28133,16156,0.3648
+ORD-1622,2026-07-22,Khyber Pakhtunkhwa,Peshawar,Corporate,Electronics,Monitor Light Bar,7,7615,4637,53305,32459,20846,0.3911
+ORD-1677,2026-07-22,Punjab,Faisalabad,Online Store,Lifestyle,Yoga Mat,5,3436,1799,17180,8995,8185,0.4764
+ORD-1659,2026-07-23,Punjab,Faisalabad,Corporate,Electronics,Smart Watch,11,12257,8183,134827,90013,44814,0.3324
+ORD-1684,2026-07-23,Islamabad Capital Territory,Islamabad,Online Store,Office,Laptop Stand,6,4358,2331,26148,13986,12162,0.4651
+ORD-1615,2026-07-24,Balochistan,Quetta,Retail Store,Office,Notebook Set,2,1263,592,2526,1184,1342,0.5313
+ORD-1619,2026-07-24,Islamabad Capital Territory,Islamabad,Corporate,Office,Notebook Set,10,1235,608,12350,6080,6270,0.5077
+ORD-1651,2026-07-24,Punjab,Multan,Online Store,Office,Desk Lamp,1,4124,2084,4124,2084,2040,0.4947
+ORD-1620,2026-07-26,Sindh,Hyderabad,Retail Store,Lifestyle,Travel Backpack,3,6996,3997,20988,11991,8997,0.4287
+ORD-1638,2026-07-26,Islamabad Capital Territory,Islamabad,Marketplace,Office,Notebook Set,7,1272,605,8904,4235,4669,0.5244
+ORD-1661,2026-07-26,Sindh,Karachi,Marketplace,Lifestyle,Insulated Water Bottle,5,2084,1046,10420,5230,5190,0.4981
+ORD-1688,2026-07-26,Khyber Pakhtunkhwa,Peshawar,Marketplace,Office,Laptop Stand,2,4756,2566,9512,5132,4380,0.4605
+ORD-1597,2026-07-27,Punjab,Multan,Online Store,Lifestyle,Insulated Water Bottle,4,2320,1134,9280,4536,4744,0.5112
+ORD-1599,2026-07-27,Punjab,Multan,Online Store,Office,Notebook Set,3,1347,659,4041,1977,2064,0.5108
+ORD-1603,2026-07-27,Sindh,Sukkur,Online Store,Electronics,Wireless Earbuds,6,6540,3986,39240,23916,15324,0.3905
+ORD-1604,2026-07-27,Balochistan,Gwadar,Corporate,Electronics,Wireless Earbuds,10,6613,4165,66130,41650,24480,0.3702
+ORD-1612,2026-07-27,Punjab,Rawalpindi,Online Store,Office,Laptop Stand,8,4286,2289,34288,18312,15976,0.4659
+ORD-1608,2026-07-28,Balochistan,Quetta,Retail Store,Office,Desk Lamp,2,3821,2040,7642,4080,3562,0.4661
+ORD-1624,2026-07-28,Punjab,Lahore,Online Store,Electronics,Mechanical Keyboard,6,8965,5662,53790,33972,19818,0.3684
+ORD-1632,2026-07-28,Punjab,Multan,Corporate,Office,Desk Lamp,9,3957,2035,35613,18315,17298,0.4857
+ORD-1675,2026-07-28,Sindh,Karachi,Online Store,Electronics,Mechanical Keyboard,1,9027,5610,9027,5610,3417,0.3785
+ORD-1690,2026-07-28,Khyber Pakhtunkhwa,Abbottabad,Online Store,Office,Laptop Stand,4,4499,2544,17996,10176,7820,0.4345
+ORD-1702,2026-08-01,Sindh,Hyderabad,Online Store,Lifestyle,Yoga Mat,7,3642,1967,25494,13769,11725,0.4599
+ORD-1752,2026-08-01,Sindh,Hyderabad,Retail Store,Office,Laptop Stand,1,4506,2500,4506,2500,2006,0.4452
+ORD-1762,2026-08-01,Islamabad Capital Territory,Islamabad,Retail Store,Office,Desk Lamp,4,4229,2184,16916,8736,8180,0.4836
+ORD-1704,2026-08-02,Sindh,Sukkur,Online Store,Lifestyle,Insulated Water Bottle,7,2098,1023,14686,7161,7525,0.5124
+ORD-1707,2026-08-02,Punjab,Multan,Retail Store,Lifestyle,Travel Backpack,3,7065,4161,21195,12483,8712,0.411
+ORD-1712,2026-08-02,Sindh,Hyderabad,Online Store,Lifestyle,Travel Backpack,4,7240,4221,28960,16884,12076,0.417
+ORD-1717,2026-08-02,Sindh,Hyderabad,Corporate,Office,Notebook Set,7,1240,603,8680,4221,4459,0.5137
+ORD-1756,2026-08-02,Punjab,Rawalpindi,Marketplace,Office,Ergonomic Office Chair,6,29785,20716,178710,124296,54414,0.3045
+ORD-1772,2026-08-02,Balochistan,Gwadar,Retail Store,Lifestyle,Yoga Mat,5,3498,1869,17490,9345,8145,0.4657
+ORD-1778,2026-08-02,Punjab,Rawalpindi,Online Store,Electronics,Mechanical Keyboard,6,9441,6206,56646,37236,19410,0.3427
+ORD-1787,2026-08-02,Balochistan,Quetta,Online Store,Office,Laptop Stand,8,4498,2488,35984,19904,16080,0.4469
+ORD-1743,2026-08-03,Sindh,Karachi,Marketplace,Electronics,Smart Watch,6,11988,7771,71928,46626,25302,0.3518
+ORD-1789,2026-08-04,Sindh,Sukkur,Marketplace,Lifestyle,Ceramic Mug Set,7,2605,1369,18235,9583,8652,0.4745
+ORD-1713,2026-08-05,Punjab,Lahore,Marketplace,Lifestyle,Travel Backpack,6,6816,3946,40896,23676,17220,0.4211
+ORD-1744,2026-08-05,Khyber Pakhtunkhwa,Mardan,Online Store,Office,Notebook Set,7,1242,586,8694,4102,4592,0.5282
+ORD-1767,2026-08-05,Sindh,Karachi,Online Store,Office,Laptop Stand,7,4295,2319,30065,16233,13832,0.4601
+ORD-1796,2026-08-05,Punjab,Lahore,Online Store,Office,Ergonomic Office Chair,3,30308,21564,90924,64692,26232,0.2885
+ORD-1739,2026-08-06,Balochistan,Quetta,Online Store,Lifestyle,Yoga Mat,1,3557,1849,3557,1849,1708,0.4802
+ORD-1741,2026-08-06,Sindh,Hyderabad,Retail Store,Electronics,Mechanical Keyboard,2,8808,5653,17616,11306,6310,0.3582
+ORD-1745,2026-08-06,Balochistan,Gwadar,Corporate,Electronics,Mechanical Keyboard,4,8576,5429,34304,21716,12588,0.367
+ORD-1750,2026-08-06,Balochistan,Gwadar,Online Store,Office,Desk Lamp,3,3856,2020,11568,6060,5508,0.4761
+ORD-1716,2026-08-07,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Monitor Light Bar,8,7242,4372,57936,34976,22960,0.3963
+ORD-1728,2026-08-07,Khyber Pakhtunkhwa,Mardan,Online Store,Office,Notebook Set,1,1364,662,1364,662,702,0.5147
+ORD-1757,2026-08-07,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Office,Laptop Stand,2,4268,2396,8536,4792,3744,0.4386
+ORD-1764,2026-08-07,Islamabad Capital Territory,Islamabad,Corporate,Office,Notebook Set,11,1328,619,14608,6809,7799,0.5339
+ORD-1788,2026-08-07,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Smart Watch,2,12249,7950,24498,15900,8598,0.351
+ORD-1791,2026-08-07,Punjab,Multan,Online Store,Electronics,Mechanical Keyboard,5,9518,6223,47590,31115,16475,0.3462
+ORD-1792,2026-08-07,Balochistan,Gwadar,Corporate,Office,Notebook Set,5,1269,606,6345,3030,3315,0.5225
+ORD-1740,2026-08-08,Punjab,Faisalabad,Online Store,Lifestyle,Travel Backpack,7,7034,3988,49238,27916,21322,0.433
+ORD-1768,2026-08-08,Balochistan,Quetta,Retail Store,Lifestyle,Insulated Water Bottle,3,2139,1049,6417,3147,3270,0.5096
+ORD-1773,2026-08-08,Sindh,Karachi,Online Store,Electronics,Smart Watch,7,12264,8314,85848,58198,27650,0.3221
+ORD-1724,2026-08-09,Punjab,Rawalpindi,Online Store,Office,Ergonomic Office Chair,7,27561,19010,192927,133070,59857,0.3103
+ORD-1738,2026-08-09,Punjab,Lahore,Online Store,Office,Notebook Set,6,1355,632,8130,3792,4338,0.5336
+ORD-1793,2026-08-09,Balochistan,Quetta,Online Store,Electronics,Wireless Earbuds,2,6504,4069,13008,8138,4870,0.3744
+ORD-1696,2026-08-10,Punjab,Rawalpindi,Marketplace,Lifestyle,Travel Backpack,4,6864,3865,27456,15460,11996,0.4369
+ORD-1720,2026-08-10,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Ceramic Mug Set,4,2363,1288,9452,5152,4300,0.4549
+ORD-1759,2026-08-10,Punjab,Faisalabad,Online Store,Electronics,Wireless Earbuds,2,6674,4072,13348,8144,5204,0.3899
+ORD-1779,2026-08-10,Sindh,Karachi,Retail Store,Office,Notebook Set,2,1313,637,2626,1274,1352,0.5149
+ORD-1703,2026-08-11,Islamabad Capital Territory,Islamabad,Marketplace,Office,Laptop Stand,7,4623,2561,32361,17927,14434,0.446
+ORD-1737,2026-08-11,Punjab,Faisalabad,Marketplace,Lifestyle,Yoga Mat,2,3610,1857,7220,3714,3506,0.4856
+ORD-1780,2026-08-11,Sindh,Sukkur,Online Store,Electronics,Wireless Earbuds,7,6462,4055,45234,28385,16849,0.3725
+ORD-1698,2026-08-12,Balochistan,Quetta,Marketplace,Lifestyle,Yoga Mat,4,3632,1969,14528,7876,6652,0.4579
+ORD-1710,2026-08-12,Punjab,Faisalabad,Online Store,Electronics,Wireless Earbuds,3,6386,3934,19158,11802,7356,0.384
+ORD-1708,2026-08-13,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Ceramic Mug Set,4,2532,1338,10128,5352,4776,0.4716
+ORD-1795,2026-08-13,Punjab,Faisalabad,Online Store,Electronics,Wireless Earbuds,8,6765,4238,54120,33904,20216,0.3735
+ORD-1765,2026-08-14,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Travel Backpack,4,7383,4210,29532,16840,12692,0.4298
+ORD-1790,2026-08-14,Sindh,Karachi,Retail Store,Office,Notebook Set,4,1351,633,5404,2532,2872,0.5315
+ORD-1694,2026-08-15,Punjab,Rawalpindi,Retail Store,Office,Notebook Set,1,1251,585,1251,585,666,0.5324
+ORD-1706,2026-08-15,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Monitor Light Bar,2,7426,4483,14852,8966,5886,0.3963
+ORD-1730,2026-08-15,Sindh,Sukkur,Retail Store,Lifestyle,Ceramic Mug Set,3,2360,1253,7080,3759,3321,0.4691
+ORD-1733,2026-08-15,Sindh,Karachi,Marketplace,Office,Laptop Stand,4,4250,2387,17000,9548,7452,0.4384
+ORD-1758,2026-08-15,Sindh,Karachi,Marketplace,Lifestyle,Insulated Water Bottle,4,2074,1043,8296,4172,4124,0.4971
+ORD-1777,2026-08-15,Punjab,Faisalabad,Marketplace,Electronics,Mechanical Keyboard,6,9169,5692,55014,34152,20862,0.3792
+ORD-1785,2026-08-15,Punjab,Lahore,Marketplace,Office,Laptop Stand,5,4715,2556,23575,12780,10795,0.4579
+ORD-1786,2026-08-15,Balochistan,Quetta,Retail Store,Lifestyle,Travel Backpack,3,6823,3842,20469,11526,8943,0.4369
+ORD-1699,2026-08-16,Sindh,Sukkur,Online Store,Electronics,Smart Watch,2,11793,7752,23586,15504,8082,0.3427
+ORD-1697,2026-08-17,Punjab,Rawalpindi,Online Store,Lifestyle,Ceramic Mug Set,6,2399,1275,14394,7650,6744,0.4685
+ORD-1719,2026-08-17,Punjab,Lahore,Marketplace,Electronics,Mechanical Keyboard,3,8682,5597,26046,16791,9255,0.3553
+ORD-1753,2026-08-17,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Ceramic Mug Set,3,2468,1344,7404,4032,3372,0.4554
+ORD-1693,2026-08-18,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Travel Backpack,1,6675,3939,6675,3939,2736,0.4099
+ORD-1701,2026-08-18,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Monitor Light Bar,3,7577,4582,22731,13746,8985,0.3953
+ORD-1723,2026-08-18,Punjab,Rawalpindi,Retail Store,Office,Laptop Stand,5,4471,2526,22355,12630,9725,0.435
+ORD-1798,2026-08-18,Sindh,Hyderabad,Online Store,Electronics,Monitor Light Bar,8,7298,4256,58384,34048,24336,0.4168
+ORD-1714,2026-08-19,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Office,Laptop Stand,1,4335,2416,4335,2416,1919,0.4427
+ORD-1731,2026-08-19,Punjab,Multan,Marketplace,Office,Desk Lamp,4,4027,2149,16108,8596,7512,0.4664
+ORD-1760,2026-08-19,Islamabad Capital Territory,Islamabad,Marketplace,Electronics,Mechanical Keyboard,4,8581,5652,34324,22608,11716,0.3413
+ORD-1774,2026-08-19,Punjab,Multan,Retail Store,Electronics,Monitor Light Bar,1,7585,4681,7585,4681,2904,0.3829
+ORD-1705,2026-08-20,Punjab,Rawalpindi,Marketplace,Lifestyle,Travel Backpack,6,6917,3978,41502,23868,17634,0.4249
+ORD-1715,2026-08-20,Balochistan,Quetta,Retail Store,Office,Notebook Set,1,1268,619,1268,619,649,0.5118
+ORD-1726,2026-08-20,Punjab,Rawalpindi,Corporate,Electronics,Wireless Earbuds,11,6494,3924,71434,43164,28270,0.3957
+ORD-1736,2026-08-20,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Yoga Mat,2,3382,1845,6764,3690,3074,0.4545
+ORD-1742,2026-08-20,Sindh,Karachi,Retail Store,Electronics,Mechanical Keyboard,3,8517,5481,25551,16443,9108,0.3565
+ORD-1763,2026-08-20,Sindh,Hyderabad,Online Store,Lifestyle,Ceramic Mug Set,5,2557,1416,12785,7080,5705,0.4462
+ORD-1797,2026-08-20,Khyber Pakhtunkhwa,Abbottabad,Corporate,Office,Laptop Stand,6,4414,2470,26484,14820,11664,0.4404
+ORD-1711,2026-08-21,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,8,6636,3765,53088,30120,22968,0.4326
+ORD-1735,2026-08-22,Punjab,Multan,Online Store,Office,Notebook Set,8,1334,653,10672,5224,5448,0.5105
+ORD-1747,2026-08-22,Punjab,Multan,Online Store,Electronics,Wireless Earbuds,4,6514,3952,26056,15808,10248,0.3933
+ORD-1749,2026-08-22,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,8,7228,4211,57824,33688,24136,0.4174
+ORD-1725,2026-08-23,Punjab,Multan,Online Store,Lifestyle,Travel Backpack,4,7157,4076,28628,16304,12324,0.4305
+ORD-1729,2026-08-23,Sindh,Karachi,Online Store,Lifestyle,Yoga Mat,3,3506,1873,10518,5619,4899,0.4658
+ORD-1734,2026-08-23,Balochistan,Quetta,Online Store,Electronics,Wireless Earbuds,7,6589,4010,46123,28070,18053,0.3914
+ORD-1751,2026-08-23,Sindh,Sukkur,Online Store,Office,Desk Lamp,6,4227,2253,25362,13518,11844,0.467
+ORD-1766,2026-08-23,Sindh,Karachi,Online Store,Lifestyle,Insulated Water Bottle,2,2227,1096,4454,2192,2262,0.5079
+ORD-1771,2026-08-23,Islamabad Capital Territory,Islamabad,Online Store,Office,Laptop Stand,8,4396,2488,35168,19904,15264,0.434
+ORD-1781,2026-08-23,Sindh,Sukkur,Retail Store,Office,Laptop Stand,4,4432,2489,17728,9956,7772,0.4384
+ORD-1784,2026-08-23,Balochistan,Gwadar,Retail Store,Electronics,Smart Watch,4,12356,8273,49424,33092,16332,0.3304
+ORD-1732,2026-08-24,Balochistan,Gwadar,Marketplace,Lifestyle,Insulated Water Bottle,3,2262,1138,6786,3414,3372,0.4969
+ORD-1754,2026-08-24,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Smart Watch,8,11944,7845,95552,62760,32792,0.3432
+ORD-1782,2026-08-24,Sindh,Sukkur,Marketplace,Lifestyle,Travel Backpack,3,7079,4222,21237,12666,8571,0.4036
+ORD-1722,2026-08-25,Punjab,Rawalpindi,Marketplace,Office,Laptop Stand,2,4696,2546,9392,5092,4300,0.4578
+ORD-1755,2026-08-25,Sindh,Sukkur,Online Store,Office,Desk Lamp,4,4062,2149,16248,8596,7652,0.471
+ORD-1770,2026-08-25,Khyber Pakhtunkhwa,Peshawar,Online Store,Lifestyle,Yoga Mat,4,3557,1910,14228,7640,6588,0.463
+ORD-1775,2026-08-25,Khyber Pakhtunkhwa,Mardan,Retail Store,Office,Laptop Stand,2,4526,2432,9052,4864,4188,0.4627
+ORD-1709,2026-08-26,Sindh,Karachi,Marketplace,Lifestyle,Insulated Water Bottle,1,2151,1054,2151,1054,1097,0.51
+ORD-1721,2026-08-26,Punjab,Faisalabad,Retail Store,Lifestyle,Travel Backpack,5,7026,4131,35130,20655,14475,0.412
+ORD-1746,2026-08-26,Punjab,Lahore,Online Store,Office,Ergonomic Office Chair,1,30223,21444,30223,21444,8779,0.2905
+ORD-1748,2026-08-26,Sindh,Hyderabad,Online Store,Lifestyle,Ceramic Mug Set,6,2386,1277,14316,7662,6654,0.4648
+ORD-1761,2026-08-26,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,5,6624,4083,33120,20415,12705,0.3836
+ORD-1783,2026-08-26,Punjab,Multan,Marketplace,Electronics,Smart Watch,1,12224,8183,12224,8183,4041,0.3306
+ORD-1799,2026-08-26,Punjab,Faisalabad,Marketplace,Office,Notebook Set,5,1340,628,6700,3140,3560,0.5313
+ORD-1718,2026-08-27,Sindh,Hyderabad,Online Store,Lifestyle,Travel Backpack,6,6778,3956,40668,23736,16932,0.4163
+ORD-1727,2026-08-27,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,2,6616,4075,13232,8150,5082,0.3841
+ORD-1776,2026-08-27,Punjab,Rawalpindi,Marketplace,Office,Notebook Set,5,1340,629,6700,3145,3555,0.5306
+ORD-1794,2026-08-27,Khyber Pakhtunkhwa,Mardan,Online Store,Lifestyle,Travel Backpack,5,7316,4285,36580,21425,15155,0.4143
+ORD-1695,2026-08-28,Khyber Pakhtunkhwa,Peshawar,Online Store,Lifestyle,Insulated Water Bottle,6,2309,1126,13854,6756,7098,0.5123
+ORD-1700,2026-08-28,Khyber Pakhtunkhwa,Mardan,Retail Store,Lifestyle,Yoga Mat,4,3439,1834,13756,7336,6420,0.4667
+ORD-1769,2026-08-28,Balochistan,Gwadar,Retail Store,Office,Notebook Set,4,1294,611,5176,2444,2732,0.5278
+ORD-1860,2026-09-01,Sindh,Sukkur,Marketplace,Electronics,Wireless Earbuds,8,6616,4060,52928,32480,20448,0.3863
+ORD-1862,2026-09-01,Islamabad Capital Territory,Islamabad,Retail Store,Lifestyle,Travel Backpack,4,7176,4158,28704,16632,12072,0.4206
+ORD-1878,2026-09-01,Khyber Pakhtunkhwa,Peshawar,Marketplace,Lifestyle,Yoga Mat,2,3503,1909,7006,3818,3188,0.455
+ORD-1879,2026-09-01,Balochistan,Gwadar,Retail Store,Office,Ergonomic Office Chair,5,29382,21159,146910,105795,41115,0.2799
+ORD-1900,2026-09-01,Khyber Pakhtunkhwa,Mardan,Online Store,Office,Desk Lamp,6,3798,2011,22788,12066,10722,0.4705
+ORD-1914,2026-09-01,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Wireless Earbuds,1,6497,4092,6497,4092,2405,0.3702
+ORD-1803,2026-09-02,Sindh,Sukkur,Retail Store,Electronics,Wireless Earbuds,2,6848,4315,13696,8630,5066,0.3699
+ORD-1811,2026-09-02,Punjab,Faisalabad,Retail Store,Office,Laptop Stand,1,4519,2538,4519,2538,1981,0.4384
+ORD-1839,2026-09-02,Sindh,Hyderabad,Corporate,Lifestyle,Yoga Mat,12,3481,1826,41772,21912,19860,0.4754
+ORD-1876,2026-09-02,Punjab,Faisalabad,Online Store,Office,Laptop Stand,3,4633,2560,13899,7680,6219,0.4474
+ORD-1885,2026-09-02,Balochistan,Quetta,Online Store,Lifestyle,Travel Backpack,4,7348,4188,29392,16752,12640,0.43
+ORD-1906,2026-09-02,Islamabad Capital Territory,Islamabad,Online Store,Office,Desk Lamp,8,3901,2024,31208,16192,15016,0.4812
+ORD-1822,2026-09-03,Balochistan,Gwadar,Online Store,Office,Desk Lamp,7,3900,2089,27300,14623,12677,0.4644
+ORD-1847,2026-09-03,Sindh,Karachi,Corporate,Electronics,Wireless Earbuds,6,6443,3898,38658,23388,15270,0.395
+ORD-1897,2026-09-03,Sindh,Karachi,Online Store,Lifestyle,Insulated Water Bottle,7,2087,1030,14609,7210,7399,0.5065
+ORD-1817,2026-09-04,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,2,6452,4042,12904,8084,4820,0.3735
+ORD-1838,2026-09-04,Punjab,Lahore,Marketplace,Office,Notebook Set,5,1327,643,6635,3215,3420,0.5154
+ORD-1901,2026-09-04,Khyber Pakhtunkhwa,Mardan,Retail Store,Office,Notebook Set,3,1266,596,3798,1788,2010,0.5292
+ORD-1815,2026-09-05,Punjab,Rawalpindi,Online Store,Office,Desk Lamp,6,4031,2152,24186,12912,11274,0.4661
+ORD-1845,2026-09-07,Sindh,Sukkur,Online Store,Lifestyle,Insulated Water Bottle,4,2267,1124,9068,4496,4572,0.5042
+ORD-1863,2026-09-07,Islamabad Capital Territory,Islamabad,Online Store,Office,Desk Lamp,3,3842,1968,11526,5904,5622,0.4878
+ORD-1910,2026-09-07,Punjab,Multan,Marketplace,Electronics,Wireless Earbuds,8,6544,4071,52352,32568,19784,0.3779
+ORD-1830,2026-09-08,Punjab,Multan,Corporate,Electronics,Smart Watch,8,12269,8174,98152,65392,32760,0.3338
+ORD-1842,2026-09-08,Punjab,Multan,Retail Store,Lifestyle,Insulated Water Bottle,1,2234,1124,2234,1124,1110,0.4969
+ORD-1880,2026-09-08,Punjab,Rawalpindi,Retail Store,Office,Laptop Stand,2,4580,2499,9160,4998,4162,0.4544
+ORD-1810,2026-09-09,Khyber Pakhtunkhwa,Abbottabad,Retail Store,Electronics,Wireless Earbuds,1,6866,4224,6866,4224,2642,0.3848
+ORD-1850,2026-09-09,Punjab,Multan,Online Store,Electronics,Monitor Light Bar,3,7850,4809,23550,14427,9123,0.3874
+ORD-1853,2026-09-09,Islamabad Capital Territory,Islamabad,Online Store,Office,Ergonomic Office Chair,7,30226,20891,211582,146237,65345,0.3088
+ORD-1872,2026-09-09,Punjab,Faisalabad,Marketplace,Office,Notebook Set,4,1352,654,5408,2616,2792,0.5163
+ORD-1892,2026-09-09,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Mechanical Keyboard,3,8711,5491,26133,16473,9660,0.3696
+ORD-1858,2026-09-10,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Ergonomic Office Chair,4,27852,19313,111408,77252,34156,0.3066
+ORD-1812,2026-09-11,Khyber Pakhtunkhwa,Mardan,Online Store,Office,Notebook Set,5,1230,593,6150,2965,3185,0.5179
+ORD-1826,2026-09-11,Sindh,Sukkur,Retail Store,Electronics,Smart Watch,5,12703,8541,63515,42705,20810,0.3276
+ORD-1835,2026-09-11,Sindh,Hyderabad,Online Store,Lifestyle,Travel Backpack,2,6931,4081,13862,8162,5700,0.4112
+ORD-1848,2026-09-11,Sindh,Sukkur,Marketplace,Lifestyle,Yoga Mat,8,3550,1899,28400,15192,13208,0.4651
+ORD-1881,2026-09-11,Punjab,Lahore,Online Store,Lifestyle,Yoga Mat,4,3692,1980,14768,7920,6848,0.4637
+ORD-1807,2026-09-12,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Smart Watch,4,12558,8402,50232,33608,16624,0.3309
+ORD-1832,2026-09-12,Khyber Pakhtunkhwa,Mardan,Retail Store,Lifestyle,Insulated Water Bottle,5,2101,1080,10505,5400,5105,0.486
+ORD-1855,2026-09-12,Punjab,Multan,Online Store,Office,Desk Lamp,5,3989,2045,19945,10225,9720,0.4873
+ORD-1806,2026-09-13,Punjab,Rawalpindi,Retail Store,Lifestyle,Insulated Water Bottle,4,2105,1065,8420,4260,4160,0.4941
+ORD-1809,2026-09-13,Sindh,Karachi,Online Store,Electronics,Smart Watch,3,11745,7694,35235,23082,12153,0.3449
+ORD-1818,2026-09-13,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Mechanical Keyboard,4,8991,5646,35964,22584,13380,0.372
+ORD-1844,2026-09-13,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Laptop Stand,3,4393,2352,13179,7056,6123,0.4646
+ORD-1875,2026-09-13,Punjab,Multan,Marketplace,Electronics,Mechanical Keyboard,5,8623,5408,43115,27040,16075,0.3728
+ORD-1912,2026-09-13,Khyber Pakhtunkhwa,Peshawar,Marketplace,Electronics,Smart Watch,1,11688,7897,11688,7897,3791,0.3243
+ORD-1828,2026-09-14,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,3,6149,3822,18447,11466,6981,0.3784
+ORD-1833,2026-09-14,Islamabad Capital Territory,Islamabad,Retail Store,Electronics,Monitor Light Bar,3,7318,4291,21954,12873,9081,0.4136
+ORD-1869,2026-09-14,Sindh,Karachi,Marketplace,Lifestyle,Travel Backpack,8,7386,4234,59088,33872,25216,0.4268
+ORD-1871,2026-09-14,Balochistan,Quetta,Online Store,Lifestyle,Yoga Mat,8,3388,1833,27104,14664,12440,0.459
+ORD-1896,2026-09-14,Islamabad Capital Territory,Islamabad,Online Store,Office,Laptop Stand,1,4695,2598,4695,2598,2097,0.4466
+ORD-1814,2026-09-15,Sindh,Karachi,Marketplace,Office,Notebook Set,3,1307,632,3921,1896,2025,0.5164
+ORD-1836,2026-09-15,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,3,7106,4066,21318,12198,9120,0.4278
+ORD-1851,2026-09-15,Khyber Pakhtunkhwa,Mardan,Marketplace,Office,Notebook Set,2,1302,609,2604,1218,1386,0.5323
+ORD-1870,2026-09-15,Punjab,Multan,Retail Store,Lifestyle,Travel Backpack,4,7214,4239,28856,16956,11900,0.4124
+ORD-1819,2026-09-16,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Lifestyle,Yoga Mat,3,3633,1947,10899,5841,5058,0.4641
+ORD-1829,2026-09-16,Sindh,Sukkur,Corporate,Electronics,Wireless Earbuds,10,6572,4101,65720,41010,24710,0.376
+ORD-1800,2026-09-17,Islamabad Capital Territory,Islamabad,Marketplace,Electronics,Wireless Earbuds,7,6456,4115,45192,28805,16387,0.3626
+ORD-1857,2026-09-17,Khyber Pakhtunkhwa,Peshawar,Retail Store,Electronics,Wireless Earbuds,2,6344,4009,12688,8018,4670,0.3681
+ORD-1866,2026-09-17,Islamabad Capital Territory,Islamabad,Retail Store,Lifestyle,Insulated Water Bottle,5,2321,1152,11605,5760,5845,0.5037
+ORD-1802,2026-09-18,Punjab,Rawalpindi,Online Store,Electronics,Mechanical Keyboard,7,8752,5488,61264,38416,22848,0.3729
+ORD-1886,2026-09-18,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Electronics,Monitor Light Bar,5,7307,4269,36535,21345,15190,0.4158
+ORD-1904,2026-09-18,Punjab,Multan,Retail Store,Lifestyle,Insulated Water Bottle,3,2227,1091,6681,3273,3408,0.5101
+ORD-1908,2026-09-18,Punjab,Rawalpindi,Marketplace,Electronics,Smart Watch,6,12210,8235,73260,49410,23850,0.3256
+ORD-1808,2026-09-19,Punjab,Rawalpindi,Corporate,Lifestyle,Insulated Water Bottle,6,2241,1119,13446,6714,6732,0.5007
+ORD-1837,2026-09-19,Sindh,Karachi,Retail Store,Office,Ergonomic Office Chair,2,27760,19455,55520,38910,16610,0.2992
+ORD-1854,2026-09-19,Punjab,Lahore,Online Store,Office,Desk Lamp,4,3904,2009,15616,8036,7580,0.4854
+ORD-1865,2026-09-19,Khyber Pakhtunkhwa,Abbottabad,Online Store,Office,Laptop Stand,6,4580,2484,27480,14904,12576,0.4576
+ORD-1882,2026-09-19,Punjab,Lahore,Corporate,Electronics,Smart Watch,12,12643,8123,151716,97476,54240,0.3575
+ORD-1905,2026-09-19,Punjab,Faisalabad,Marketplace,Office,Laptop Stand,8,4722,2553,37776,20424,17352,0.4593
+ORD-1856,2026-09-20,Sindh,Karachi,Online Store,Lifestyle,Yoga Mat,4,3307,1793,13228,7172,6056,0.4578
+ORD-1888,2026-09-20,Punjab,Lahore,Online Store,Office,Desk Lamp,3,3811,1929,11433,5787,5646,0.4938
+ORD-1890,2026-09-20,Khyber Pakhtunkhwa,Mardan,Retail Store,Office,Desk Lamp,4,4206,2180,16824,8720,8104,0.4817
+ORD-1864,2026-09-21,Punjab,Multan,Online Store,Lifestyle,Ceramic Mug Set,4,2616,1446,10464,5784,4680,0.4472
+ORD-1867,2026-09-21,Khyber Pakhtunkhwa,Peshawar,Corporate,Electronics,Mechanical Keyboard,10,8665,5571,86650,55710,30940,0.3571
+ORD-1884,2026-09-21,Sindh,Hyderabad,Online Store,Office,Desk Lamp,2,3823,2010,7646,4020,3626,0.4742
+ORD-1821,2026-09-22,Sindh,Hyderabad,Online Store,Lifestyle,Ceramic Mug Set,8,2572,1412,20576,11296,9280,0.451
+ORD-1823,2026-09-22,Sindh,Sukkur,Online Store,Office,Laptop Stand,4,4461,2472,17844,9888,7956,0.4459
+ORD-1825,2026-09-22,Punjab,Rawalpindi,Marketplace,Office,Notebook Set,2,1334,632,2668,1264,1404,0.5262
+ORD-1831,2026-09-22,Punjab,Rawalpindi,Retail Store,Electronics,Wireless Earbuds,5,6777,4235,33885,21175,12710,0.3751
+ORD-1874,2026-09-22,Sindh,Karachi,Online Store,Electronics,Mechanical Keyboard,8,8912,5749,71296,45992,25304,0.3549
+ORD-1903,2026-09-22,Punjab,Rawalpindi,Retail Store,Electronics,Wireless Earbuds,3,6463,3952,19389,11856,7533,0.3885
+ORD-1909,2026-09-22,Khyber Pakhtunkhwa,Peshawar,Corporate,Electronics,Monitor Light Bar,5,7183,4376,35915,21880,14035,0.3908
+ORD-1820,2026-09-23,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Ceramic Mug Set,8,2442,1336,19536,10688,8848,0.4529
+ORD-1868,2026-09-23,Punjab,Multan,Retail Store,Electronics,Monitor Light Bar,4,7791,4717,31164,18868,12296,0.3946
+ORD-1877,2026-09-23,Islamabad Capital Territory,Islamabad,Corporate,Electronics,Wireless Earbuds,7,6486,3932,45402,27524,17878,0.3938
+ORD-1893,2026-09-23,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Mechanical Keyboard,3,8844,5590,26532,16770,9762,0.3679
+ORD-1899,2026-09-23,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Ceramic Mug Set,2,2550,1402,5100,2804,2296,0.4502
+ORD-1813,2026-09-24,Sindh,Sukkur,Corporate,Lifestyle,Insulated Water Bottle,11,2311,1183,25421,13013,12408,0.4881
+ORD-1840,2026-09-24,Punjab,Multan,Online Store,Electronics,Wireless Earbuds,2,6660,4213,13320,8426,4894,0.3674
+ORD-1883,2026-09-24,Islamabad Capital Territory,Islamabad,Marketplace,Electronics,Wireless Earbuds,4,6204,3732,24816,14928,9888,0.3985
+ORD-1887,2026-09-24,Sindh,Sukkur,Retail Store,Electronics,Smart Watch,3,11320,7405,33960,22215,11745,0.3458
+ORD-1895,2026-09-24,Khyber Pakhtunkhwa,Peshawar,Online Store,Lifestyle,Ceramic Mug Set,3,2617,1437,7851,4311,3540,0.4509
+ORD-1898,2026-09-24,Sindh,Sukkur,Online Store,Lifestyle,Travel Backpack,2,7236,4273,14472,8546,5926,0.4095
+ORD-1915,2026-09-24,Balochistan,Gwadar,Marketplace,Electronics,Smart Watch,4,11743,7589,46972,30356,16616,0.3537
+ORD-1804,2026-09-25,Punjab,Multan,Corporate,Electronics,Wireless Earbuds,5,6278,3986,31390,19930,11460,0.3651
+ORD-1841,2026-09-25,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Insulated Water Bottle,6,2142,1070,12852,6420,6432,0.5005
+ORD-1852,2026-09-25,Punjab,Rawalpindi,Online Store,Electronics,Wireless Earbuds,1,6329,3851,6329,3851,2478,0.3915
+ORD-1873,2026-09-25,Islamabad Capital Territory,Islamabad,Online Store,Office,Laptop Stand,1,4280,2383,4280,2383,1897,0.4432
+ORD-1902,2026-09-25,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Yoga Mat,7,3401,1795,23807,12565,11242,0.4722
+ORD-1907,2026-09-25,Khyber Pakhtunkhwa,Peshawar,Online Store,Lifestyle,Travel Backpack,5,7083,4132,35415,20660,14755,0.4166
+ORD-1801,2026-09-26,Sindh,Hyderabad,Retail Store,Electronics,Wireless Earbuds,4,6872,4225,27488,16900,10588,0.3852
+ORD-1805,2026-09-26,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Electronics,Mechanical Keyboard,4,9073,5850,36292,23400,12892,0.3552
+ORD-1824,2026-09-26,Khyber Pakhtunkhwa,Abbottabad,Corporate,Office,Laptop Stand,12,4359,2438,52308,29256,23052,0.4407
+ORD-1834,2026-09-26,Punjab,Lahore,Marketplace,Lifestyle,Travel Backpack,7,6796,3917,47572,27419,20153,0.4236
+ORD-1849,2026-09-26,Islamabad Capital Territory,Islamabad,Retail Store,Electronics,Smart Watch,3,11864,7940,35592,23820,11772,0.3307
+ORD-1859,2026-09-26,Balochistan,Gwadar,Online Store,Office,Laptop Stand,2,4308,2310,8616,4620,3996,0.4638
+ORD-1861,2026-09-26,Punjab,Rawalpindi,Retail Store,Office,Laptop Stand,2,4716,2630,9432,5260,4172,0.4423
+ORD-1891,2026-09-26,Khyber Pakhtunkhwa,Abbottabad,Online Store,Office,Desk Lamp,6,4055,2155,24330,12930,11400,0.4686
+ORD-1816,2026-09-28,Islamabad Capital Territory,Islamabad,Marketplace,Electronics,Wireless Earbuds,8,6660,4171,53280,33368,19912,0.3737
+ORD-1827,2026-09-28,Punjab,Lahore,Corporate,Electronics,Monitor Light Bar,8,7436,4458,59488,35664,23824,0.4005
+ORD-1843,2026-09-28,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,1,6377,3908,6377,3908,2469,0.3872
+ORD-1846,2026-09-28,Khyber Pakhtunkhwa,Mardan,Retail Store,Electronics,Wireless Earbuds,2,6839,4177,13678,8354,5324,0.3892
+ORD-1889,2026-09-28,Punjab,Lahore,Corporate,Office,Laptop Stand,4,4289,2368,17156,9472,7684,0.4479
+ORD-1894,2026-09-28,Balochistan,Quetta,Corporate,Office,Desk Lamp,9,4223,2187,38007,19683,18324,0.4821
+ORD-1911,2026-09-28,Islamabad Capital Territory,Islamabad,Marketplace,Office,Desk Lamp,7,4139,2108,28973,14756,14217,0.4907
+ORD-1913,2026-09-28,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Smart Watch,6,12353,8057,74118,48342,25776,0.3478
+ORD-1945,2026-10-01,Punjab,Faisalabad,Online Store,Electronics,Mechanical Keyboard,1,8563,5620,8563,5620,2943,0.3437
+ORD-1961,2026-10-01,Punjab,Multan,Online Store,Office,Notebook Set,7,1335,649,9345,4543,4802,0.5139
+ORD-1970,2026-10-01,Sindh,Karachi,Online Store,Office,Laptop Stand,1,4519,2501,4519,2501,2018,0.4466
+ORD-1972,2026-10-01,Balochistan,Gwadar,Marketplace,Office,Notebook Set,2,1223,572,2446,1144,1302,0.5323
+ORD-2014,2026-10-01,Khyber Pakhtunkhwa,Abbottabad,Online Store,Office,Ergonomic Office Chair,7,28330,20297,198310,142079,56231,0.2836
+ORD-2024,2026-10-01,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Notebook Set,3,1332,654,3996,1962,2034,0.509
+ORD-1942,2026-10-02,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Insulated Water Bottle,6,2123,1049,12738,6294,6444,0.5059
+ORD-1953,2026-10-02,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Smart Watch,2,12676,8292,25352,16584,8768,0.3459
+ORD-2016,2026-10-02,Balochistan,Quetta,Corporate,Electronics,Mechanical Keyboard,10,9324,5872,93240,58720,34520,0.3702
+ORD-1948,2026-10-03,Khyber Pakhtunkhwa,Peshawar,Retail Store,Electronics,Smart Watch,1,12213,7828,12213,7828,4385,0.359
+ORD-1971,2026-10-03,Punjab,Faisalabad,Retail Store,Lifestyle,Insulated Water Bottle,1,2250,1094,2250,1094,1156,0.5138
+ORD-2019,2026-10-03,Punjab,Rawalpindi,Online Store,Electronics,Wireless Earbuds,8,6534,3971,52272,31768,20504,0.3923
+ORD-2035,2026-10-03,Sindh,Hyderabad,Online Store,Lifestyle,Ceramic Mug Set,7,2645,1420,18515,9940,8575,0.4631
+ORD-1938,2026-10-04,Sindh,Hyderabad,Online Store,Office,Desk Lamp,6,4120,2157,24720,12942,11778,0.4765
+ORD-2020,2026-10-04,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,1,7347,4150,7347,4150,3197,0.4351
+ORD-1944,2026-10-05,Punjab,Faisalabad,Retail Store,Lifestyle,Insulated Water Bottle,1,2080,1009,2080,1009,1071,0.5149
+ORD-1952,2026-10-05,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,7,6843,4267,47901,29869,18032,0.3764
+ORD-1957,2026-10-05,Sindh,Sukkur,Online Store,Electronics,Monitor Light Bar,1,7915,4840,7915,4840,3075,0.3885
+ORD-1975,2026-10-05,Balochistan,Gwadar,Retail Store,Electronics,Wireless Earbuds,5,6884,4256,34420,21280,13140,0.3818
+ORD-1987,2026-10-05,Islamabad Capital Territory,Islamabad,Corporate,Office,Desk Lamp,8,3799,2008,30392,16064,14328,0.4714
+ORD-2030,2026-10-05,Islamabad Capital Territory,Islamabad,Corporate,Lifestyle,Travel Backpack,9,7205,4144,64845,37296,27549,0.4248
+ORD-1933,2026-10-06,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Monitor Light Bar,3,7876,4663,23628,13989,9639,0.4079
+ORD-1940,2026-10-06,Khyber Pakhtunkhwa,Peshawar,Corporate,Lifestyle,Yoga Mat,7,3684,1974,25788,13818,11970,0.4642
+ORD-1988,2026-10-06,Sindh,Karachi,Online Store,Office,Notebook Set,2,1285,616,2570,1232,1338,0.5206
+ORD-2004,2026-10-06,Punjab,Faisalabad,Online Store,Electronics,Mechanical Keyboard,6,8732,5590,52392,33540,18852,0.3598
+ORD-1925,2026-10-07,Sindh,Karachi,Retail Store,Electronics,Mechanical Keyboard,2,9394,5950,18788,11900,6888,0.3666
+ORD-1943,2026-10-07,Punjab,Faisalabad,Retail Store,Office,Desk Lamp,4,3913,2000,15652,8000,7652,0.4889
+ORD-1968,2026-10-07,Sindh,Sukkur,Retail Store,Electronics,Smart Watch,5,11492,7425,57460,37125,20335,0.3539
+ORD-2017,2026-10-07,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Mechanical Keyboard,8,8913,5841,71304,46728,24576,0.3447
+ORD-1918,2026-10-08,Punjab,Faisalabad,Online Store,Electronics,Smart Watch,1,11352,7322,11352,7322,4030,0.355
+ORD-1926,2026-10-08,Sindh,Sukkur,Online Store,Lifestyle,Ceramic Mug Set,1,2349,1285,2349,1285,1064,0.453
+ORD-1983,2026-10-08,Punjab,Lahore,Online Store,Electronics,Smart Watch,5,11935,8058,59675,40290,19385,0.3248
+ORD-2010,2026-10-08,Khyber Pakhtunkhwa,Mardan,Marketplace,Electronics,Smart Watch,4,12646,8097,50584,32388,18196,0.3597
+ORD-1931,2026-10-09,Sindh,Karachi,Marketplace,Office,Notebook Set,1,1226,583,1226,583,643,0.5245
+ORD-1935,2026-10-09,Sindh,Sukkur,Corporate,Electronics,Mechanical Keyboard,11,9049,5813,99539,63943,35596,0.3576
+ORD-1947,2026-10-09,Sindh,Hyderabad,Marketplace,Electronics,Wireless Earbuds,8,6658,4073,53264,32584,20680,0.3883
+ORD-1999,2026-10-09,Islamabad Capital Territory,Islamabad,Corporate,Electronics,Smart Watch,5,12269,7871,61345,39355,21990,0.3585
+ORD-2008,2026-10-09,Punjab,Faisalabad,Marketplace,Electronics,Mechanical Keyboard,5,8525,5377,42625,26885,15740,0.3693
+ORD-2028,2026-10-09,Sindh,Hyderabad,Corporate,Office,Laptop Stand,6,4329,2408,25974,14448,11526,0.4438
+ORD-1919,2026-10-10,Khyber Pakhtunkhwa,Abbottabad,Corporate,Office,Laptop Stand,4,4277,2315,17108,9260,7848,0.4587
+ORD-1936,2026-10-10,Balochistan,Quetta,Marketplace,Lifestyle,Yoga Mat,2,3402,1844,6804,3688,3116,0.458
+ORD-1996,2026-10-10,Punjab,Multan,Retail Store,Office,Laptop Stand,2,4417,2405,8834,4810,4024,0.4555
+ORD-2015,2026-10-10,Balochistan,Quetta,Retail Store,Office,Desk Lamp,5,4233,2198,21165,10990,10175,0.4807
+ORD-1920,2026-10-11,Punjab,Faisalabad,Marketplace,Lifestyle,Yoga Mat,4,3409,1753,13636,7012,6624,0.4858
+ORD-1928,2026-10-11,Punjab,Lahore,Corporate,Office,Notebook Set,7,1223,592,8561,4144,4417,0.5159
+ORD-2013,2026-10-11,Punjab,Multan,Online Store,Electronics,Wireless Earbuds,2,6336,4011,12672,8022,4650,0.367
+ORD-2031,2026-10-11,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Desk Lamp,6,4091,2152,24546,12912,11634,0.474
+ORD-1963,2026-10-12,Sindh,Sukkur,Retail Store,Office,Notebook Set,2,1299,606,2598,1212,1386,0.5335
+ORD-2005,2026-10-12,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Insulated Water Bottle,2,2213,1102,4426,2204,2222,0.502
+ORD-2018,2026-10-12,Punjab,Lahore,Marketplace,Electronics,Monitor Light Bar,2,7261,4480,14522,8960,5562,0.383
+ORD-2022,2026-10-12,Punjab,Faisalabad,Online Store,Office,Laptop Stand,1,4740,2651,4740,2651,2089,0.4407
+ORD-2033,2026-10-12,Balochistan,Gwadar,Corporate,Lifestyle,Yoga Mat,11,3667,1996,40337,21956,18381,0.4557
+ORD-1955,2026-10-13,Sindh,Karachi,Marketplace,Lifestyle,Yoga Mat,8,3648,1936,29184,15488,13696,0.4693
+ORD-1986,2026-10-13,Punjab,Lahore,Corporate,Lifestyle,Travel Backpack,12,6905,4080,82860,48960,33900,0.4091
+ORD-1991,2026-10-13,Sindh,Sukkur,Retail Store,Office,Notebook Set,1,1298,606,1298,606,692,0.5331
+ORD-1937,2026-10-14,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Ceramic Mug Set,2,2378,1265,4756,2530,2226,0.468
+ORD-1959,2026-10-14,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Wireless Earbuds,6,6718,4145,40308,24870,15438,0.383
+ORD-1973,2026-10-14,Sindh,Karachi,Online Store,Office,Laptop Stand,7,4351,2379,30457,16653,13804,0.4532
+ORD-1995,2026-10-14,Khyber Pakhtunkhwa,Peshawar,Marketplace,Electronics,Wireless Earbuds,5,6254,3915,31270,19575,11695,0.374
+ORD-2007,2026-10-14,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Notebook Set,6,1374,645,8244,3870,4374,0.5306
+ORD-2037,2026-10-14,Sindh,Karachi,Online Store,Office,Laptop Stand,7,4760,2633,33320,18431,14889,0.4468
+ORD-1922,2026-10-15,Sindh,Karachi,Corporate,Office,Laptop Stand,4,4275,2373,17100,9492,7608,0.4449
+ORD-1932,2026-10-15,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Mechanical Keyboard,1,9368,6077,9368,6077,3291,0.3513
+ORD-1977,2026-10-15,Khyber Pakhtunkhwa,Peshawar,Retail Store,Lifestyle,Travel Backpack,1,6836,4048,6836,4048,2788,0.4078
+ORD-2003,2026-10-15,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Smart Watch,5,12289,8087,61445,40435,21010,0.3419
+ORD-1923,2026-10-16,Sindh,Sukkur,Online Store,Electronics,Smart Watch,4,11420,7427,45680,29708,15972,0.3496
+ORD-1930,2026-10-16,Punjab,Rawalpindi,Retail Store,Office,Ergonomic Office Chair,1,28254,19813,28254,19813,8441,0.2988
+ORD-1954,2026-10-16,Khyber Pakhtunkhwa,Mardan,Retail Store,Lifestyle,Insulated Water Bottle,5,2101,1040,10505,5200,5305,0.505
+ORD-1965,2026-10-16,Punjab,Faisalabad,Retail Store,Office,Desk Lamp,4,4016,2045,16064,8180,7884,0.4908
+ORD-1960,2026-10-17,Punjab,Faisalabad,Marketplace,Electronics,Smart Watch,6,12033,8011,72198,48066,24132,0.3342
+ORD-1966,2026-10-17,Balochistan,Gwadar,Online Store,Office,Notebook Set,3,1286,615,3858,1845,2013,0.5218
+ORD-1980,2026-10-17,Punjab,Lahore,Online Store,Office,Desk Lamp,1,3927,2027,3927,2027,1900,0.4838
+ORD-2023,2026-10-17,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Insulated Water Bottle,3,2222,1132,6666,3396,3270,0.4905
+ORD-1951,2026-10-18,Sindh,Karachi,Marketplace,Electronics,Wireless Earbuds,4,6801,4240,27204,16960,10244,0.3766
+ORD-1969,2026-10-18,Sindh,Hyderabad,Online Store,Lifestyle,Ceramic Mug Set,6,2561,1383,15366,8298,7068,0.46
+ORD-1989,2026-10-18,Islamabad Capital Territory,Islamabad,Corporate,Lifestyle,Yoga Mat,10,3403,1821,34030,18210,15820,0.4649
+ORD-1997,2026-10-18,Punjab,Multan,Online Store,Office,Desk Lamp,3,4004,2127,12012,6381,5631,0.4688
+ORD-2011,2026-10-18,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Wireless Earbuds,2,6738,4060,13476,8120,5356,0.3974
+ORD-2036,2026-10-18,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Smart Watch,3,11428,7612,34284,22836,11448,0.3339
+ORD-1939,2026-10-19,Punjab,Rawalpindi,Marketplace,Lifestyle,Travel Backpack,7,7385,4293,51695,30051,21644,0.4187
+ORD-1950,2026-10-19,Khyber Pakhtunkhwa,Peshawar,Online Store,Lifestyle,Ceramic Mug Set,5,2437,1335,12185,6675,5510,0.4522
+ORD-1956,2026-10-19,Islamabad Capital Territory,Islamabad,Corporate,Lifestyle,Insulated Water Bottle,7,2206,1099,15442,7693,7749,0.5018
+ORD-1958,2026-10-20,Islamabad Capital Territory,Islamabad,Retail Store,Electronics,Wireless Earbuds,3,6880,4169,20640,12507,8133,0.394
+ORD-1981,2026-10-20,Punjab,Rawalpindi,Online Store,Office,Notebook Set,1,1317,642,1317,642,675,0.5125
+ORD-1990,2026-10-20,Islamabad Capital Territory,Islamabad,Marketplace,Electronics,Mechanical Keyboard,2,8703,5522,17406,11044,6362,0.3655
+ORD-1994,2026-10-20,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,1,6727,3951,6727,3951,2776,0.4127
+ORD-2009,2026-10-20,Balochistan,Gwadar,Online Store,Lifestyle,Travel Backpack,6,7155,4220,42930,25320,17610,0.4102
+ORD-2034,2026-10-20,Islamabad Capital Territory,Islamabad,Online Store,Office,Notebook Set,3,1306,627,3918,1881,2037,0.5199
+ORD-1941,2026-10-21,Punjab,Multan,Corporate,Electronics,Smart Watch,6,11362,7612,68172,45672,22500,0.33
+ORD-1967,2026-10-21,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,8,6977,3973,55816,31784,24032,0.4306
+ORD-1993,2026-10-21,Punjab,Rawalpindi,Online Store,Lifestyle,Travel Backpack,2,6715,3848,13430,7696,5734,0.427
+ORD-2006,2026-10-21,Sindh,Sukkur,Online Store,Electronics,Wireless Earbuds,7,6787,4122,47509,28854,18655,0.3927
+ORD-1924,2026-10-22,Khyber Pakhtunkhwa,Peshawar,Retail Store,Electronics,Monitor Light Bar,3,7919,4638,23757,13914,9843,0.4143
+ORD-1929,2026-10-22,Punjab,Rawalpindi,Online Store,Electronics,Monitor Light Bar,3,7531,4652,22593,13956,8637,0.3823
+ORD-1976,2026-10-22,Sindh,Karachi,Marketplace,Electronics,Wireless Earbuds,6,6657,4056,39942,24336,15606,0.3907
+ORD-1979,2026-10-22,Balochistan,Gwadar,Retail Store,Electronics,Smart Watch,2,11837,7852,23674,15704,7970,0.3367
+ORD-1985,2026-10-23,Punjab,Lahore,Online Store,Electronics,Monitor Light Bar,6,7320,4304,43920,25824,18096,0.412
+ORD-2026,2026-10-23,Balochistan,Gwadar,Retail Store,Office,Notebook Set,2,1341,625,2682,1250,1432,0.5339
+ORD-1927,2026-10-24,Sindh,Karachi,Marketplace,Lifestyle,Ceramic Mug Set,6,2463,1335,14778,8010,6768,0.458
+ORD-1962,2026-10-24,Punjab,Faisalabad,Online Store,Office,Notebook Set,1,1316,621,1316,621,695,0.5281
+ORD-2021,2026-10-24,Punjab,Rawalpindi,Retail Store,Lifestyle,Insulated Water Bottle,4,2189,1078,8756,4312,4444,0.5075
+ORD-1916,2026-10-25,Balochistan,Quetta,Online Store,Office,Notebook Set,7,1326,641,9282,4487,4795,0.5166
+ORD-1964,2026-10-25,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Travel Backpack,6,7031,4002,42186,24012,18174,0.4308
+ORD-2001,2026-10-25,Sindh,Hyderabad,Corporate,Lifestyle,Ceramic Mug Set,6,2447,1351,14682,8106,6576,0.4479
+ORD-2002,2026-10-25,Khyber Pakhtunkhwa,Peshawar,Retail Store,Office,Notebook Set,2,1309,626,2618,1252,1366,0.5218
+ORD-1921,2026-10-26,Sindh,Hyderabad,Corporate,Electronics,Wireless Earbuds,6,6722,4239,40332,25434,14898,0.3694
+ORD-1934,2026-10-26,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Insulated Water Bottle,1,2153,1065,2153,1065,1088,0.5053
+ORD-1974,2026-10-26,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Yoga Mat,7,3555,1835,24885,12845,12040,0.4838
+ORD-2000,2026-10-26,Punjab,Faisalabad,Retail Store,Lifestyle,Ceramic Mug Set,3,2478,1357,7434,4071,3363,0.4524
+ORD-2012,2026-10-26,Sindh,Hyderabad,Marketplace,Electronics,Wireless Earbuds,6,6162,3847,36972,23082,13890,0.3757
+ORD-1917,2026-10-27,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,6,6235,3797,37410,22782,14628,0.391
+ORD-1946,2026-10-27,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,5,6884,4287,34420,21435,12985,0.3773
+ORD-2027,2026-10-27,Khyber Pakhtunkhwa,Peshawar,Marketplace,Lifestyle,Yoga Mat,1,3679,1893,3679,1893,1786,0.4855
+ORD-2029,2026-10-27,Sindh,Karachi,Marketplace,Electronics,Smart Watch,7,12353,7967,86471,55769,30702,0.3551
+ORD-2032,2026-10-27,Sindh,Hyderabad,Retail Store,Electronics,Wireless Earbuds,5,6444,4067,32220,20335,11885,0.3689
+ORD-1949,2026-10-28,Punjab,Faisalabad,Marketplace,Lifestyle,Travel Backpack,6,6723,3934,40338,23604,16734,0.4148
+ORD-1978,2026-10-28,Sindh,Sukkur,Marketplace,Lifestyle,Travel Backpack,5,6979,3942,34895,19710,15185,0.4352
+ORD-1982,2026-10-28,Balochistan,Gwadar,Online Store,Lifestyle,Insulated Water Bottle,6,2218,1132,13308,6792,6516,0.4896
+ORD-1984,2026-10-28,Punjab,Multan,Retail Store,Lifestyle,Ceramic Mug Set,3,2530,1386,7590,4158,3432,0.4522
+ORD-1992,2026-10-28,Sindh,Karachi,Corporate,Electronics,Mechanical Keyboard,4,8981,5666,35924,22664,13260,0.3691
+ORD-1998,2026-10-28,Balochistan,Gwadar,Corporate,Office,Desk Lamp,12,4100,2096,49200,25152,24048,0.4888
+ORD-2025,2026-10-28,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Travel Backpack,2,6861,4096,13722,8192,5530,0.403
+ORD-2103,2026-11-01,Punjab,Faisalabad,Online Store,Office,Notebook Set,1,1325,628,1325,628,697,0.526
+ORD-2114,2026-11-01,Punjab,Rawalpindi,Marketplace,Electronics,Smart Watch,2,11506,7813,23012,15626,7386,0.321
+ORD-2065,2026-11-02,Balochistan,Quetta,Marketplace,Office,Laptop Stand,5,4496,2530,22480,12650,9830,0.4373
+ORD-2084,2026-11-02,Punjab,Lahore,Marketplace,Electronics,Mechanical Keyboard,6,9514,5968,57084,35808,21276,0.3727
+ORD-2089,2026-11-02,Balochistan,Quetta,Corporate,Lifestyle,Ceramic Mug Set,12,2484,1374,29808,16488,13320,0.4469
+ORD-2104,2026-11-02,Punjab,Lahore,Online Store,Lifestyle,Yoga Mat,3,3392,1837,10176,5511,4665,0.4584
+ORD-2105,2026-11-02,Islamabad Capital Territory,Islamabad,Online Store,Office,Desk Lamp,8,3894,2000,31152,16000,15152,0.4864
+ORD-2117,2026-11-02,Balochistan,Gwadar,Online Store,Lifestyle,Yoga Mat,4,3658,1911,14632,7644,6988,0.4776
+ORD-2129,2026-11-02,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Travel Backpack,2,6985,4128,13970,8256,5714,0.409
+ORD-2086,2026-11-03,Punjab,Rawalpindi,Corporate,Office,Laptop Stand,12,4729,2625,56748,31500,25248,0.4449
+ORD-2090,2026-11-03,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Smart Watch,1,11655,7510,11655,7510,4145,0.3556
+ORD-2098,2026-11-03,Khyber Pakhtunkhwa,Mardan,Online Store,Office,Notebook Set,2,1307,624,2614,1248,1366,0.5226
+ORD-2108,2026-11-03,Punjab,Lahore,Retail Store,Lifestyle,Ceramic Mug Set,5,2441,1345,12205,6725,5480,0.449
+ORD-2159,2026-11-03,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Travel Backpack,3,7040,4026,21120,12078,9042,0.4281
+ORD-2038,2026-11-04,Punjab,Rawalpindi,Marketplace,Office,Notebook Set,6,1222,573,7332,3438,3894,0.5311
+ORD-2053,2026-11-04,Khyber Pakhtunkhwa,Peshawar,Marketplace,Office,Notebook Set,8,1315,616,10520,4928,5592,0.5316
+ORD-2057,2026-11-04,Punjab,Multan,Marketplace,Office,Desk Lamp,7,3989,2091,27923,14637,13286,0.4758
+ORD-2061,2026-11-04,Khyber Pakhtunkhwa,Peshawar,Marketplace,Electronics,Wireless Earbuds,7,6694,4159,46858,29113,17745,0.3787
+ORD-2079,2026-11-04,Punjab,Rawalpindi,Retail Store,Electronics,Wireless Earbuds,5,6188,3901,30940,19505,11435,0.3696
+ORD-2085,2026-11-04,Sindh,Sukkur,Online Store,Lifestyle,Insulated Water Bottle,6,2317,1174,13902,7044,6858,0.4933
+ORD-2134,2026-11-04,Punjab,Multan,Online Store,Office,Notebook Set,1,1251,603,1251,603,648,0.518
+ORD-2122,2026-11-05,Punjab,Lahore,Corporate,Lifestyle,Travel Backpack,7,7192,4119,50344,28833,21511,0.4273
+ORD-2144,2026-11-05,Sindh,Karachi,Retail Store,Office,Ergonomic Office Chair,3,30720,21284,92160,63852,28308,0.3072
+ORD-2062,2026-11-06,Sindh,Sukkur,Online Store,Office,Notebook Set,3,1241,588,3723,1764,1959,0.5262
+ORD-2076,2026-11-06,Sindh,Sukkur,Retail Store,Lifestyle,Yoga Mat,4,3446,1801,13784,7204,6580,0.4774
+ORD-2101,2026-11-06,Sindh,Karachi,Marketplace,Lifestyle,Insulated Water Bottle,1,2287,1157,2287,1157,1130,0.4941
+ORD-2153,2026-11-06,Balochistan,Gwadar,Corporate,Electronics,Smart Watch,9,11735,7908,105615,71172,34443,0.3261
+ORD-2157,2026-11-06,Khyber Pakhtunkhwa,Mardan,Retail Store,Electronics,Mechanical Keyboard,1,9208,5885,9208,5885,3323,0.3609
+ORD-2083,2026-11-07,Sindh,Sukkur,Online Store,Lifestyle,Insulated Water Bottle,3,2115,1042,6345,3126,3219,0.5073
+ORD-2088,2026-11-07,Sindh,Sukkur,Online Store,Office,Notebook Set,7,1351,644,9457,4508,4949,0.5233
+ORD-2107,2026-11-07,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Yoga Mat,3,3670,1967,11010,5901,5109,0.464
+ORD-2124,2026-11-07,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Wireless Earbuds,3,6151,3742,18453,11226,7227,0.3916
+ORD-2131,2026-11-07,Khyber Pakhtunkhwa,Peshawar,Retail Store,Electronics,Smart Watch,2,11443,7537,22886,15074,7812,0.3413
+ORD-2041,2026-11-08,Khyber Pakhtunkhwa,Mardan,Online Store,Lifestyle,Insulated Water Bottle,6,2181,1071,13086,6426,6660,0.5089
+ORD-2100,2026-11-08,Khyber Pakhtunkhwa,Peshawar,Marketplace,Office,Laptop Stand,5,4706,2638,23530,13190,10340,0.4394
+ORD-2115,2026-11-08,Sindh,Hyderabad,Retail Store,Electronics,Smart Watch,4,12316,7915,49264,31660,17604,0.3573
+ORD-2118,2026-11-08,Sindh,Sukkur,Retail Store,Lifestyle,Ceramic Mug Set,1,2547,1374,2547,1374,1173,0.4605
+ORD-2135,2026-11-08,Sindh,Hyderabad,Retail Store,Lifestyle,Insulated Water Bottle,1,2264,1143,2264,1143,1121,0.4951
+ORD-2039,2026-11-09,Sindh,Hyderabad,Online Store,Electronics,Wireless Earbuds,8,6669,4048,53352,32384,20968,0.393
+ORD-2145,2026-11-10,Sindh,Hyderabad,Marketplace,Office,Ergonomic Office Chair,7,29902,20715,209314,145005,64309,0.3072
+ORD-2169,2026-11-10,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Monitor Light Bar,4,7848,4713,31392,18852,12540,0.3995
+ORD-2170,2026-11-10,Punjab,Faisalabad,Online Store,Electronics,Mechanical Keyboard,8,9489,6038,75912,48304,27608,0.3637
+ORD-2171,2026-11-10,Punjab,Faisalabad,Online Store,Lifestyle,Travel Backpack,2,6584,3828,13168,7656,5512,0.4186
+ORD-2074,2026-11-11,Punjab,Faisalabad,Marketplace,Office,Laptop Stand,6,4237,2299,25422,13794,11628,0.4574
+ORD-2120,2026-11-11,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Lifestyle,Ceramic Mug Set,5,2445,1310,12225,6550,5675,0.4642
+ORD-2128,2026-11-11,Punjab,Multan,Online Store,Lifestyle,Yoga Mat,4,3668,1907,14672,7628,7044,0.4801
+ORD-2147,2026-11-11,Punjab,Faisalabad,Marketplace,Office,Notebook Set,3,1271,597,3813,1791,2022,0.5303
+ORD-2150,2026-11-11,Punjab,Lahore,Marketplace,Lifestyle,Yoga Mat,6,3345,1769,20070,10614,9456,0.4712
+ORD-2046,2026-11-12,Punjab,Faisalabad,Online Store,Office,Notebook Set,8,1372,646,10976,5168,5808,0.5292
+ORD-2081,2026-11-12,Punjab,Lahore,Marketplace,Electronics,Wireless Earbuds,5,6876,4162,34380,20810,13570,0.3947
+ORD-2087,2026-11-12,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Laptop Stand,7,4520,2480,31640,17360,14280,0.4513
+ORD-2121,2026-11-12,Punjab,Rawalpindi,Online Store,Office,Laptop Stand,4,4677,2524,18708,10096,8612,0.4603
+ORD-2123,2026-11-12,Islamabad Capital Territory,Islamabad,Corporate,Lifestyle,Insulated Water Bottle,4,2135,1041,8540,4164,4376,0.5124
+ORD-2141,2026-11-12,Punjab,Rawalpindi,Marketplace,Office,Notebook Set,3,1314,627,3942,1881,2061,0.5228
+ORD-2162,2026-11-12,Khyber Pakhtunkhwa,Mardan,Online Store,Office,Laptop Stand,6,4473,2419,26838,14514,12324,0.4592
+ORD-2058,2026-11-13,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Smart Watch,2,11609,7508,23218,15016,8202,0.3533
+ORD-2071,2026-11-13,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,6,6760,4312,40560,25872,14688,0.3621
+ORD-2075,2026-11-14,Punjab,Lahore,Online Store,Lifestyle,Ceramic Mug Set,8,2567,1369,20536,10952,9584,0.4667
+ORD-2092,2026-11-14,Sindh,Sukkur,Retail Store,Office,Notebook Set,1,1370,643,1370,643,727,0.5307
+ORD-2093,2026-11-14,Punjab,Lahore,Online Store,Electronics,Mechanical Keyboard,4,9051,5965,36204,23860,12344,0.341
+ORD-2099,2026-11-14,Punjab,Lahore,Online Store,Office,Laptop Stand,2,4476,2435,8952,4870,4082,0.456
+ORD-2109,2026-11-14,Khyber Pakhtunkhwa,Mardan,Marketplace,Office,Desk Lamp,5,4125,2163,20625,10815,9810,0.4756
+ORD-2125,2026-11-14,Khyber Pakhtunkhwa,Mardan,Online Store,Lifestyle,Insulated Water Bottle,3,2074,1027,6222,3081,3141,0.5048
+ORD-2043,2026-11-15,Islamabad Capital Territory,Islamabad,Online Store,Office,Desk Lamp,7,3967,2078,27769,14546,13223,0.4762
+ORD-2073,2026-11-15,Punjab,Rawalpindi,Marketplace,Lifestyle,Yoga Mat,6,3607,1967,21642,11802,9840,0.4547
+ORD-2077,2026-11-15,Sindh,Karachi,Online Store,Electronics,Wireless Earbuds,3,6827,4297,20481,12891,7590,0.3706
+ORD-2137,2026-11-15,Punjab,Faisalabad,Marketplace,Lifestyle,Insulated Water Bottle,8,2237,1109,17896,8872,9024,0.5042
+ORD-2149,2026-11-15,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Insulated Water Bottle,5,2188,1120,10940,5600,5340,0.4881
+ORD-2054,2026-11-16,Sindh,Karachi,Marketplace,Lifestyle,Travel Backpack,3,7144,4147,21432,12441,8991,0.4195
+ORD-2095,2026-11-16,Khyber Pakhtunkhwa,Abbottabad,Corporate,Lifestyle,Yoga Mat,11,3531,1831,38841,20141,18700,0.4815
+ORD-2113,2026-11-16,Punjab,Lahore,Marketplace,Office,Laptop Stand,3,4400,2371,13200,7113,6087,0.4611
+ORD-2132,2026-11-16,Khyber Pakhtunkhwa,Abbottabad,Retail Store,Lifestyle,Travel Backpack,3,7094,4007,21282,12021,9261,0.4352
+ORD-2148,2026-11-16,Punjab,Lahore,Corporate,Lifestyle,Yoga Mat,9,3629,1917,32661,17253,15408,0.4718
+ORD-2047,2026-11-17,Sindh,Karachi,Marketplace,Office,Notebook Set,7,1231,594,8617,4158,4459,0.5175
+ORD-2052,2026-11-17,Sindh,Karachi,Corporate,Lifestyle,Travel Backpack,6,6630,3930,39780,23580,16200,0.4072
+ORD-2066,2026-11-17,Punjab,Multan,Corporate,Office,Notebook Set,9,1293,614,11637,5526,6111,0.5251
+ORD-2068,2026-11-17,Punjab,Rawalpindi,Online Store,Electronics,Mechanical Keyboard,7,9234,5831,64638,40817,23821,0.3685
+ORD-2139,2026-11-17,Khyber Pakhtunkhwa,Peshawar,Retail Store,Electronics,Wireless Earbuds,3,6518,4027,19554,12081,7473,0.3822
+ORD-2140,2026-11-17,Islamabad Capital Territory,Islamabad,Marketplace,Electronics,Monitor Light Bar,4,7862,4735,31448,18940,12508,0.3977
+ORD-2146,2026-11-17,Balochistan,Quetta,Marketplace,Office,Laptop Stand,1,4547,2461,4547,2461,2086,0.4588
+ORD-2155,2026-11-17,Khyber Pakhtunkhwa,Abbottabad,Corporate,Lifestyle,Insulated Water Bottle,9,2225,1089,20025,9801,10224,0.5106
+ORD-2165,2026-11-17,Balochistan,Quetta,Corporate,Lifestyle,Insulated Water Bottle,9,2123,1071,19107,9639,9468,0.4955
+ORD-2049,2026-11-18,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,4,6289,3800,25156,15200,9956,0.3958
+ORD-2063,2026-11-18,Punjab,Faisalabad,Marketplace,Lifestyle,Travel Backpack,1,6583,3911,6583,3911,2672,0.4059
+ORD-2067,2026-11-18,Punjab,Rawalpindi,Retail Store,Lifestyle,Insulated Water Bottle,4,2088,1068,8352,4272,4080,0.4885
+ORD-2072,2026-11-18,Balochistan,Quetta,Retail Store,Electronics,Smart Watch,1,12136,7888,12136,7888,4248,0.35
+ORD-2096,2026-11-18,Punjab,Lahore,Online Store,Office,Notebook Set,3,1326,653,3978,1959,2019,0.5075
+ORD-2102,2026-11-18,Punjab,Faisalabad,Marketplace,Electronics,Wireless Earbuds,1,6857,4244,6857,4244,2613,0.3811
+ORD-2106,2026-11-18,Sindh,Karachi,Marketplace,Office,Laptop Stand,4,4281,2361,17124,9444,7680,0.4485
+ORD-2136,2026-11-18,Sindh,Hyderabad,Retail Store,Lifestyle,Insulated Water Bottle,4,2198,1083,8792,4332,4460,0.5073
+ORD-2059,2026-11-19,Punjab,Faisalabad,Marketplace,Electronics,Monitor Light Bar,6,7604,4609,45624,27654,17970,0.3939
+ORD-2082,2026-11-19,Sindh,Karachi,Marketplace,Office,Laptop Stand,5,4394,2375,21970,11875,10095,0.4595
+ORD-2152,2026-11-19,Punjab,Multan,Online Store,Electronics,Monitor Light Bar,1,7391,4379,7391,4379,3012,0.4075
+ORD-2160,2026-11-19,Punjab,Faisalabad,Online Store,Office,Laptop Stand,7,4719,2572,33033,18004,15029,0.455
+ORD-2048,2026-11-20,Balochistan,Quetta,Corporate,Lifestyle,Travel Backpack,4,6895,4076,27580,16304,11276,0.4088
+ORD-2116,2026-11-20,Sindh,Hyderabad,Online Store,Electronics,Mechanical Keyboard,8,9397,5881,75176,47048,28128,0.3742
+ORD-2164,2026-11-20,Khyber Pakhtunkhwa,Mardan,Retail Store,Electronics,Smart Watch,2,12480,8051,24960,16102,8858,0.3549
+ORD-2166,2026-11-20,Sindh,Karachi,Marketplace,Office,Desk Lamp,2,4015,2133,8030,4266,3764,0.4687
+ORD-2042,2026-11-21,Punjab,Faisalabad,Retail Store,Electronics,Mechanical Keyboard,5,8598,5351,42990,26755,16235,0.3776
+ORD-2091,2026-11-21,Sindh,Karachi,Online Store,Lifestyle,Yoga Mat,7,3622,1971,25354,13797,11557,0.4558
+ORD-2156,2026-11-21,Sindh,Karachi,Retail Store,Office,Ergonomic Office Chair,1,28493,19513,28493,19513,8980,0.3152
+ORD-2044,2026-11-22,Islamabad Capital Territory,Islamabad,Corporate,Lifestyle,Travel Backpack,11,7292,4331,80212,47641,32571,0.4061
+ORD-2064,2026-11-22,Islamabad Capital Territory,Islamabad,Online Store,Office,Notebook Set,7,1370,663,9590,4641,4949,0.5161
+ORD-2078,2026-11-22,Punjab,Multan,Marketplace,Electronics,Monitor Light Bar,5,7937,4824,39685,24120,15565,0.3922
+ORD-2094,2026-11-22,Punjab,Faisalabad,Marketplace,Office,Notebook Set,1,1282,617,1282,617,665,0.5187
+ORD-2133,2026-11-22,Sindh,Sukkur,Retail Store,Lifestyle,Insulated Water Bottle,3,2168,1066,6504,3198,3306,0.5083
+ORD-2051,2026-11-23,Islamabad Capital Territory,Islamabad,Corporate,Office,Ergonomic Office Chair,10,27790,19125,277900,191250,86650,0.3118
+ORD-2119,2026-11-23,Punjab,Multan,Online Store,Electronics,Wireless Earbuds,3,6719,4210,20157,12630,7527,0.3734
+ORD-2127,2026-11-23,Islamabad Capital Territory,Islamabad,Marketplace,Electronics,Wireless Earbuds,3,6781,4163,20343,12489,7854,0.3861
+ORD-2143,2026-11-23,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Lifestyle,Yoga Mat,1,3577,1918,3577,1918,1659,0.4638
+ORD-2050,2026-11-24,Khyber Pakhtunkhwa,Peshawar,Marketplace,Electronics,Wireless Earbuds,7,6152,3724,43064,26068,16996,0.3947
+ORD-2055,2026-11-24,Sindh,Hyderabad,Marketplace,Office,Notebook Set,2,1352,635,2704,1270,1434,0.5303
+ORD-2070,2026-11-24,Balochistan,Gwadar,Marketplace,Office,Notebook Set,6,1241,593,7446,3558,3888,0.5222
+ORD-2167,2026-11-24,Sindh,Sukkur,Retail Store,Electronics,Smart Watch,5,11876,8012,59380,40060,19320,0.3254
+ORD-2040,2026-11-25,Punjab,Lahore,Online Store,Lifestyle,Yoga Mat,2,3397,1832,6794,3664,3130,0.4607
+ORD-2056,2026-11-25,Sindh,Hyderabad,Marketplace,Electronics,Wireless Earbuds,2,6322,3826,12644,7652,4992,0.3948
+ORD-2080,2026-11-25,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Yoga Mat,7,3450,1779,24150,12453,11697,0.4843
+ORD-2111,2026-11-25,Sindh,Karachi,Corporate,Office,Laptop Stand,11,4542,2498,49962,27478,22484,0.45
+ORD-2138,2026-11-25,Punjab,Faisalabad,Online Store,Office,Desk Lamp,5,3955,2009,19775,10045,9730,0.492
+ORD-2154,2026-11-25,Punjab,Lahore,Marketplace,Electronics,Monitor Light Bar,2,7449,4564,14898,9128,5770,0.3873
+ORD-2158,2026-11-25,Balochistan,Quetta,Online Store,Lifestyle,Insulated Water Bottle,2,2150,1091,4300,2182,2118,0.4926
+ORD-2168,2026-11-25,Islamabad Capital Territory,Islamabad,Retail Store,Office,Desk Lamp,2,4154,2186,8308,4372,3936,0.4738
+ORD-2097,2026-11-26,Punjab,Faisalabad,Corporate,Electronics,Wireless Earbuds,10,6343,4045,63430,40450,22980,0.3623
+ORD-2142,2026-11-26,Khyber Pakhtunkhwa,Mardan,Online Store,Office,Notebook Set,5,1243,580,6215,2900,3315,0.5334
+ORD-2151,2026-11-26,Sindh,Karachi,Online Store,Lifestyle,Ceramic Mug Set,3,2495,1332,7485,3996,3489,0.4661
+ORD-2045,2026-11-27,Punjab,Multan,Online Store,Lifestyle,Travel Backpack,2,6680,3942,13360,7884,5476,0.4099
+ORD-2069,2026-11-27,Khyber Pakhtunkhwa,Peshawar,Marketplace,Electronics,Smart Watch,1,12629,8382,12629,8382,4247,0.3363
+ORD-2126,2026-11-27,Punjab,Multan,Retail Store,Lifestyle,Yoga Mat,5,3653,1897,18265,9485,8780,0.4807
+ORD-2060,2026-11-28,Balochistan,Gwadar,Online Store,Electronics,Wireless Earbuds,1,6408,3855,6408,3855,2553,0.3984
+ORD-2110,2026-11-28,Punjab,Lahore,Retail Store,Office,Notebook Set,1,1229,604,1229,604,625,0.5085
+ORD-2112,2026-11-28,Khyber Pakhtunkhwa,Mardan,Online Store,Lifestyle,Travel Backpack,2,6580,3797,13160,7594,5566,0.4229
+ORD-2130,2026-11-28,Punjab,Rawalpindi,Online Store,Lifestyle,Travel Backpack,7,6781,3971,47467,27797,19670,0.4144
+ORD-2161,2026-11-28,Islamabad Capital Territory,Islamabad,Online Store,Office,Notebook Set,1,1335,637,1335,637,698,0.5228
+ORD-2163,2026-11-28,Islamabad Capital Territory,Islamabad,Marketplace,Office,Notebook Set,6,1269,606,7614,3636,3978,0.5225
+ORD-2225,2026-12-01,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,4,6792,3873,27168,15492,11676,0.4298
+ORD-2275,2026-12-01,Punjab,Rawalpindi,Online Store,Lifestyle,Insulated Water Bottle,4,2086,1063,8344,4252,4092,0.4904
+ORD-2285,2026-12-01,Khyber Pakhtunkhwa,Abbottabad,Corporate,Electronics,Wireless Earbuds,4,6869,4381,27476,17524,9952,0.3622
+ORD-2294,2026-12-01,Punjab,Rawalpindi,Online Store,Office,Desk Lamp,3,3804,1977,11412,5931,5481,0.4803
+ORD-2298,2026-12-01,Islamabad Capital Territory,Islamabad,Retail Store,Lifestyle,Travel Backpack,3,6833,3917,20499,11751,8748,0.4268
+ORD-2186,2026-12-02,Sindh,Hyderabad,Marketplace,Office,Desk Lamp,6,4119,2176,24714,13056,11658,0.4717
+ORD-2195,2026-12-02,Khyber Pakhtunkhwa,Mardan,Marketplace,Office,Notebook Set,8,1343,629,10744,5032,5712,0.5316
+ORD-2220,2026-12-02,Islamabad Capital Territory,Islamabad,Retail Store,Office,Ergonomic Office Chair,2,28349,19566,56698,39132,17566,0.3098
+ORD-2228,2026-12-02,Islamabad Capital Territory,Islamabad,Online Store,Office,Notebook Set,7,1254,610,8778,4270,4508,0.5136
+ORD-2217,2026-12-03,Punjab,Faisalabad,Retail Store,Lifestyle,Travel Backpack,4,7399,4194,29596,16776,12820,0.4332
+ORD-2249,2026-12-03,Islamabad Capital Territory,Islamabad,Marketplace,Office,Ergonomic Office Chair,2,29774,20352,59548,40704,18844,0.3165
+ORD-2301,2026-12-03,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,7,6659,3821,46613,26747,19866,0.4262
+ORD-2306,2026-12-03,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Smart Watch,3,12011,7793,36033,23379,12654,0.3512
+ORD-2183,2026-12-04,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Monitor Light Bar,5,7086,4343,35430,21715,13715,0.3871
+ORD-2207,2026-12-04,Khyber Pakhtunkhwa,Abbottabad,Online Store,Electronics,Smart Watch,2,11957,8022,23914,16044,7870,0.3291
+ORD-2211,2026-12-04,Islamabad Capital Territory,Islamabad,Retail Store,Office,Notebook Set,2,1230,584,2460,1168,1292,0.5252
+ORD-2246,2026-12-04,Islamabad Capital Territory,Islamabad,Corporate,Office,Notebook Set,9,1300,608,11700,5472,6228,0.5323
+ORD-2266,2026-12-04,Islamabad Capital Territory,Islamabad,Corporate,Electronics,Mechanical Keyboard,9,9121,5967,82089,53703,28386,0.3458
+ORD-2267,2026-12-04,Khyber Pakhtunkhwa,Mardan,Retail Store,Lifestyle,Insulated Water Bottle,1,2261,1105,2261,1105,1156,0.5113
+ORD-2279,2026-12-04,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Lifestyle,Travel Backpack,3,6750,3860,20250,11580,8670,0.4281
+ORD-2280,2026-12-04,Punjab,Multan,Retail Store,Office,Laptop Stand,2,4629,2498,9258,4996,4262,0.4604
+ORD-2304,2026-12-04,Punjab,Lahore,Retail Store,Lifestyle,Yoga Mat,1,3571,1872,3571,1872,1699,0.4758
+ORD-2172,2026-12-05,Balochistan,Gwadar,Marketplace,Office,Desk Lamp,7,3988,2135,27916,14945,12971,0.4646
+ORD-2213,2026-12-05,Sindh,Karachi,Online Store,Electronics,Mechanical Keyboard,8,9254,5966,74032,47728,26304,0.3553
+ORD-2232,2026-12-05,Khyber Pakhtunkhwa,Peshawar,Online Store,Lifestyle,Ceramic Mug Set,6,2489,1363,14934,8178,6756,0.4524
+ORD-2259,2026-12-05,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Ceramic Mug Set,5,2602,1430,13010,7150,5860,0.4504
+ORD-2297,2026-12-05,Punjab,Rawalpindi,Online Store,Office,Desk Lamp,4,4227,2163,16908,8652,8256,0.4883
+ORD-2174,2026-12-06,Balochistan,Gwadar,Online Store,Electronics,Wireless Earbuds,3,6452,3894,19356,11682,7674,0.3965
+ORD-2204,2026-12-06,Punjab,Multan,Marketplace,Office,Desk Lamp,7,3910,2070,27370,14490,12880,0.4706
+ORD-2205,2026-12-06,Sindh,Sukkur,Marketplace,Electronics,Smart Watch,5,12498,8146,62490,40730,21760,0.3482
+ORD-2209,2026-12-06,Punjab,Rawalpindi,Online Store,Office,Ergonomic Office Chair,4,29631,20949,118524,83796,34728,0.293
+ORD-2260,2026-12-06,Sindh,Karachi,Corporate,Electronics,Smart Watch,8,11777,7632,94216,61056,33160,0.352
+ORD-2296,2026-12-06,Khyber Pakhtunkhwa,Mardan,Online Store,Office,Desk Lamp,5,3825,2026,19125,10130,8995,0.4703
+ORD-2175,2026-12-07,Punjab,Faisalabad,Online Store,Lifestyle,Yoga Mat,1,3487,1806,3487,1806,1681,0.4821
+ORD-2240,2026-12-07,Balochistan,Quetta,Online Store,Lifestyle,Ceramic Mug Set,1,2516,1334,2516,1334,1182,0.4698
+ORD-2242,2026-12-07,Khyber Pakhtunkhwa,Abbottabad,Online Store,Lifestyle,Travel Backpack,6,7321,4282,43926,25692,18234,0.4151
+ORD-2245,2026-12-07,Balochistan,Quetta,Retail Store,Office,Laptop Stand,3,4247,2381,12741,7143,5598,0.4394
+ORD-2262,2026-12-07,Sindh,Sukkur,Marketplace,Lifestyle,Yoga Mat,4,3363,1761,13452,7044,6408,0.4764
+ORD-2309,2026-12-07,Khyber Pakhtunkhwa,Mardan,Retail Store,Electronics,Smart Watch,2,12176,7869,24352,15738,8614,0.3537
+ORD-2315,2026-12-07,Sindh,Karachi,Online Store,Office,Notebook Set,3,1277,607,3831,1821,2010,0.5247
+ORD-2176,2026-12-08,Balochistan,Quetta,Online Store,Electronics,Smart Watch,2,11412,7439,22824,14878,7946,0.3481
+ORD-2180,2026-12-08,Sindh,Hyderabad,Online Store,Electronics,Wireless Earbuds,3,6790,4255,20370,12765,7605,0.3733
+ORD-2189,2026-12-08,Punjab,Multan,Marketplace,Lifestyle,Travel Backpack,5,6708,3974,33540,19870,13670,0.4076
+ORD-2199,2026-12-08,Punjab,Faisalabad,Online Store,Office,Desk Lamp,8,3870,2043,30960,16344,14616,0.4721
+ORD-2203,2026-12-08,Sindh,Karachi,Retail Store,Electronics,Wireless Earbuds,3,6386,3898,19158,11694,7464,0.3896
+ORD-2206,2026-12-08,Sindh,Sukkur,Online Store,Electronics,Smart Watch,5,12709,8318,63545,41590,21955,0.3455
+ORD-2212,2026-12-08,Sindh,Karachi,Online Store,Lifestyle,Ceramic Mug Set,2,2406,1293,4812,2586,2226,0.4626
+ORD-2219,2026-12-08,Balochistan,Gwadar,Marketplace,Electronics,Mechanical Keyboard,6,9260,6063,55560,36378,19182,0.3452
+ORD-2244,2026-12-08,Sindh,Sukkur,Retail Store,Electronics,Mechanical Keyboard,1,8970,5747,8970,5747,3223,0.3593
+ORD-2261,2026-12-08,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Mechanical Keyboard,1,9310,5999,9310,5999,3311,0.3556
+ORD-2269,2026-12-08,Sindh,Sukkur,Marketplace,Electronics,Wireless Earbuds,7,6857,4204,47999,29428,18571,0.3869
+ORD-2273,2026-12-08,Punjab,Lahore,Online Store,Electronics,Wireless Earbuds,6,6110,3754,36660,22524,14136,0.3856
+ORD-2289,2026-12-08,Khyber Pakhtunkhwa,Peshawar,Marketplace,Lifestyle,Insulated Water Bottle,1,2319,1137,2319,1137,1182,0.5097
+ORD-2295,2026-12-08,Sindh,Hyderabad,Marketplace,Electronics,Smart Watch,6,11754,7866,70524,47196,23328,0.3308
+ORD-2307,2026-12-08,Khyber Pakhtunkhwa,Mardan,Retail Store,Office,Laptop Stand,1,4609,2487,4609,2487,2122,0.4604
+ORD-2177,2026-12-09,Punjab,Faisalabad,Retail Store,Electronics,Mechanical Keyboard,3,8462,5565,25386,16695,8691,0.3424
+ORD-2197,2026-12-09,Balochistan,Quetta,Retail Store,Electronics,Wireless Earbuds,5,6164,3739,30820,18695,12125,0.3934
+ORD-2230,2026-12-09,Sindh,Sukkur,Online Store,Electronics,Smart Watch,6,11729,7829,70374,46974,23400,0.3325
+ORD-2264,2026-12-09,Punjab,Multan,Retail Store,Lifestyle,Travel Backpack,1,6814,3872,6814,3872,2942,0.4318
+ORD-2288,2026-12-09,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Travel Backpack,5,7175,4256,35875,21280,14595,0.4068
+ORD-2201,2026-12-10,Sindh,Karachi,Retail Store,Lifestyle,Travel Backpack,2,6643,3875,13286,7750,5536,0.4167
+ORD-2216,2026-12-10,Khyber Pakhtunkhwa,Peshawar,Marketplace,Lifestyle,Ceramic Mug Set,1,2641,1436,2641,1436,1205,0.4563
+ORD-2253,2026-12-10,Khyber Pakhtunkhwa,Mardan,Retail Store,Office,Desk Lamp,2,4033,2103,8066,4206,3860,0.4786
+ORD-2268,2026-12-10,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Wireless Earbuds,3,6854,4273,20562,12819,7743,0.3766
+ORD-2308,2026-12-10,Sindh,Sukkur,Retail Store,Electronics,Mechanical Keyboard,4,9027,5833,36108,23332,12776,0.3538
+ORD-2310,2026-12-10,Islamabad Capital Territory,Islamabad,Retail Store,Lifestyle,Travel Backpack,3,6875,3952,20625,11856,8769,0.4252
+ORD-2250,2026-12-11,Khyber Pakhtunkhwa,Mardan,Online Store,Office,Laptop Stand,7,4724,2594,33068,18158,14910,0.4509
+ORD-2184,2026-12-12,Punjab,Faisalabad,Retail Store,Lifestyle,Travel Backpack,5,6975,4106,34875,20530,14345,0.4113
+ORD-2231,2026-12-12,Punjab,Multan,Online Store,Electronics,Mechanical Keyboard,8,8797,5771,70376,46168,24208,0.344
+ORD-2236,2026-12-12,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Smart Watch,2,12051,8149,24102,16298,7804,0.3238
+ORD-2238,2026-12-12,Sindh,Sukkur,Online Store,Lifestyle,Travel Backpack,5,7114,4054,35570,20270,15300,0.4301
+ORD-2282,2026-12-12,Sindh,Sukkur,Retail Store,Office,Laptop Stand,2,4600,2469,9200,4938,4262,0.4633
+ORD-2185,2026-12-13,Sindh,Hyderabad,Marketplace,Electronics,Smart Watch,5,11727,7591,58635,37955,20680,0.3527
+ORD-2196,2026-12-13,Punjab,Lahore,Online Store,Office,Notebook Set,2,1314,629,2628,1258,1370,0.5213
+ORD-2251,2026-12-13,Punjab,Lahore,Online Store,Lifestyle,Yoga Mat,3,3321,1770,9963,5310,4653,0.467
+ORD-2263,2026-12-13,Khyber Pakhtunkhwa,Mardan,Marketplace,Lifestyle,Ceramic Mug Set,3,2470,1338,7410,4014,3396,0.4583
+ORD-2271,2026-12-13,Khyber Pakhtunkhwa,Mardan,Retail Store,Electronics,Smart Watch,4,12616,8387,50464,33548,16916,0.3352
+ORD-2293,2026-12-13,Sindh,Karachi,Online Store,Lifestyle,Insulated Water Bottle,1,2205,1118,2205,1118,1087,0.493
+ORD-2300,2026-12-13,Sindh,Sukkur,Corporate,Office,Desk Lamp,4,3997,2136,15988,8544,7444,0.4656
+ORD-2181,2026-12-14,Punjab,Faisalabad,Online Store,Office,Desk Lamp,7,3905,2089,27335,14623,12712,0.465
+ORD-2194,2026-12-14,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Smart Watch,5,12115,8040,60575,40200,20375,0.3364
+ORD-2208,2026-12-14,Balochistan,Quetta,Marketplace,Electronics,Smart Watch,1,12585,8497,12585,8497,4088,0.3248
+ORD-2210,2026-12-14,Punjab,Faisalabad,Marketplace,Lifestyle,Insulated Water Bottle,8,2226,1114,17808,8912,8896,0.4996
+ORD-2223,2026-12-14,Punjab,Lahore,Online Store,Lifestyle,Travel Backpack,6,6653,3779,39918,22674,17244,0.432
+ORD-2284,2026-12-14,Sindh,Karachi,Retail Store,Office,Laptop Stand,3,4672,2614,14016,7842,6174,0.4405
+ORD-2305,2026-12-14,Punjab,Rawalpindi,Online Store,Office,Ergonomic Office Chair,6,30511,21076,183066,126456,56610,0.3092
+ORD-2314,2026-12-14,Punjab,Faisalabad,Retail Store,Office,Notebook Set,4,1273,609,5092,2436,2656,0.5216
+ORD-2198,2026-12-15,Balochistan,Quetta,Corporate,Electronics,Wireless Earbuds,4,6170,3713,24680,14852,9828,0.3982
+ORD-2200,2026-12-15,Khyber Pakhtunkhwa,Abbottabad,Retail Store,Lifestyle,Insulated Water Bottle,2,2156,1108,4312,2216,2096,0.4861
+ORD-2214,2026-12-15,Sindh,Hyderabad,Corporate,Office,Laptop Stand,7,4680,2497,32760,17479,15281,0.4665
+ORD-2215,2026-12-15,Khyber Pakhtunkhwa,Peshawar,Corporate,Electronics,Mechanical Keyboard,8,8871,5528,70968,44224,26744,0.3768
+ORD-2233,2026-12-15,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Mechanical Keyboard,3,8901,5673,26703,17019,9684,0.3627
+ORD-2276,2026-12-15,Sindh,Hyderabad,Online Store,Electronics,Mechanical Keyboard,4,8699,5641,34796,22564,12232,0.3515
+ORD-2283,2026-12-15,Islamabad Capital Territory,Islamabad,Retail Store,Office,Notebook Set,3,1328,630,3984,1890,2094,0.5256
+ORD-2173,2026-12-16,Punjab,Multan,Marketplace,Electronics,Monitor Light Bar,4,7534,4655,30136,18620,11516,0.3821
+ORD-2188,2026-12-16,Sindh,Sukkur,Online Store,Lifestyle,Insulated Water Bottle,7,2231,1118,15617,7826,7791,0.4989
+ORD-2234,2026-12-16,Punjab,Rawalpindi,Online Store,Electronics,Wireless Earbuds,6,6682,4175,40092,25050,15042,0.3752
+ORD-2258,2026-12-16,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Office,Notebook Set,1,1243,606,1243,606,637,0.5125
+ORD-2191,2026-12-17,Punjab,Rawalpindi,Retail Store,Lifestyle,Ceramic Mug Set,1,2626,1419,2626,1419,1207,0.4596
+ORD-2241,2026-12-17,Sindh,Sukkur,Online Store,Lifestyle,Ceramic Mug Set,6,2447,1357,14682,8142,6540,0.4454
+ORD-2247,2026-12-17,Islamabad Capital Territory,Islamabad,Marketplace,Office,Notebook Set,6,1260,603,7560,3618,3942,0.5214
+ORD-2255,2026-12-18,Sindh,Hyderabad,Online Store,Electronics,Wireless Earbuds,6,6831,4166,40986,24996,15990,0.3901
+ORD-2257,2026-12-18,Khyber Pakhtunkhwa,Abbottabad,Marketplace,Electronics,Wireless Earbuds,6,6738,4239,40428,25434,14994,0.3709
+ORD-2265,2026-12-18,Sindh,Hyderabad,Online Store,Office,Laptop Stand,8,4638,2571,37104,20568,16536,0.4457
+ORD-2286,2026-12-18,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,4,6811,4265,27244,17060,10184,0.3738
+ORD-2311,2026-12-18,Khyber Pakhtunkhwa,Peshawar,Online Store,Office,Laptop Stand,3,4387,2485,13161,7455,5706,0.4336
+ORD-2221,2026-12-19,Khyber Pakhtunkhwa,Peshawar,Online Store,Electronics,Smart Watch,2,11617,7695,23234,15390,7844,0.3376
+ORD-2222,2026-12-19,Khyber Pakhtunkhwa,Peshawar,Retail Store,Electronics,Wireless Earbuds,4,6887,4155,27548,16620,10928,0.3967
+ORD-2290,2026-12-19,Sindh,Karachi,Corporate,Lifestyle,Insulated Water Bottle,5,2193,1124,10965,5620,5345,0.4875
+ORD-2302,2026-12-19,Balochistan,Gwadar,Online Store,Office,Desk Lamp,8,3815,2038,30520,16304,14216,0.4658
+ORD-2303,2026-12-19,Punjab,Faisalabad,Marketplace,Lifestyle,Insulated Water Bottle,1,2175,1082,2175,1082,1093,0.5025
+ORD-2312,2026-12-19,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Wireless Earbuds,7,6234,3943,43638,27601,16037,0.3675
+ORD-2190,2026-12-20,Punjab,Lahore,Online Store,Electronics,Smart Watch,4,11584,7436,46336,29744,16592,0.3581
+ORD-2202,2026-12-20,Islamabad Capital Territory,Islamabad,Marketplace,Lifestyle,Travel Backpack,6,7023,4071,42138,24426,17712,0.4203
+ORD-2235,2026-12-20,Balochistan,Quetta,Corporate,Office,Laptop Stand,10,4381,2343,43810,23430,20380,0.4652
+ORD-2248,2026-12-20,Sindh,Hyderabad,Online Store,Office,Laptop Stand,1,4571,2519,4571,2519,2052,0.4489
+ORD-2277,2026-12-20,Sindh,Hyderabad,Marketplace,Office,Laptop Stand,6,4334,2396,26004,14376,11628,0.4472
+ORD-2178,2026-12-21,Punjab,Rawalpindi,Corporate,Lifestyle,Insulated Water Bottle,10,2138,1065,21380,10650,10730,0.5019
+ORD-2193,2026-12-21,Balochistan,Gwadar,Online Store,Electronics,Wireless Earbuds,2,6839,4258,13678,8516,5162,0.3774
+ORD-2226,2026-12-21,Punjab,Rawalpindi,Online Store,Office,Notebook Set,2,1310,639,2620,1278,1342,0.5122
+ORD-2281,2026-12-21,Khyber Pakhtunkhwa,Mardan,Online Store,Electronics,Monitor Light Bar,2,7538,4572,15076,9144,5932,0.3935
+ORD-2254,2026-12-22,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Ceramic Mug Set,8,2625,1427,21000,11416,9584,0.4564
+ORD-2270,2026-12-22,Balochistan,Gwadar,Marketplace,Lifestyle,Travel Backpack,2,7264,4135,14528,8270,6258,0.4308
+ORD-2299,2026-12-22,Sindh,Karachi,Online Store,Lifestyle,Travel Backpack,8,6617,3787,52936,30296,22640,0.4277
+ORD-2313,2026-12-22,Khyber Pakhtunkhwa,Peshawar,Retail Store,Office,Notebook Set,1,1376,646,1376,646,730,0.5305
+ORD-2179,2026-12-23,Punjab,Faisalabad,Online Store,Electronics,Smart Watch,5,12457,8435,62285,42175,20110,0.3229
+ORD-2218,2026-12-23,Sindh,Sukkur,Online Store,Electronics,Smart Watch,3,12477,8103,37431,24309,13122,0.3506
+ORD-2224,2026-12-23,Punjab,Faisalabad,Marketplace,Lifestyle,Ceramic Mug Set,7,2549,1359,17843,9513,8330,0.4668
+ORD-2237,2026-12-23,Punjab,Rawalpindi,Marketplace,Lifestyle,Insulated Water Bottle,7,2323,1143,16261,8001,8260,0.508
+ORD-2256,2026-12-23,Islamabad Capital Territory,Islamabad,Online Store,Lifestyle,Ceramic Mug Set,7,2616,1413,18312,9891,8421,0.4599
+ORD-2243,2026-12-24,Punjab,Lahore,Online Store,Electronics,Mechanical Keyboard,4,9192,5925,36768,23700,13068,0.3554
+ORD-2291,2026-12-25,Sindh,Sukkur,Retail Store,Office,Notebook Set,1,1326,639,1326,639,687,0.5181
+ORD-2292,2026-12-25,Punjab,Rawalpindi,Retail Store,Office,Desk Lamp,3,4015,2146,12045,6438,5607,0.4655
+ORD-2192,2026-12-26,Sindh,Karachi,Marketplace,Office,Desk Lamp,2,3948,2111,7896,4222,3674,0.4653
+ORD-2227,2026-12-26,Punjab,Lahore,Online Store,Office,Notebook Set,4,1223,600,4892,2400,2492,0.5094
+ORD-2239,2026-12-26,Punjab,Lahore,Marketplace,Lifestyle,Yoga Mat,8,3644,1934,29152,15472,13680,0.4693
+ORD-2272,2026-12-26,Sindh,Karachi,Corporate,Office,Desk Lamp,12,4011,2083,48132,24996,23136,0.4807
+ORD-2187,2026-12-27,Sindh,Karachi,Marketplace,Lifestyle,Travel Backpack,5,6817,3934,34085,19670,14415,0.4229
+ORD-2229,2026-12-27,Sindh,Karachi,Online Store,Electronics,Wireless Earbuds,5,6272,3774,31360,18870,12490,0.3983
+ORD-2278,2026-12-27,Punjab,Multan,Marketplace,Office,Notebook Set,2,1248,607,2496,1214,1282,0.5136
+ORD-2287,2026-12-27,Islamabad Capital Territory,Islamabad,Online Store,Electronics,Monitor Light Bar,1,7336,4284,7336,4284,3052,0.416
+ORD-2316,2026-12-27,Balochistan,Gwadar,Retail Store,Office,Notebook Set,3,1341,639,4023,1917,2106,0.5235
+ORD-2182,2026-12-28,Punjab,Multan,Marketplace,Office,Desk Lamp,1,3953,2061,3953,2061,1892,0.4786
+ORD-2252,2026-12-28,Balochistan,Gwadar,Marketplace,Office,Notebook Set,7,1356,667,9492,4669,4823,0.5081
+ORD-2274,2026-12-28,Sindh,Karachi,Corporate,Lifestyle,Insulated Water Bottle,11,2251,1143,24761,12573,12188,0.4922
