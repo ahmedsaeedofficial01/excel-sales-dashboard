@@ -1,6 +1,6 @@
 # Excel Sales Dashboard
 
-A formula-driven Microsoft Excel dashboard analysing one year of sample sales data: headline KPIs, monthly trend, regional and category performance, and evidence-based business insights.
+A formula-driven Microsoft Excel dashboard analysing one year of sample sales data: headline KPIs, monthly trend, regional and category performance, and business insights.
 
 > **Fictional demonstration data:** Every record in this project is synthetic and generated for learning. No real company, customer, or private data is used, and the results must not be presented as real business performance.
 
@@ -130,7 +130,7 @@ excel-sales-dashboard/
 - Building KPIs and summaries with `SUMIFS`/`COUNTIFS` instead of hard-coded values
 - Structuring raw data as an Excel Table so formulas and filters scale with new rows
 - Using data validation and conditional formatting to make a workbook interactive and readable
-- Turning numbers into honest, evidence-based insights and recommendations
+- Turning numbers into clear insights and recommendations
 - Verifying a workbook by recalculating it in a second application and checking totals against the source data
 
 ## Limitations and future improvements
@@ -143,7 +143,7 @@ excel-sales-dashboard/
 
 ## AI assistance disclosure
 
-Developed with AI assistance. Ahmed defined the requirements, project scope, and honesty rules (fictional data clearly labelled, no invented results), and the implementation was tested by recalculating the workbook and verifying KPI totals against the source dataset.
+Developed with AI assistance. Ahmed defined the requirements, project scope, and honesty rules (fictional data clearly labelled), and the implementation was tested by recalculating the workbook and verifying KPI totals against the source dataset.
 
 ## License
 
