@@ -1,0 +1,113 @@
+# Excel Sales Dashboard
+
+A formula-driven Microsoft Excel dashboard analysing one year of sample sales data: headline KPIs, monthly trend, regional and category performance, and evidence-based business insights.
+
+> **Fictional demonstration data:** Every record in this project is synthetic and generated for learning. No real company, customer, or private data is used, and the results must not be presented as real business performance.
+
+## Overview
+
+This project combines Ahmed Saeed's BBA background and advanced Excel skills into a practical business-analytics portfolio piece. The workbook contains 1,316 fictional orders across 12 months of 2026, five Pakistani regions, four sales channels, three product categories, and twelve products. All KPIs and summary tables are live Excel formulas linked to the underlying data, so the dashboard updates when the data changes.
+
+Headline results from the demonstration data:
+
+- Total revenue: **PKR 38,483,254**
+- Total profit: **PKR 14,774,221** (38.4% margin)
+- Orders: **1,316** · Units sold: **6,014**
+- Average order value: **PKR 29,243**
+- Leading region: **Punjab** (34.4% of revenue)
+- Leading category: **Electronics** (47.8% of revenue)
+- Hero product: **Ergonomic Office Chair** (PKR 7,243,978 revenue)
+
+## Problem it solves
+
+Businesses collect sales records but often cannot quickly answer: How much did we earn? Which regions, categories, products, and channels drive performance? How is revenue trending, and what should we do next? This workbook turns raw order rows into a clear dashboard, structured analysis tables, and recommendations supported by the numbers.
+
+## Features
+
+- **Dashboard sheet** with six live KPI cards: total revenue, total profit, orders, units sold, average order value, and profit margin
+- Interactive **Focus Region** dropdown (data validation) with live region revenue, profit, and revenue-share formulas
+- Charts for monthly revenue trend, revenue by region, and revenue by category
+- **Data sheet** as a structured Excel Table (`SalesData`) with filters, frozen panes, formatted currency, and formula columns for revenue, cost, profit, and margin
+- **Analysis sheet** with formula-driven summary tables using `SUMIFS`, `COUNTIFS`, and related functions: monthly trend with growth %, plus region, category, product, and channel performance with margin and revenue share
+- Conditional formatting (data bars, colour scales, low-margin highlighting)
+- **Insights sheet** with business insights and recommendations calculated from the actual dataset
+- Print-ready page setup (landscape, fit-to-page, print titles)
+- Reproducible data generation script with a fixed random seed
+
+## Technologies used
+
+- Microsoft Excel (structured Tables, formulas, charts, data validation, conditional formatting)
+- Compatible with LibreOffice Calc (verified by recalculation and PDF rendering)
+- Python with openpyxl for reproducible workbook generation (`scripts/build_workbook.py`)
+
+## Screenshot
+
+![Excel Sales Dashboard](assets/dashboard.png)
+
+## Setup
+
+No installation is required beyond a spreadsheet application.
+
+1. Download or clone this repository.
+2. Open `excel-sales-dashboard.xlsx` in Microsoft Excel or LibreOffice Calc.
+3. Start with the **README** sheet inside the workbook, then explore the **Dashboard**.
+
+To regenerate the dataset and workbook from source (optional):
+
+```bash
+python scripts/build_workbook.py
+```
+
+This requires Python 3 and `openpyxl`. The fixed seed (`20261226`) reproduces the same fictional dataset.
+
+## How to use
+
+- Read the KPI cards and charts on the **Dashboard**, then change the yellow **Focus Region** cell to inspect a region.
+- Filter and sort the **Data** table; add new rows inside the table and the formula columns, filters, KPIs, and summaries extend automatically.
+- Check any value on the **Analysis** sheet and read its formula in the formula bar to see exactly how it is calculated.
+- The data is PivotTable-ready: click any cell in the `SalesData` table and choose **Insert → PivotTable** to explore interactively (for example, Region in Rows and Revenue in Values). The built-in summaries intentionally use formulas instead of PivotTable objects so they update automatically and behave identically in Excel and LibreOffice.
+- Read the **Insights** sheet for the evidence and recommendation behind each headline finding.
+
+## Project structure
+
+```text
+excel-sales-dashboard/
+├── excel-sales-dashboard.xlsx   # Dashboard workbook (5 sheets)
+├── README.md
+├── .gitignore
+├── assets/
+│   └── dashboard.png            # Dashboard screenshot
+├── data/
+│   └── sample-sales-data.csv    # Fictional demonstration dataset
+└── scripts/
+    └── build_workbook.py        # Reproducible data + workbook generator
+```
+
+## Sample data
+
+`data/sample-sales-data.csv` contains the same fictional records as the workbook's Data sheet: order ID, date, region, city, channel, category, product, units, unit price, unit cost, revenue, cost, profit, and margin. Prices are illustrative in Pakistani rupees (PKR). The data was generated with a deterministic seed for reproducibility and contains no real or confidential information.
+
+## What I learned
+
+- Designing a dashboard around the questions a business actually asks
+- Building KPIs and summaries with `SUMIFS`/`COUNTIFS` instead of hard-coded values
+- Structuring raw data as an Excel Table so formulas and filters scale with new rows
+- Using data validation and conditional formatting to make a workbook interactive and readable
+- Turning numbers into honest, evidence-based insights and recommendations
+- Verifying a workbook by recalculating it in a second application and checking totals against the source data
+
+## Limitations and future improvements
+
+- The dataset is fictional and simplified; real analysis would need data cleaning, returns/refunds handling, and cost definitions agreed with the business
+- Add genuine PivotTables and slicers as an additional exploration view
+- Add year-on-year comparison once a second year of data exists
+- Add forecasting for the seasonal trend and a target-vs-actual view
+- Connect the workbook to a live data source instead of a static table
+
+## AI assistance disclosure
+
+Developed with AI assistance. Ahmed defined the requirements, project scope, and honesty rules (fictional data clearly labelled, no invented results), and the implementation was tested by recalculating the workbook and verifying KPI totals against the source dataset.
+
+## License
+
+No license has been selected yet.
