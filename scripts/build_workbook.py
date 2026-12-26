@@ -2,13 +2,21 @@
 """Build the Excel Sales Dashboard project.
 
 Generates a deterministic, fictional sales dataset and a formula-driven
-Excel workbook. No real company or private data is used.
+Excel workbook with genuine native PivotTables. openpyxl cannot create
+PivotTable parts, so after saving, this script injects valid
+pivotCacheDefinition / pivotCacheRecords / pivotTable XML parts (plus the
+required relationships and content types) into the workbook package.
+The PivotTables sheet also carries cached result cells so the values are
+visible before the first refresh. No real company or private data is used.
 """
 import csv
 import random
+import zipfile
 from collections import defaultdict
 from datetime import date, timedelta
 from pathlib import Path
+from xml.etree import ElementTree as ET
+from xml.sax.saxutils import escape as xml_escape
 
 from openpyxl import Workbook
 from openpyxl.chart import BarChart, LineChart, Reference
@@ -220,7 +228,7 @@ def build_workbook(rows, agg):
         ("Data", "The structured Excel Table (SalesData) with filters. Revenue, Cost, Profit and Margin are formula columns. Add rows inside the table and formulas/filters extend."),
         ("Analysis", "Formula-driven summary tables (SUMIFS / COUNTIFS / AVERAGEIFS) for monthly trend and growth, region, category, product and channel performance."),
         ("Insights", "Business insights and recommendations calculated from this dataset, with the supporting numbers."),
-        ("PivotTables", "The Data table is PivotTable-ready: select any cell in SalesData, then Insert > PivotTable to explore interactively (for example Region in Rows, Revenue in Values). The built-in summaries use formulas so they update automatically and open identically in Excel and LibreOffice."),
+        ("PivotTables", "Two genuine native PivotTables (Region x Category, and Channel) built on the Data sheet. Right-click a PivotTable and choose Refresh after changing Data (LibreOffice Calc: right-click > Refresh), or drag fields such as Product or City into Rows/Columns to explore. The Dashboard and Analysis summaries remain formula-driven and update automatically."),
         ("Try it", "Use the Focus Region dropdown on the Dashboard; sort/filter the Data table; check a KPI formula in the formula bar to see how it is calculated."),
         ("Author", "Ahmed Saeed — BBA student, PMAS-AAUR. Developed with AI assistance; requirements and review by Ahmed."),
     ]
@@ -390,6 +398,126 @@ def build_workbook(rows, agg):
     an.page_setup.fitToWidth = 1
     an.page_setup.fitToHeight = 0
     an.print_title_rows = "1:2"
+
+    # ---------------- PivotTables sheet (cached results) ----------------
+    # Genuine native PivotTable parts are injected after saving (see
+    # add_native_pivottables). The cells written here are the cached
+    # PivotTable results, matching the pivot definitions exactly:
+    #   PivotTable 1 "RegionCategoryPivot" at A4:C25
+    #     Rows: Region (subtotals on top) > Category
+    #     Values: Sum of Revenue (PKR), Sum of Profit (PKR)
+    #   PivotTable 2 "ChannelPivot" at A29:D34
+    #     Rows: Channel
+    #     Values: Sum of Revenue, Sum of Profit, Count of Order ID
+    # Blank rows 26-27 and 35-36 are buffers: LibreOffice Calc renders an
+    # extra "Data" header row for each pivot, expanding it by one row.
+    region_order = sorted(agg["by_region"],
+                          key=lambda k: agg["by_region"][k]["revenue"], reverse=True)
+    category_order = sorted(agg["by_category"],
+                            key=lambda k: agg["by_category"][k]["revenue"], reverse=True)
+    channel_order = sorted(agg["by_channel"],
+                           key=lambda k: agg["by_channel"][k]["revenue"], reverse=True)
+    region_category = defaultdict(lambda: {"revenue": 0, "profit": 0})
+    for row in rows:
+        cell_agg = region_category[(row["Region"], row["Category"])]
+        cell_agg["revenue"] += row["Revenue (PKR)"]
+        cell_agg["profit"] += row["Profit (PKR)"]
+
+    pv = wb.create_sheet("PivotTables")
+    pv.sheet_properties.tabColor = GREEN_MID
+    title_block(pv, "PivotTables — native Excel PivotTables",
+                "Fictional demonstration data only. These are genuine PivotTables linked to the Data sheet: "
+                "right-click and choose Refresh after changing Data, or drag fields (Product, City, Channel...) "
+                "into Rows/Columns to explore.", 6)
+    pv.row_dimensions[2].height = 42
+    for col, w in zip("ABCDEF", [36, 22, 22, 20, 18, 18]):
+        pv.column_dimensions[col].width = w
+
+    def pivot_heading(row, text):
+        pv.merge_cells(start_row=row, start_column=1, end_row=row, end_column=6)
+        c = pv.cell(row=row, column=1, value=text)
+        c.font = Font(name="Calibri", bold=True, size=13, color=WHITE)
+        c.fill = PatternFill("solid", fgColor=GREEN)
+        c.alignment = Alignment(vertical="center")
+        pv.row_dimensions[row].height = 24
+
+    def pivot_header(row, labels):
+        for c, label in enumerate(labels, start=1):
+            cell = pv.cell(row=row, column=c, value=label)
+            cell.font = Font(name="Calibri", bold=True, color=WHITE)
+            cell.fill = PatternFill("solid", fgColor=GREEN_MID)
+            cell.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
+            cell.border = thin_border
+        pv.row_dimensions[row].height = 30
+
+    def pivot_row(row, label, values, formats, bold=False, indent=0, fill=None, font_color=INK):
+        cell = pv.cell(row=row, column=1, value=label)
+        cell.font = Font(name="Calibri", bold=bold, color=font_color)
+        cell.alignment = Alignment(vertical="center", indent=indent)
+        cell.border = thin_border
+        if fill:
+            cell.fill = PatternFill("solid", fgColor=fill)
+        for c, (value, fmt) in enumerate(zip(values, formats), start=2):
+            vcell = pv.cell(row=row, column=c, value=value)
+            vcell.number_format = fmt
+            vcell.font = Font(name="Calibri", bold=bold, color=font_color)
+            vcell.border = thin_border
+            if fill:
+                vcell.fill = PatternFill("solid", fgColor=fill)
+
+    pivot_heading(3, "PivotTable 1 — Revenue and profit by Region and Category (fictional data)")
+    pivot_header(4, ["Row Labels", "Sum of Revenue (PKR)", "Sum of Profit (PKR)"])
+    r = 5
+    for region in region_order:
+        reg = agg["by_region"][region]
+        pivot_row(r, region, [reg["revenue"], reg["profit"]], [PKR, PKR],
+                  bold=True, fill=GREEN_LIGHT, font_color=GREEN)
+        r += 1
+        for category in category_order:
+            rc = region_category[(region, category)]
+            pivot_row(r, category, [rc["revenue"], rc["profit"]], [PKR, PKR], indent=1)
+            r += 1
+    pivot_row(25, "Grand Total", [agg["revenue"], agg["profit"]], [PKR, PKR],
+              bold=True, fill=GREEN, font_color=WHITE)
+    assert r == 25, f"PivotTable 1 layout drifted: grand total row {r}, expected 25"
+
+    pivot_heading(28, "PivotTable 2 — Revenue, profit and orders by Channel (fictional data)")
+    pivot_header(29, ["Row Labels", "Sum of Revenue (PKR)", "Sum of Profit (PKR)",
+                      "Count of Order ID"])
+    r = 30
+    for channel in channel_order:
+        ch = agg["by_channel"][channel]
+        pivot_row(r, channel, [ch["revenue"], ch["profit"], ch["orders"]],
+                  [PKR, PKR, INT_FMT])
+        r += 1
+    pivot_row(34, "Grand Total", [agg["revenue"], agg["profit"], agg["orders"]],
+              [PKR, PKR, INT_FMT], bold=True, fill=GREEN, font_color=WHITE)
+    assert r == 34, f"PivotTable 2 layout drifted: grand total row {r}, expected 34"
+
+    notes = [
+        "How to refresh: change any value on the Data sheet, then right-click a PivotTable and choose "
+        "Refresh (Excel: PivotTable Analyze > Refresh, or Data > Refresh All; LibreOffice Calc: "
+        "right-click > Refresh). The cache is set to refresh on load, so totals also update when the "
+        "workbook is reopened.",
+        f"Data source: Data!$A$1:$N${last} (all {agg['orders']:,} fictional orders). If you add orders "
+        "beyond that range, extend the source with PivotTable Analyze > Change Data Source (Excel) "
+        "before refreshing. All records are synthetic demonstration data, not real business performance.",
+    ]
+    r = 37
+    for note in notes:
+        pv.merge_cells(start_row=r, start_column=1, end_row=r + 1, end_column=6)
+        cell = pv.cell(row=r, column=1, value=note)
+        cell.font = Font(name="Calibri", size=11, color=MUTED, italic=True)
+        cell.alignment = Alignment(vertical="top", wrap_text=True)
+        r += 2
+    pv.freeze_panes = "A3"
+    pv.sheet_properties.pageSetUpPr.fitToPage = True
+    pv.page_setup.orientation = "portrait"
+    pv.page_setup.paperSize = pv.PAPERSIZE_A4
+    pv.page_setup.fitToWidth = 1
+    pv.page_setup.fitToHeight = 1
+    pv.print_area = "A1:F40"
+    pv.print_title_rows = "1:2"
 
     # ---------------- Insights (computed) ----------------
     top_region = max(agg["by_region"].items(), key=lambda kv: kv[1]["revenue"])
@@ -632,13 +760,333 @@ def build_workbook(rows, agg):
     dash.freeze_panes = "A3"
     dash.sheet_properties.pageSetUpPr.fitToPage = True
 
-    # Order: README, Dashboard, Data, Analysis, Insights (already), set active Dashboard
+    # Order: README, Dashboard, Data, Analysis, PivotTables, Insights;
+    # set active sheet to Dashboard.
     wb.active = wb.index(dash)
     wb.properties.creator = "Ahmed Saeed"
     wb.properties.title = "Excel Sales Dashboard (fictional demonstration data)"
-    wb.properties.description = "Formula-driven sales dashboard built with synthetic fictional data for learning."
+    wb.properties.description = ("Formula-driven sales dashboard with native PivotTables, "
+                                 "built with synthetic fictional data for learning.")
     wb.save(WORKBOOK)
+    add_native_pivottables(rows, agg)
     return insight_rows
+
+
+# ---------------------------------------------------------------------------
+# Native PivotTable injection
+#
+# openpyxl/xlsxwriter cannot create PivotTables, so the parts below are
+# constructed directly following ECMA-376 (SpreadsheetML pivot cache/table)
+# and the structure LibreOffice Calc itself exports. Verified locally:
+# LibreOffice imports the result as real DataPilot tables, renders it,
+# round-trips the pivot parts, and refresh updates totals after a source
+# data change. One shared cache (all 14 Data columns, refreshOnLoad) feeds
+# both PivotTables on the PivotTables sheet.
+# ---------------------------------------------------------------------------
+
+_NS = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+_RNS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+_RELNS = "http://schemas.openxmlformats.org/package/2006/relationships"
+_CTNS = "http://schemas.openxmlformats.org/package/2006/content-types"
+
+# (header, kind) for each Data column, in sheet order.
+_PIVOT_FIELDS = [
+    ("Order ID", "string"),
+    ("Date", "date"),
+    ("Region", "string"),
+    ("City", "string"),
+    ("Channel", "string"),
+    ("Category", "string"),
+    ("Product", "string"),
+    ("Units Sold", "integer"),
+    ("Unit Price (PKR)", "integer"),
+    ("Unit Cost (PKR)", "integer"),
+    ("Revenue (PKR)", "integer"),
+    ("Cost (PKR)", "integer"),
+    ("Profit (PKR)", "integer"),
+    ("Profit Margin", "number"),
+]
+_FIELD_INDEX = {name: i for i, (name, _kind) in enumerate(_PIVOT_FIELDS)}
+
+
+def _rels_xml(items):
+    body = "".join(
+        f'<Relationship Id="{rid}" Type="{rtype}" Target="{target}"/>'
+        for rid, rtype, target in items)
+    return ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+            f'<Relationships xmlns="{_RELNS}">{body}</Relationships>')
+
+
+def _shared_items(rows, agg):
+    """Unique values per string/date field, in display order.
+
+    Region/Category/Channel follow revenue order (matching the cached
+    PivotTable layout); other strings are alphabetical, dates chronological.
+    Numeric fields use empty sharedItems with min/max and <n> records,
+    exactly as Excel writes them.
+    """
+    revenue_order = {
+        "Region": sorted(agg["by_region"],
+                         key=lambda k: agg["by_region"][k]["revenue"], reverse=True),
+        "Category": sorted(agg["by_category"],
+                           key=lambda k: agg["by_category"][k]["revenue"], reverse=True),
+        "Channel": sorted(agg["by_channel"],
+                          key=lambda k: agg["by_channel"][k]["revenue"], reverse=True),
+    }
+    shared = {}
+    for name, kind in _PIVOT_FIELDS:
+        if kind == "string":
+            shared[name] = revenue_order.get(
+                name, sorted({row[name] for row in rows}))
+        elif kind == "date":
+            shared[name] = sorted({row[name] for row in rows})
+    return shared
+
+
+def _cache_definition_xml(rows, agg, shared, fmt_ids):
+    last = len(rows) + 1
+    field_fmt = {
+        "Date": fmt_ids.get("yyyy-mm-dd", 0),
+        "Units Sold": 3,  # built-in #,##0
+        "Profit Margin": fmt_ids.get("0.0%", 0),
+    }
+    for name in ("Unit Price (PKR)", "Unit Cost (PKR)", "Revenue (PKR)",
+                 "Cost (PKR)", "Profit (PKR)"):
+        field_fmt[name] = fmt_ids.get('"PKR" #,##0', 0)
+
+    parts = []
+    for name, kind in _PIVOT_FIELDS:
+        num_fmt = field_fmt.get(name, 0)
+        if kind == "string":
+            items = "".join(
+                f'<s v="{xml_escape(value, {chr(34): "&quot;"})}"/>'
+                for value in shared[name])
+            shared_xml = (
+                '<sharedItems containsSemiMixedTypes="0" containsString="1" '
+                'containsNumber="0" containsInteger="0" '
+                f'count="{len(shared[name])}">{items}</sharedItems>')
+        elif kind == "date":
+            items = "".join(
+                f'<d v="{value.isoformat()}T00:00:00"/>' for value in shared[name])
+            shared_xml = (
+                '<sharedItems containsSemiMixedTypes="0" containsString="0" '
+                'containsNumber="0" containsDate="1" containsInteger="0" '
+                f'minDate="{shared[name][0].isoformat()}T00:00:00" '
+                f'maxDate="{shared[name][-1].isoformat()}T00:00:00" '
+                f'count="{len(shared[name])}">{items}</sharedItems>')
+        else:
+            values = [row[name] for row in rows]
+            integer = "1" if kind == "integer" else "0"
+            shared_xml = (
+                '<sharedItems containsSemiMixedTypes="0" containsString="0" '
+                f'containsNumber="1" containsInteger="{integer}" '
+                f'minValue="{min(values)}" maxValue="{max(values)}"/>')
+        parts.append(
+            f'<cacheField name="{xml_escape(name, {chr(34): "&quot;"})}" '
+            f'numFmtId="{num_fmt}">{shared_xml}</cacheField>')
+
+    return (
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+        f'<pivotCacheDefinition xmlns="{_NS}" xmlns:r="{_RNS}" r:id="rId1" '
+        'refreshedBy="Ahmed Saeed" refreshOnLoad="1" '
+        f'recordCount="{len(rows)}" createdVersion="6" refreshedVersion="6" '
+        'minRefreshableVersion="3">'
+        '<cacheSource type="worksheet">'
+        f'<worksheetSource ref="A1:N{last}" sheet="Data"/>'
+        '</cacheSource>'
+        f'<cacheFields count="{len(_PIVOT_FIELDS)}">{"".join(parts)}</cacheFields>'
+        '</pivotCacheDefinition>')
+
+
+def _cache_records_xml(rows, shared):
+    index = {name: {value: i for i, value in enumerate(values)}
+             for name, values in shared.items()}
+    records = []
+    for row in rows:
+        cells = []
+        for name, kind in _PIVOT_FIELDS:
+            if kind in ("string", "date"):
+                cells.append(f'<x v="{index[name][row[name]]}"/>')
+            else:
+                cells.append(f'<n v="{row[name]}"/>')
+        records.append(f'<r>{"".join(cells)}</r>')
+    return (
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+        f'<pivotCacheRecords xmlns="{_NS}" xmlns:r="{_RNS}" count="{len(rows)}">'
+        f'{"".join(records)}</pivotCacheRecords>')
+
+
+def _pivot_table_xml(name, location_ref, row_fields, data_fields, shared, fmt_ids):
+    """row_fields: [(field name, default_subtotal, subtotal_top), ...]
+    data_fields: [(display name, source field name, subtotal, num_fmt_id), ...]
+    """
+    row_field_names = {field for field, _sub, _top in row_fields}
+    data_field_names = {field for _disp, field, _sub, _fmt in data_fields}
+    pivot_fields = []
+    for field_name, _kind in _PIVOT_FIELDS:
+        if field_name in row_field_names:
+            _f, default_subtotal, subtotal_top = next(
+                rf for rf in row_fields if rf[0] == field_name)
+            items = "".join(f'<item x="{i}"/>' for i in range(len(shared[field_name])))
+            items += '<item t="default"/>'
+            pivot_fields.append(
+                f'<pivotField axis="axisRow" sortType="manual" showAll="0" '
+                f'defaultSubtotal="{default_subtotal}" subtotalTop="{subtotal_top}">'
+                f'<items count="{len(shared[field_name]) + 1}">{items}</items>'
+                '</pivotField>')
+        elif field_name in data_field_names:
+            pivot_fields.append(
+                '<pivotField dataField="1" showAll="0" defaultSubtotal="0">'
+                '<items count="1"><item t="default"/></items></pivotField>')
+        else:
+            pivot_fields.append(
+                '<pivotField showAll="0" defaultSubtotal="0">'
+                '<items count="1"><item t="default"/></items></pivotField>')
+
+    row_fields_xml = "".join(
+        f'<field x="{_FIELD_INDEX[field]}"/>' for field, _s, _t in row_fields)
+    data_fields_xml = "".join(
+        f'<dataField name="{xml_escape(display, {chr(34): "&quot;"})}" '
+        f'fld="{_FIELD_INDEX[field]}" subtotal="{subtotal}" showDataAs="normal" '
+        f'baseField="0" baseItem="0" numFmtId="{num_fmt}"/>'
+        for display, field, subtotal, num_fmt in data_fields)
+
+    return (
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+        f'<pivotTableDefinition xmlns="{_NS}" name="{name}" cacheId="0" '
+        'dataCaption="Values" rowGrandTotals="1" colGrandTotals="1" '
+        'showDrill="0" useAutoFormatting="0" itemPrintTitles="1" '
+        'createdVersion="6" updatedVersion="6" minRefreshableVersion="3" '
+        'indent="1" outline="1" outlineData="1" compact="1" compactData="1" '
+        'applyNumberFormats="0" applyBorderFormats="0" applyFontFormats="0" '
+        'applyPatternFormats="0" applyAlignmentFormats="0" '
+        'applyWidthHeightFormats="0">'
+        f'<location ref="{location_ref}" firstHeaderRow="1" firstDataRow="2" '
+        'firstDataCol="1"/>'
+        f'<pivotFields count="{len(_PIVOT_FIELDS)}">{"".join(pivot_fields)}</pivotFields>'
+        f'<rowFields count="{len(row_fields)}">{row_fields_xml}</rowFields>'
+        '<colFields count="1"><field x="-2"/></colFields>'
+        f'<dataFields count="{len(data_fields)}">{data_fields_xml}</dataFields>'
+        '<pivotTableStyleInfo name="PivotStyleMedium9" showRowHeaders="1" '
+        'showColHeaders="1" showRowStripes="0" showColStripes="0" '
+        'showLastColumn="0"/>'
+        '</pivotTableDefinition>')
+
+
+def add_native_pivottables(rows, agg):
+    """Inject pivot cache/table parts into the saved workbook package."""
+    ET.register_namespace("", _NS)
+    ET.register_namespace("r", _RNS)
+    shared = _shared_items(rows, agg)
+
+    with zipfile.ZipFile(WORKBOOK) as zin:
+        names = zin.namelist()
+        contents = {name: zin.read(name) for name in names}
+        infos = {info.filename: info for info in zin.infolist()}
+
+    # Number-format ids actually present in this workbook's styles.
+    styles = ET.fromstring(contents["xl/styles.xml"])
+    fmt_ids = {}
+    num_fmts = styles.find(f"{{{_NS}}}numFmts")
+    if num_fmts is not None:
+        for num_fmt in num_fmts:
+            fmt_ids[num_fmt.get("formatCode")] = int(num_fmt.get("numFmtId"))
+    pkr_fmt = fmt_ids.get('"PKR" #,##0', 0)
+
+    # Locate the PivotTables worksheet part via workbook relationships.
+    workbook = ET.fromstring(contents["xl/workbook.xml"])
+    workbook_rels = ET.fromstring(contents["xl/_rels/workbook.xml.rels"])
+    rel_targets = {rel.get("Id"): rel.get("Target") for rel in workbook_rels}
+    pivot_sheet_part = None
+    for sheet in workbook.find(f"{{{_NS}}}sheets"):
+        if sheet.get("name") == "PivotTables":
+            target = rel_targets[sheet.get(f"{{{_RNS}}}id")]
+            pivot_sheet_part = target.lstrip("/")
+            if not pivot_sheet_part.startswith("xl/"):
+                pivot_sheet_part = "xl/" + pivot_sheet_part
+    assert pivot_sheet_part, "PivotTables sheet not found in workbook"
+    sheet_rels_part = (pivot_sheet_part.replace("xl/worksheets/",
+                                                "xl/worksheets/_rels/") + ".rels")
+    assert sheet_rels_part not in contents, (
+        f"{sheet_rels_part} already exists; merge pivot rels instead of replacing")
+
+    # Register the cache in workbook.xml (before calcPr) and workbook rels.
+    max_rid = max(int(rel.get("Id")[3:]) for rel in workbook_rels)
+    cache_rid = f"rId{max_rid + 1}"
+    pivot_caches = ET.Element(f"{{{_NS}}}pivotCaches")
+    ET.SubElement(pivot_caches, f"{{{_NS}}}pivotCache",
+                  {"cacheId": "0", f"{{{_RNS}}}id": cache_rid})
+    child_tags = [child.tag for child in workbook]
+    insert_at = (child_tags.index(f"{{{_NS}}}calcPr")
+                 if f"{{{_NS}}}calcPr" in child_tags else len(child_tags))
+    workbook.insert(insert_at, pivot_caches)
+    ET.SubElement(workbook_rels, f"{{{_RELNS}}}Relationship",
+                  {"Id": cache_rid, "Type": f"{_RNS}/pivotCacheDefinition",
+                   "Target": "pivotCache/pivotCacheDefinition1.xml"})
+
+    content_types = ET.fromstring(contents["[Content_Types].xml"])
+    for part, ctype in [
+        ("/xl/pivotTables/pivotTable1.xml",
+         "application/vnd.openxmlformats-officedocument.spreadsheetml.pivotTable+xml"),
+        ("/xl/pivotTables/pivotTable2.xml",
+         "application/vnd.openxmlformats-officedocument.spreadsheetml.pivotTable+xml"),
+        ("/xl/pivotCache/pivotCacheDefinition1.xml",
+         "application/vnd.openxmlformats-officedocument.spreadsheetml.pivotCacheDefinition+xml"),
+        ("/xl/pivotCache/pivotCacheRecords1.xml",
+         "application/vnd.openxmlformats-officedocument.spreadsheetml.pivotCacheRecords+xml"),
+    ]:
+        ET.SubElement(content_types, f"{{{_CTNS}}}Override",
+                      {"PartName": part, "ContentType": ctype})
+
+    new_parts = {
+        "xl/pivotCache/pivotCacheDefinition1.xml":
+            _cache_definition_xml(rows, agg, shared, fmt_ids),
+        "xl/pivotCache/pivotCacheRecords1.xml":
+            _cache_records_xml(rows, shared),
+        "xl/pivotCache/_rels/pivotCacheDefinition1.xml.rels":
+            _rels_xml([("rId1", f"{_RNS}/pivotCacheRecords",
+                        "pivotCacheRecords1.xml")]),
+        "xl/pivotTables/pivotTable1.xml": _pivot_table_xml(
+            "RegionCategoryPivot", "A4:C25",
+            [("Region", 1, 1), ("Category", 0, 0)],
+            [("Sum of Revenue (PKR)", "Revenue (PKR)", "sum", pkr_fmt),
+             ("Sum of Profit (PKR)", "Profit (PKR)", "sum", pkr_fmt)],
+            shared, fmt_ids),
+        "xl/pivotTables/pivotTable2.xml": _pivot_table_xml(
+            "ChannelPivot", "A29:D34",
+            [("Channel", 0, 0)],
+            [("Sum of Revenue (PKR)", "Revenue (PKR)", "sum", pkr_fmt),
+             ("Sum of Profit (PKR)", "Profit (PKR)", "sum", pkr_fmt),
+             ("Count of Order ID", "Order ID", "count", 3)],
+            shared, fmt_ids),
+        "xl/pivotTables/_rels/pivotTable1.xml.rels":
+            _rels_xml([("rId1", f"{_RNS}/pivotCacheDefinition",
+                        "../pivotCache/pivotCacheDefinition1.xml")]),
+        "xl/pivotTables/_rels/pivotTable2.xml.rels":
+            _rels_xml([("rId1", f"{_RNS}/pivotCacheDefinition",
+                        "../pivotCache/pivotCacheDefinition1.xml")]),
+        sheet_rels_part: _rels_xml([
+            ("rId1", f"{_RNS}/pivotTable", "../pivotTables/pivotTable1.xml"),
+            ("rId2", f"{_RNS}/pivotTable", "../pivotTables/pivotTable2.xml"),
+        ]),
+    }
+    modified = {
+        "xl/workbook.xml": ET.tostring(workbook, xml_declaration=True,
+                                       encoding="UTF-8"),
+        "xl/_rels/workbook.xml.rels": ET.tostring(workbook_rels,
+                                                  xml_declaration=True,
+                                                  encoding="UTF-8"),
+        "[Content_Types].xml": ET.tostring(content_types, xml_declaration=True,
+                                           encoding="UTF-8"),
+    }
+
+    tmp_path = WORKBOOK.with_suffix(".tmp.xlsx")
+    with zipfile.ZipFile(tmp_path, "w", zipfile.ZIP_DEFLATED) as zout:
+        for name in names:
+            zout.writestr(infos[name], modified.get(name, contents[name]))
+        for name, data in new_parts.items():
+            zout.writestr(name, data)
+    tmp_path.replace(WORKBOOK)
 
 
 def main():
