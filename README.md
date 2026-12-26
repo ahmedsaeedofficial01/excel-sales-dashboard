@@ -1,12 +1,12 @@
 # Excel Sales Dashboard
 
-A formula-driven Microsoft Excel dashboard analysing one year of sample sales data: headline KPIs, monthly trend, regional and category performance, and business insights.
+A formula-driven Microsoft Excel dashboard with genuine native PivotTables, analysing one year of sample sales data: headline KPIs, monthly trend, regional and category performance, and business insights.
 
 > **Fictional demonstration data:** Every record in this project is synthetic and generated for learning. No real company, customer, or private data is used, and the results must not be presented as real business performance.
 
 ## Overview
 
-This project combines Ahmed Saeed's BBA background and advanced Excel skills into a practical business-analytics portfolio piece. The workbook contains 1,316 fictional orders across 12 months of 2026, five Pakistani regions, four sales channels, three product categories, and twelve products. All KPIs and summary tables are live Excel formulas linked to the underlying data, so the dashboard updates when the data changes.
+This project combines Ahmed Saeed's BBA background and advanced Excel skills into a practical business-analytics portfolio piece. The workbook contains 1,316 fictional orders across 12 months of 2026, five Pakistani regions, four sales channels, three product categories, and twelve products. All KPIs and summary tables are live Excel formulas linked to the underlying data, so the dashboard updates when the data changes. The workbook also contains two real, refreshable PivotTables on the **PivotTables** sheet (Region × Category, and Channel) built on the same data.
 
 Headline results from the demonstration data:
 
@@ -29,6 +29,7 @@ Businesses collect sales records but often cannot quickly answer: How much did w
 - Charts for monthly revenue trend, revenue by region, and revenue by category
 - **Data sheet** as a structured Excel Table (`SalesData`) with filters, frozen panes, formatted currency, and formula columns for revenue, cost, profit, and margin
 - **Analysis sheet** with formula-driven summary tables using `SUMIFS`, `COUNTIFS`, and related functions: monthly trend with growth %, plus region, category, product, and channel performance with margin and revenue share
+- **PivotTables sheet** with two genuine native PivotTables sharing one pivot cache over `Data!$A$1:$N$1317`: (1) Region > Category rows with Sum of Revenue and Sum of Profit, subtotals and grand total (PKR 38,483,254 revenue / PKR 14,774,221 profit); (2) Channel rows with Sum of Revenue, Sum of Profit, and Count of Order ID (1,316 orders). Both refresh from the Data sheet and support dragging in other fields (Product, City, Date...)
 - Conditional formatting (data bars, colour scales, low-margin highlighting)
 - **Insights sheet** with business insights and recommendations calculated from the actual dataset
 - Print-ready page setup (landscape, fit-to-page, print titles)
@@ -36,9 +37,9 @@ Businesses collect sales records but often cannot quickly answer: How much did w
 
 ## Technologies used
 
-- Microsoft Excel (structured Tables, formulas, charts, data validation, conditional formatting)
-- Compatible with LibreOffice Calc (verified by recalculation and PDF rendering)
-- Python with openpyxl for reproducible workbook generation (`scripts/build_workbook.py`)
+- Microsoft Excel (structured Tables, formulas, native PivotTables, charts, data validation, conditional formatting)
+- Compatible with LibreOffice Calc (verified by recalculation, PDF rendering, and PivotTable refresh after a source-data change)
+- Python with openpyxl for reproducible workbook generation (`scripts/build_workbook.py`); because openpyxl cannot create PivotTables, the script injects the native pivot cache/table XML parts into the workbook package after saving
 
 ## Download the workbook
 
@@ -94,21 +95,21 @@ To regenerate the dataset and workbook from source (optional):
 python scripts/build_workbook.py
 ```
 
-This requires Python 3 and `openpyxl`. The fixed seed (`20261226`) reproduces the same fictional dataset.
+This requires Python 3 and `openpyxl`. The fixed seed (`20261226`) reproduces the same fictional dataset, and the script also rebuilds the native PivotTable cache/table parts, so no manual PivotTable setup is needed after regeneration.
 
 ## How to use
 
 - Read the KPI cards and charts on the **Dashboard**, then change the yellow **Focus Region** cell to inspect a region.
 - Filter and sort the **Data** table; add new rows inside the table and the formula columns, filters, KPIs, and summaries extend automatically.
 - Check any value on the **Analysis** sheet and read its formula in the formula bar to see exactly how it is calculated.
-- The data is PivotTable-ready: click any cell in the `SalesData` table and choose **Insert → PivotTable** to explore interactively (for example, Region in Rows and Revenue in Values). The built-in summaries intentionally use formulas instead of PivotTable objects so they update automatically and behave identically in Excel and LibreOffice.
+- Explore the **PivotTables** sheet: these are genuine native PivotTables, not static tables. After changing any value on the Data sheet, right-click a PivotTable and choose **Refresh** (Excel: **PivotTable Analyze → Refresh** or **Data → Refresh All**; LibreOffice Calc: right-click → **Refresh**). The pivot cache is also set to refresh on load. Drag fields such as Product or City into Rows/Columns to explore further. If you add orders beyond row 1317, extend the source first via **PivotTable Analyze → Change Data Source**. The Dashboard/Analysis summaries remain formula-driven and update automatically without a refresh.
 - Read the **Insights** sheet for the evidence and recommendation behind each headline finding.
 
 ## Project structure
 
 ```text
 excel-sales-dashboard/
-├── excel-sales-dashboard.xlsx   # Dashboard workbook (5 sheets)
+├── excel-sales-dashboard.xlsx   # Dashboard workbook (6 sheets, incl. native PivotTables)
 ├── README.md
 ├── LICENSE
 ├── .gitignore
@@ -129,6 +130,7 @@ excel-sales-dashboard/
 - Designing a dashboard around the questions a business actually asks
 - Building KPIs and summaries with `SUMIFS`/`COUNTIFS` instead of hard-coded values
 - Structuring raw data as an Excel Table so formulas and filters scale with new rows
+- Building genuine native PivotTables (pivot cache + table definitions) and verifying they refresh when the source data changes
 - Using data validation and conditional formatting to make a workbook interactive and readable
 - Turning numbers into clear insights and recommendations
 - Verifying a workbook by recalculating it in a second application and checking totals against the source data
@@ -136,14 +138,14 @@ excel-sales-dashboard/
 ## Limitations and future improvements
 
 - The dataset is fictional and simplified; real analysis would need data cleaning, returns/refunds handling, and cost definitions agreed with the business
-- Add genuine PivotTables and slicers as an additional exploration view
+- Add slicers/timeline controls for the PivotTables as an additional exploration view
 - Add year-on-year comparison once a second year of data exists
 - Add forecasting for the seasonal trend and a target-vs-actual view
 - Connect the workbook to a live data source instead of a static table
 
 ## AI assistance disclosure
 
-Developed with AI assistance. Ahmed defined the requirements, project scope, and honesty rules (fictional data clearly labelled), and the implementation was tested by recalculating the workbook and verifying KPI totals against the source dataset.
+Developed with AI assistance. Ahmed defined the requirements, project scope, and honesty rules (fictional data clearly labelled), and the implementation was tested by recalculating the workbook, verifying KPI and PivotTable totals against the source dataset, rendering it in LibreOffice Calc, and refreshing the PivotTables after a test change to the source data.
 
 ## License
 
