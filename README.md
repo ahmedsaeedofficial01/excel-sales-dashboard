@@ -97,6 +97,12 @@ python scripts/build_workbook.py
 
 This requires Python 3 and `openpyxl`. The fixed seed (`20261226`) reproduces the same fictional dataset, and the script also rebuilds the native PivotTable cache/table parts, so no manual PivotTable setup is needed after regeneration.
 
+To verify the workbook still matches its documented claims (sheet names, 1,316 orders, revenue/profit totals recomputed from the raw columns, live formulas, and the two native PivotTable parts):
+
+```bash
+python3 scripts/validate_workbook.py
+```
+
 ## How to use
 
 - Read the KPI cards and charts on the **Dashboard**, then change the yellow **Focus Region** cell to inspect a region.
@@ -118,7 +124,8 @@ excel-sales-dashboard/
 ├── data/
 │   └── sample-sales-data.csv    # Fictional demonstration dataset
 └── scripts/
-    └── build_workbook.py        # Reproducible data + workbook generator
+    ├── build_workbook.py        # Reproducible data + workbook generator
+    └── validate_workbook.py     # Checks workbook against documented totals
 ```
 
 ## Sample data
